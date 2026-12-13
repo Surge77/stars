@@ -131,8 +131,10 @@ def main() -> None:
     parser.add_argument("--apply", action="store_true", help="make the changes")
     args = parser.parse_args()
     by_name: dict[str, str] = {}
+    declared: set[str] = set()
     for group in load_catalog(ROOT / "catalog"):
         by_name.update(group.star_lists())
+        declared |= group.declared_lists()
     ids = node_ids(list(by_name))
     for repo in sorted(set(by_name) - set(ids)):
         print(f"skip {repo}: not found on GitHub")
@@ -145,7 +147,9 @@ def main() -> None:
             lists[name] = gql(CREATE_M, {"name": name})["createUserList"]["list"]["id"]
         else:
             lists[name] = f"<new:{name}>"
-    managed = {lists[name] for name in set(by_name.values())}
+    # Every list the catalogue names is managed, even one no repo targets any more, so a repo
+    # left in it is moved out; lists the catalogue never names are left alone.
+    managed = {lists[name] for name in declared if name in lists}
     changes = plan(wanted, lists, member, managed)
     for repo_id in changes:
         print(f"move {names[repo_id]} -> {wanted[repo_id]}")

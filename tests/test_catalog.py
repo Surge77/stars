@@ -114,6 +114,20 @@ class ListPlanTest(unittest.TestCase):
         )
         group = load_group(Path(self.tmp.name) / "g.toml")
         self.assertEqual(group.star_lists(), {"a/one": "Group", "b/two": "Own"})
+        self.assertEqual(group.declared_lists(), {"Group", "Own"})
+
+    def test_overridden_group_list_is_still_declared(self) -> None:
+        (Path(self.tmp.name) / "h.toml").write_text(
+            'order = 1\nemoji = "x"\ntitle = "t"\naudience = "a"\nstar_list = "Old"\n'
+            '[[sections]]\ntitle = "s"\nstar_list = "New"\n[sections.repos]\n"a/one" = ""\n',
+            encoding="utf-8",
+        )
+        group = load_group(Path(self.tmp.name) / "h.toml")
+        self.assertEqual(group.star_lists(), {"a/one": "New"})
+        self.assertEqual(group.declared_lists(), {"Old", "New"})
+        lists = {"Old": "L1", "New": "L2"}
+        managed = {lists[name] for name in group.declared_lists()}
+        self.assertEqual(plan({"R1": "New"}, lists, {"R1": {"L1"}}, managed), {"R1": ["L2"]})
 
     def run_gh(self, returncode: int, stdout: str, partial: bool) -> dict:
         done = subprocess.CompletedProcess([], returncode, stdout=stdout, stderr="NOT_FOUND")

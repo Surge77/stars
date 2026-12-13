@@ -40,6 +40,10 @@ class Group:
         """Repo -> the GitHub star list it belongs in, for repos that have one."""
         return {repo: s.star_list for s in self.sections if s.star_list for repo in s.repos}
 
+    def declared_lists(self) -> set[str]:
+        """Every list this group names, including a group default that all sections override."""
+        return {name for name in [self.star_list, *(s.star_list for s in self.sections)] if name}
+
 
 class CatalogError(ValueError):
     pass
