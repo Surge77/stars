@@ -1,13 +1,16 @@
+import json
+import subprocess
 import sys
 import tempfile
 import unittest
+from unittest import mock
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
 sys.path.insert(0, str(ROOT / "scripts"))
 
 from catalog import CatalogError, load_catalog, load_group  # noqa: E402
-from sync_lists import plan  # noqa: E402
+from sync_lists import gql, plan  # noqa: E402
 
 GROUP = """order = {order}
 emoji = "🤖"
@@ -91,9 +94,22 @@ class CatalogTest(unittest.TestCase):
 class ListPlanTest(unittest.TestCase):
     def test_keeps_existing_lists_and_skips_members(self) -> None:
         lists = {"💼 Client Work": "L1", "🛠️ Tools": "L2"}
-        member = {"a/one": {"L2"}, "b/two": {"L1"}}
-        wanted = {"A/One": "💼 Client Work", "b/two": "💼 Client Work", "c/three": "💼 Client Work"}
-        self.assertEqual(plan(wanted, lists, member), {"A/One": ["L1", "L2"], "c/three": ["L1"]})
+        member = {"R1": {"L2"}, "R2": {"L1"}}
+        wanted = {"R1": "💼 Client Work", "R2": "💼 Client Work", "R3": "💼 Client Work"}
+        self.assertEqual(plan(wanted, lists, member), {"R1": ["L1", "L2"], "R3": ["L1"]})
+
+    def run_gh(self, returncode: int, stdout: str, partial: bool) -> dict:
+        done = subprocess.CompletedProcess([], returncode, stdout=stdout, stderr="NOT_FOUND")
+        with mock.patch("sync_lists.subprocess.run", return_value=done):
+            return gql("{ x }", partial=partial)
+
+    def test_partial_data_survives_a_missing_repo(self) -> None:
+        body = json.dumps({"data": {"r0": {"id": "R0"}, "r1": None}, "errors": [{"type": "NOT_FOUND"}]})
+        self.assertEqual(self.run_gh(1, body, partial=True), {"r0": {"id": "R0"}, "r1": None})
+        with self.assertRaises(SystemExit):
+            self.run_gh(1, body, partial=False)
+        with self.assertRaises(SystemExit):
+            self.run_gh(1, "not json", partial=True)
 
 
 if __name__ == "__main__":

@@ -29,7 +29,7 @@ ITEMS_Q = """
 query($id: ID!, $after: String) {
   node(id: $id) { ... on UserList { items(first: 100, after: $after) {
     pageInfo { hasNextPage endCursor }
-    nodes { ... on Repository { nameWithOwner } } } } }
+    nodes { ... on Repository { id } } } } }
 }"""
 CREATE_M = """
 mutation($name: String!) {
@@ -41,7 +41,9 @@ mutation($item: ID!, $lists: [ID!]!) {
 }"""
 
 
-def gql(query: str, **variables: object) -> dict:
+def gql(query: str, *, partial: bool = False, **variables: object) -> dict:
+    """Run a GraphQL query through gh. With `partial`, return whatever data came back even if
+    some fields failed (a NOT_FOUND repo in a batch); otherwise any error stops the script."""
     args = ["gh", "api", "graphql", "-f", f"query={query}"]
     for key, value in variables.items():
         if isinstance(value, list):
@@ -50,11 +52,17 @@ def gql(query: str, **variables: object) -> dict:
             args += ["-f", f"{key}={value}"]
     result = subprocess.run(args, capture_output=True, text=True, encoding="utf-8")
     if result.returncode != 0:
-        sys.exit(f"gh api graphql failed:\n{result.stderr}")
+        try:
+            data = json.loads(result.stdout).get("data") if partial else None
+        except json.JSONDecodeError:
+            data = None
+        if data is None:
+            sys.exit(f"gh api graphql failed:\n{result.stderr}")
+        return data
     return json.loads(result.stdout)["data"]
 
 
-def pages(query: str, path: list[str], **variables: object) -> list[dict]:
+def pages(query: str, path: list[str], **variables: str) -> list[dict]:
     """All nodes of a paginated connection; `path` leads from `data` to the connection."""
     nodes: list[dict] = []
     after = None
@@ -69,31 +77,35 @@ def pages(query: str, path: list[str], **variables: object) -> list[dict]:
 
 
 def membership() -> tuple[dict[str, str], dict[str, set[str]]]:
-    """List name -> id, and lower-case repo name -> ids of the lists it is in."""
+    """List name -> id, and repository node id -> ids of the lists it is in.
+
+    Keyed by node id, not name, so a renamed repository still matches its memberships.
+    """
     lists = {node["name"]: node["id"] for node in pages(LISTS_Q, ["viewer", "lists"])}
     member: dict[str, set[str]] = {}
     for list_id in lists.values():
         for item in pages(ITEMS_Q, ["node", "items"], id=list_id):
-            member.setdefault(item["nameWithOwner"].lower(), set()).add(list_id)
+            member.setdefault(item["id"], set()).add(list_id)
     return lists, member
 
 
 def plan(wanted: dict[str, str], lists: dict[str, str], member: dict[str, set[str]]) -> dict[str, list[str]]:
-    """Repo -> full list of list ids it should belong to, for repos that need a change.
+    """Repo node id -> full list of list ids it should belong to, for repos that need a change.
 
-    `wanted` maps repo -> target list name. Existing memberships are always kept, because
-    updateUserListsForItem replaces an item's lists rather than adding to them.
+    `wanted` maps repo node id -> target list name. Existing memberships are always kept,
+    because updateUserListsForItem replaces an item's lists rather than adding to them.
     """
     changes = {}
-    for repo, list_name in wanted.items():
-        current = member.get(repo.lower(), set())
+    for repo_id, list_name in wanted.items():
+        current = member.get(repo_id, set())
         target = lists[list_name]
         if target not in current:
-            changes[repo] = sorted(current | {target})
+            changes[repo_id] = sorted(current | {target})
     return changes
 
 
 def node_ids(repos: list[str]) -> dict[str, str]:
+    """Repo name -> node id; repos GitHub can't find (deleted, private) are left out."""
     ids = {}
     for start in range(0, len(repos), BATCH):
         chunk = repos[start : start + BATCH]
@@ -101,7 +113,7 @@ def node_ids(repos: list[str]) -> dict[str, str]:
         for number, repo in enumerate(chunk):
             owner, name = repo.split("/")
             fields.append(f'r{number}: repository(owner: {json.dumps(owner)}, name: {json.dumps(name)}) {{ id }}')
-        data = gql("{ " + " ".join(fields) + " }")
+        data = gql("{ " + " ".join(fields) + " }", partial=True)
         for number, repo in enumerate(chunk):
             if data.get(f"r{number}"):
                 ids[repo] = data[f"r{number}"]["id"]
@@ -113,28 +125,28 @@ def main() -> None:
     parser.add_argument("--apply", action="store_true", help="make the changes")
     args = parser.parse_args()
     groups = [group for group in load_catalog(ROOT / "catalog") if group.star_list]
-    wanted = {repo: group.star_list for group in groups for repo in group.repos()}
+    by_name = {repo: group.star_list for group in groups for repo in group.repos()}
+    ids = node_ids(list(by_name))
+    for repo in sorted(set(by_name) - set(ids)):
+        print(f"skip {repo}: not found on GitHub")
+    names = {repo_id: repo for repo, repo_id in ids.items()}
+    wanted = {repo_id: by_name[repo] for repo, repo_id in ids.items()}
     lists, member = membership()
-    missing = sorted({group.star_list for group in groups} - set(lists))
-    for name in missing:
+    for name in sorted({group.star_list for group in groups} - set(lists)):
         print(f"create list: {name}")
         if args.apply:
             lists[name] = gql(CREATE_M, name=name)["createUserList"]["list"]["id"]
         else:
             lists[name] = f"<new:{name}>"
     changes = plan(wanted, lists, member)
-    for repo in changes:
-        print(f"add {repo} -> {wanted[repo]}")
+    for repo_id in changes:
+        print(f"add {names[repo_id]} -> {wanted[repo_id]}")
     if not args.apply:
         print(f"{len(changes)} repos to add; run with --apply to make the changes")
         return
-    ids = node_ids(list(changes))
-    for repo, list_ids in changes.items():
-        if repo not in ids:
-            print(f"skip {repo}: not found on GitHub")
-            continue
-        gql(UPDATE_M, item=ids[repo], lists=list_ids)
-    print(f"added {len(ids)} repos")
+    for repo_id, list_ids in changes.items():
+        gql(UPDATE_M, item=repo_id, lists=list_ids)
+    print(f"added {len(changes)} repos")
 
 
 if __name__ == "__main__":
