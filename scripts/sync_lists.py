@@ -41,11 +41,11 @@ mutation($item: ID!, $lists: [ID!]!) {
 }"""
 
 
-def gql(query: str, *, partial: bool = False, **variables: object) -> dict:
+def gql(query: str, variables: dict[str, object] | None = None, partial: bool = False) -> dict:
     """Run a GraphQL query through gh. With `partial`, return whatever data came back even if
     some fields failed (a NOT_FOUND repo in a batch); otherwise any error stops the script."""
     args = ["gh", "api", "graphql", "-f", f"query={query}"]
-    for key, value in variables.items():
+    for key, value in (variables or {}).items():
         if isinstance(value, list):
             args += [arg for item in value for arg in ("-f", f"{key}[]={item}")]
         elif value is not None:
@@ -67,7 +67,7 @@ def pages(query: str, path: list[str], **variables: str) -> list[dict]:
     nodes: list[dict] = []
     after = None
     while True:
-        conn = gql(query, after=after, **variables)
+        conn = gql(query, {**variables, "after": after})
         for key in path:
             conn = conn[key]
         nodes += [node for node in conn["nodes"] if node]
@@ -135,7 +135,7 @@ def main() -> None:
     for name in sorted({group.star_list for group in groups} - set(lists)):
         print(f"create list: {name}")
         if args.apply:
-            lists[name] = gql(CREATE_M, name=name)["createUserList"]["list"]["id"]
+            lists[name] = gql(CREATE_M, {"name": name})["createUserList"]["list"]["id"]
         else:
             lists[name] = f"<new:{name}>"
     changes = plan(wanted, lists, member)
@@ -145,7 +145,7 @@ def main() -> None:
         print(f"{len(changes)} repos to add; run with --apply to make the changes")
         return
     for repo_id, list_ids in changes.items():
-        gql(UPDATE_M, item=repo_id, lists=list_ids)
+        gql(UPDATE_M, {"item": repo_id, "lists": list_ids})
     print(f"added {len(changes)} repos")
 
 
