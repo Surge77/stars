@@ -2,7 +2,7 @@ order = 2
 emoji = "🏪"
 title = "Open-source setups for small businesses"
 audience = "Installing, hosting and looking after self-hosted tools for small businesses, as a service with a monthly fee"
-star_list = "💼 Client Work"
+star_list = "🏪 Self-Hosted for SMBs"
 
 [[sections]]
 title = "Hosting and care plans"

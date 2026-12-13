@@ -2,6 +2,7 @@ order = 7
 emoji = "🔭"
 title = "Radar"
 audience = "Interesting, but no business use yet. Look again now and then"
+star_list = "🔭 Radar"
 
 [[sections]]
 title = "AI research and experiments"

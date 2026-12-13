@@ -92,11 +92,28 @@ class CatalogTest(unittest.TestCase):
 
 
 class ListPlanTest(unittest.TestCase):
-    def test_keeps_existing_lists_and_skips_members(self) -> None:
-        lists = {"💼 Client Work": "L1", "🛠️ Tools": "L2"}
-        member = {"R1": {"L2"}, "R2": {"L1"}}
-        wanted = {"R1": "💼 Client Work", "R2": "💼 Client Work", "R3": "💼 Client Work"}
-        self.assertEqual(plan(wanted, lists, member), {"R1": ["L1", "L2"], "R3": ["L1"]})
+    def setUp(self) -> None:
+        self.tmp = tempfile.TemporaryDirectory()
+
+    def tearDown(self) -> None:
+        self.tmp.cleanup()
+
+    def test_moves_into_one_managed_list_and_keeps_unmanaged(self) -> None:
+        lists = {"🤖 AI Services": "L1", "🎓 Old topic": "L2", "🖼️ Forks folder": "L3"}
+        managed = {"L1", "L2"}
+        member = {"R1": {"L2", "L3"}, "R2": {"L1"}}
+        wanted = {"R1": "🤖 AI Services", "R2": "🤖 AI Services", "R3": "🤖 AI Services"}
+        self.assertEqual(plan(wanted, lists, member, managed), {"R1": ["L1", "L3"], "R3": ["L1"]})
+
+    def test_section_list_overrides_group_list(self) -> None:
+        (Path(self.tmp.name) / "g.toml").write_text(
+            'order = 1\nemoji = "x"\ntitle = "t"\naudience = "a"\nstar_list = "Group"\n'
+            '[[sections]]\ntitle = "s1"\n[sections.repos]\n"a/one" = ""\n'
+            '[[sections]]\ntitle = "s2"\nstar_list = "Own"\n[sections.repos]\n"b/two" = ""\n',
+            encoding="utf-8",
+        )
+        group = load_group(Path(self.tmp.name) / "g.toml")
+        self.assertEqual(group.star_lists(), {"a/one": "Group", "b/two": "Own"})
 
     def run_gh(self, returncode: int, stdout: str, partial: bool) -> dict:
         done = subprocess.CompletedProcess([], returncode, stdout=stdout, stderr="NOT_FOUND")

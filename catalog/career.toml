@@ -2,9 +2,11 @@ order = 6
 emoji = "🎓"
 title = "Career and learning"
 audience = "Job hunt, interviews and skills: not a business, but it pays for one"
+star_list = "📚 Learning"
 
 [[sections]]
 title = "Job search"
+star_list = "💼 Job Hunt"
 [sections.repos]
 "career-ops-hq/career-ops" = "AI agent that scans job boards and scores each job against you"
 "srbhr/Resume-Matcher" = "Tailor a résumé to each job locally"
@@ -22,6 +24,7 @@ title = "Job search"
 
 [[sections]]
 title = "Interview prep and DSA"
+star_list = "🎯 Interview & System Design"
 [sections.repos]
 "yangshun/tech-interview-handbook" = ""
 "jwasham/coding-interview-university" = ""
@@ -52,6 +55,7 @@ title = "Interview prep and DSA"
 
 [[sections]]
 title = "System design"
+star_list = "🎯 Interview & System Design"
 [sections.repos]
 "donnemartin/system-design-primer" = ""
 "ByteByteGoHq/system-design-101" = ""
@@ -62,6 +66,9 @@ title = "System design"
 "ashishps1/awesome-low-level-design" = ""
 "prasadgujar/low-level-design-primer" = ""
 "greatfrontend/awesome-front-end-system-design" = ""
+"chiphuyen/machine-learning-systems-design" = ""
+"Engineer1999/A-Curated-List-of-ML-System-Design-Case-Studies" = ""
+"khangich/machine-learning-interview" = ""
 
 [[sections]]
 title = "AI and ML"
@@ -77,9 +84,6 @@ title = "AI and ML"
 "break-into-data/ai-engineer-toolkit" = ""
 "jasontang-ai/Context-Engineering" = ""
 "GokuMohandas/Made-With-ML" = ""
-"chiphuyen/machine-learning-systems-design" = ""
-"Engineer1999/A-Curated-List-of-ML-System-Design-Case-Studies" = ""
-"khangich/machine-learning-interview" = ""
 "eriklindernoren/ML-From-Scratch" = ""
 "tensorflow/tensorflow" = ""
 "lutzroeder/netron" = ""
@@ -142,6 +146,7 @@ title = "Awesome lists"
 
 [[sections]]
 title = "Open-source contribution"
+star_list = "🌱 Open Source Contributions"
 [sections.repos]
 "MunGell/awesome-for-beginners" = ""
 "idontknowjs/gsoc-web-projects" = ""

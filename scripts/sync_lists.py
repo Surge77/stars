@@ -1,10 +1,13 @@
-"""Add catalogued repos to the GitHub star list named by their group's `star_list`.
+"""Put every catalogued repo in the GitHub star list its catalogue section names.
 
-Additive only: a repo keeps every list it is already in, and nothing is ever removed.
-Uses the GitHub CLI (`gh auth login` first). Shows the plan unless --apply is given.
+Lists named anywhere in the catalogue are managed: each catalogued repo ends up in exactly
+one of them, so moving a repo to another section moves it to the matching list. Lists the
+catalogue never names (such as a folder of your own forks) are never touched, and repos
+keep their memberships there. Uses the GitHub CLI (`gh auth login` first). Shows the plan
+unless --apply is given.
 
     python scripts/sync_lists.py           show what would change
-    python scripts/sync_lists.py --apply   create missing lists and add the repos
+    python scripts/sync_lists.py --apply   create missing lists and move the repos
 """
 from __future__ import annotations
 
@@ -89,18 +92,21 @@ def membership() -> tuple[dict[str, str], dict[str, set[str]]]:
     return lists, member
 
 
-def plan(wanted: dict[str, str], lists: dict[str, str], member: dict[str, set[str]]) -> dict[str, list[str]]:
-    """Repo node id -> full list of list ids it should belong to, for repos that need a change.
+def plan(
+    wanted: dict[str, str], lists: dict[str, str], member: dict[str, set[str]], managed: set[str]
+) -> dict[str, list[str]]:
+    """Repo node id -> the full list of list ids it should belong to, for repos that change.
 
-    `wanted` maps repo node id -> target list name. Existing memberships are always kept,
-    because updateUserListsForItem replaces an item's lists rather than adding to them.
+    `wanted` maps repo node id -> target list name; `managed` holds the ids of lists the
+    catalogue controls. Memberships in unmanaged lists are always kept, because
+    updateUserListsForItem replaces an item's lists rather than adding to them.
     """
     changes = {}
     for repo_id, list_name in wanted.items():
         current = member.get(repo_id, set())
-        target = lists[list_name]
-        if target not in current:
-            changes[repo_id] = sorted(current | {target})
+        desired = (current - managed) | {lists[list_name]}
+        if desired != current:
+            changes[repo_id] = sorted(desired)
     return changes
 
 
@@ -124,29 +130,31 @@ def main() -> None:
     parser = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     parser.add_argument("--apply", action="store_true", help="make the changes")
     args = parser.parse_args()
-    groups = [group for group in load_catalog(ROOT / "catalog") if group.star_list]
-    by_name = {repo: group.star_list for group in groups for repo in group.repos()}
+    by_name: dict[str, str] = {}
+    for group in load_catalog(ROOT / "catalog"):
+        by_name.update(group.star_lists())
     ids = node_ids(list(by_name))
     for repo in sorted(set(by_name) - set(ids)):
         print(f"skip {repo}: not found on GitHub")
     names = {repo_id: repo for repo, repo_id in ids.items()}
     wanted = {repo_id: by_name[repo] for repo, repo_id in ids.items()}
     lists, member = membership()
-    for name in sorted({group.star_list for group in groups} - set(lists)):
+    for name in sorted(set(by_name.values()) - set(lists)):
         print(f"create list: {name}")
         if args.apply:
             lists[name] = gql(CREATE_M, {"name": name})["createUserList"]["list"]["id"]
         else:
             lists[name] = f"<new:{name}>"
-    changes = plan(wanted, lists, member)
+    managed = {lists[name] for name in set(by_name.values())}
+    changes = plan(wanted, lists, member, managed)
     for repo_id in changes:
-        print(f"add {names[repo_id]} -> {wanted[repo_id]}")
+        print(f"move {names[repo_id]} -> {wanted[repo_id]}")
     if not args.apply:
-        print(f"{len(changes)} repos to add; run with --apply to make the changes")
+        print(f"{len(changes)} repos to move; run with --apply to make the changes")
         return
     for repo_id, list_ids in changes.items():
         gql(UPDATE_M, {"item": repo_id, "lists": list_ids})
-    print(f"added {len(changes)} repos")
+    print(f"moved {len(changes)} repos")
 
 
 if __name__ == "__main__":

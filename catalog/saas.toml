@@ -2,7 +2,7 @@ order = 3
 emoji = "🚀"
 title = "Own SaaS products"
 audience = "Building, launching and growing products of your own"
-star_list = "🚀 Products & Brand"
+star_list = "🚀 SaaS Building Blocks"
 
 [[sections]]
 title = "Shipped"
@@ -53,6 +53,7 @@ title = "Starters and reference apps"
 
 [[sections]]
 title = "UI kits and components"
+star_list = "🎨 UI & Design"
 [sections.repos]
 "shadcn-ui/ui" = "Default component base for your products"
 "tailwindlabs/tailwindcss" = ""
@@ -75,6 +76,7 @@ title = "UI kits and components"
 
 [[sections]]
 title = "Animation, icons and effects"
+star_list = "🎨 UI & Design"
 [sections.repos]
 "motiondivision/motion" = "The animation library for React"
 "lucide-icons/lucide" = ""
@@ -89,6 +91,7 @@ title = "Animation, icons and effects"
 
 [[sections]]
 title = "Design and landing pages"
+star_list = "🎨 UI & Design"
 [sections.repos]
 "penpot/penpot" = "Open-source Figma for product mockups"
 "bradtraversy/design-resources-for-developers" = "Stock images, fonts, palettes and templates"

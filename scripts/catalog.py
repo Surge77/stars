@@ -13,12 +13,14 @@ from pathlib import Path
 
 REPO_RE = re.compile(r"^[A-Za-z0-9_.-]+/[A-Za-z0-9_.-]+$")
 GROUP_KEYS = {"order", "emoji", "title", "audience", "star_list", "sections"}
+SECTION_KEYS = {"title", "star_list", "repos"}
 
 
 @dataclass(frozen=True)
 class Section:
     title: str
     repos: dict[str, str]
+    star_list: str = ""  # GitHub star list for these repos: the section's own, else the group's
 
 
 @dataclass(frozen=True)
@@ -33,6 +35,10 @@ class Group:
 
     def repos(self) -> list[str]:
         return [repo for section in self.sections for repo in section.repos]
+
+    def star_lists(self) -> dict[str, str]:
+        """Repo -> the GitHub star list it belongs in, for repos that have one."""
+        return {repo: s.star_list for s in self.sections if s.star_list for repo in s.repos}
 
 
 class CatalogError(ValueError):
@@ -54,10 +60,14 @@ def load_group(path: Path) -> Group:
     for number, section in enumerate(raw.get("sections", []), 1):
         if not section.get("title"):
             raise CatalogError(f"{path.name}: section {number} has no title")
+        unknown = set(section) - SECTION_KEYS
+        if unknown:
+            raise CatalogError(f"{path.name}: section '{section['title']}' has unknown keys {sorted(unknown)}")
         repos = section.get("repos", {})
         if not repos:
             raise CatalogError(f"{path.name}: section '{section['title']}' has no repos")
-        sections.append(Section(section["title"], {k: str(v).strip() for k, v in repos.items()}))
+        notes = {k: str(v).strip() for k, v in repos.items()}
+        sections.append(Section(section["title"], notes, section.get("star_list", raw.get("star_list", ""))))
     if not sections:
         raise CatalogError(f"{path.name}: no sections")
     return Group(

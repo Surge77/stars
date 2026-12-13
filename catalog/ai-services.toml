@@ -2,7 +2,7 @@ order = 1
 emoji = "🤖"
 title = "AI services for clients"
 audience = "Freelance AI work: RAG over a client's documents, custom MCP servers, agents and automations, app rescue"
-star_list = "💼 Client Work"
+star_list = "🤖 AI Services"
 
 [[sections]]
 title = "RAG over client documents"

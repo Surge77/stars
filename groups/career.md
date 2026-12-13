@@ -111,6 +111,12 @@
   Dedicated Resources for the Low-Level System Design. Learn how to design and implement large-scale systems. Prep for the system design interview.
 - **[greatfrontend/awesome-front-end-system-design](https://github.com/greatfrontend/awesome-front-end-system-design)** · ★ 8.7k<br>
   Curated front end system design resources for interviews and learning
+- **[chiphuyen/machine-learning-systems-design](https://github.com/chiphuyen/machine-learning-systems-design)** · ★ 10.8k · HTML · 💤 quiet for a year<br>
+  A booklet on machine learning systems design with exercises. NOT the repo for the book "Designing Machine Learning Systems", which is `dmls-book`
+- **[Engineer1999/A-Curated-List-of-ML-System-Design-Case-Studies](https://github.com/Engineer1999/A-Curated-List-of-ML-System-Design-Case-Studies)** · ★ 11.2k · 💤 quiet for a year<br>
+  This repository contains a curated collection of 300+ case studies from over 80 companies, detailing practical applications and insights into machine learning (ML) system design.…
+- **[khangich/machine-learning-interview](https://github.com/khangich/machine-learning-interview)** · ★ 12.9k · 💤 quiet for a year<br>
+  Machine Learning Interviews from FAANG, Snapchat, LinkedIn. I have offers from Snapchat, Coupang, Stitchfix etc. Blog: mlengineer.io.
 
 ## AI and ML
 
@@ -136,12 +142,6 @@
   "Context engineering is the delicate art and science of filling the context window with just the right information for the next step." — Andrej Karpathy. A frontier, first-princip…
 - **[GokuMohandas/Made-With-ML](https://github.com/GokuMohandas/Made-With-ML)** · ★ 50.4k · Jupyter Notebook<br>
   Learn how to develop, deploy and iterate on production-grade ML applications.
-- **[chiphuyen/machine-learning-systems-design](https://github.com/chiphuyen/machine-learning-systems-design)** · ★ 10.8k · HTML · 💤 quiet for a year<br>
-  A booklet on machine learning systems design with exercises. NOT the repo for the book "Designing Machine Learning Systems", which is `dmls-book`
-- **[Engineer1999/A-Curated-List-of-ML-System-Design-Case-Studies](https://github.com/Engineer1999/A-Curated-List-of-ML-System-Design-Case-Studies)** · ★ 11.2k · 💤 quiet for a year<br>
-  This repository contains a curated collection of 300+ case studies from over 80 companies, detailing practical applications and insights into machine learning (ML) system design.…
-- **[khangich/machine-learning-interview](https://github.com/khangich/machine-learning-interview)** · ★ 12.9k · 💤 quiet for a year<br>
-  Machine Learning Interviews from FAANG, Snapchat, LinkedIn. I have offers from Snapchat, Coupang, Stitchfix etc. Blog: mlengineer.io.
 - **[eriklindernoren/ML-From-Scratch](https://github.com/eriklindernoren/ML-From-Scratch)** · ★ 33.5k · Python · 💤 quiet for a year<br>
   Machine Learning From Scratch. Bare bones NumPy implementations of machine learning models and algorithms with a focus on accessibility. Aims to cover everything from linear regre…
 - **[tensorflow/tensorflow](https://github.com/tensorflow/tensorflow)** · ★ 201.3k · C++<br>

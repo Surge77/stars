@@ -2,6 +2,7 @@ order = 5
 emoji = "🧰"
 title = "Builder toolbelt"
 audience = "Tools that make you faster in every business above: coding agents, skills, context and the terminal"
+star_list = "🤖 Coding Agents & Context"
 
 [[sections]]
 title = "Coding agents and harnesses"
@@ -40,6 +41,7 @@ title = "Spec-driven workflows"
 
 [[sections]]
 title = "Agent skills and plugins"
+star_list = "🧩 Agent Skills"
 [sections.repos]
 "anthropics/skills" = "Official skills, and the format to follow when you write your own"
 "obra/superpowers" = ""
@@ -71,6 +73,7 @@ title = "Agent skills and plugins"
 
 [[sections]]
 title = "Design skills for agents"
+star_list = "🧩 Agent Skills"
 [sections.repos]
 "Leonxlnx/taste-skill" = "Give generated UI taste: client sites and product pages that don't look templated"
 "pbakaus/impeccable" = ""
@@ -110,6 +113,7 @@ title = "Agent tools"
 
 [[sections]]
 title = "Terminal and editor"
+star_list = "🛠️ Dev Tools & Cheatsheets"
 [sections.repos]
 "BurntSushi/ripgrep" = ""
 "hoppscotch/hoppscotch" = "API client for testing client and product APIs"
@@ -126,12 +130,14 @@ title = "Terminal and editor"
 
 [[sections]]
 title = "Back office"
+star_list = "🛠️ Dev Tools & Cheatsheets"
 [sections.repos]
 "Onyx-Dev-Labs/doodle-note" = "Local meeting notes for client calls"
 "karakeep-app/karakeep" = "Bookmark everything with AI tags"
 
 [[sections]]
 title = "Quick references"
+star_list = "🛠️ Dev Tools & Cheatsheets"
 [sections.repos]
 "jlevy/the-art-of-command-line" = ""
 "trimstray/the-book-of-secret-knowledge" = ""
