@@ -1,0 +1,70 @@
+name: sync
+
+# Every Monday: refresh data/stars.json and, when stars were added or removed, open one pull
+# request listing the new stars to sort. If that pull request is still open, the new commit
+# goes on top of it, so sorting you pushed there is kept. Run it by hand from the Actions tab
+# after a starring spree. Pull requests opened with GITHUB_TOKEN don't trigger `check`, so
+# this job runs the same checks before pushing.
+
+on:
+  schedule:
+    - cron: "30 3 * * 1"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  pull-requests: write
+
+concurrency:
+  group: sync
+  cancel-in-progress: false
+
+env:
+  BRANCH: chore/sync-stars
+
+jobs:
+  sync:
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+      - uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0 # v7.1.0
+        with:
+          python-version: "3.11"
+      - name: Continue the open sync branch, or start one from main
+        run: |
+          if git ls-remote --exit-code --heads origin "$BRANCH" > /dev/null; then
+            git fetch --depth=1 origin "$BRANCH"
+            git switch -c "$BRANCH" FETCH_HEAD
+          else
+            git switch -c "$BRANCH"
+          fi
+      - name: Fetch stars
+        id: fetch
+        run: python scripts/fetch.py
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+      - name: Rebuild and check
+        if: steps.fetch.outputs.changed == 'true'
+        run: |
+          python scripts/build.py
+          python -m unittest discover -s tests
+          python scripts/build.py --check
+      - name: Commit and open the pull request
+        if: steps.fetch.outputs.changed == 'true'
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          python scripts/build.py --summary > "$RUNNER_TEMP/summary.md"
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A
+          git commit -m "chore(stars): sync starred repos" -m "$(cat "$RUNNER_TEMP/summary.md")"
+          git push origin "$BRANCH"
+          body="$(cat "$RUNNER_TEMP/summary.md")
+
+          Sort each new star into a section in \`catalog/\`, run \`python scripts/build.py\`, push to this branch, then merge."
+          if [ -z "$(gh pr list --head "$BRANCH" --state open --json number --jq '.[].number')" ]; then
+            gh pr create --base main --head "$BRANCH" --title "chore(stars): sync starred repos" --body "$body"
+          else
+            gh pr edit "$BRANCH" --body "$body"
+          fi
