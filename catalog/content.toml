@@ -1,0 +1,87 @@
+order = 4
+emoji = "📣"
+title = "Content and personal brand"
+audience = "X posts, short videos, slides, newsletter, portfolio and GitHub profile"
+star_list = "📣 Content & Brand"
+
+[[sections]]
+title = "Video and short-form"
+[sections.repos]
+"mutonby/openshorts" = "Cut long videos into 9:16 shorts with subtitles: turn project demos into X and Reels clips"
+"heygen-com/hyperframes" = "AI video editor driven by Claude Code: edit footage by describing the changes"
+"OpenMontageInc/OpenMontage" = "Agentic production pipelines for full explainer videos"
+"browser-use/video-use" = "Edit videos with coding agents"
+"CapSoftware/Cap" = "Loom alternative: record project demos for Upwork proposals and posts"
+"JuneYaooo/rea-video" = "Break a viral video down shot by shot to reuse its format"
+"Comfy-Org/ComfyUI" = "Node-based image and video generation for thumbnails and visuals"
+"debpalash/VoiceStudio" = "Local voice cloning for voiceovers without ElevenLabs fees"
+"Anil-matcha/Open-Generative-AI" = "Image and video generation studio with many models"
+"Anil-matcha/open-genjutsu" = "Local AI video recasting"
+"pomber/stargazer" = "Star-milestone video for a repo: a ready-made launch post"
+
+[[sections]]
+title = "Social, writing and distribution"
+[sections.repos]
+"gitroomhq/postiz-app" = "Schedule X and LinkedIn posts in batches, with an agent"
+"twitter/the-algorithm" = "How X ranks posts: read it before planning your daily posting"
+"elvisun/newsjack" = "PR-team skills that turn news into timely posts and pitches"
+"blader/humanizer" = "Strip AI-sounding patterns from drafts before posting"
+"petergyang/no-ai-slop" = "A second pass for AI slop in writing"
+"languagetool-org/languagetool" = "Grammar and style check for posts and proposals"
+"f/prompts.chat" = "Prompt library for drafting and brainstorming"
+"HackerNews/API" = "Pull trending Hacker News topics for post ideas"
+"malgamves/CommunityWriterPrograms" = "Paid technical-writing programs: income plus links back to your work"
+
+[[sections]]
+title = "Newsletter and blog"
+[sections.repos]
+"TryGhost/Ghost" = "Blog and paid newsletter on your own domain"
+"knadh/listmonk" = "Self-hosted newsletter sending once the list grows"
+
+[[sections]]
+title = "Slides, diagrams and visuals"
+[sections.repos]
+"presenton/presenton" = "AI slide decks from a prompt: talks, client proposals and carousels"
+"tt-a1i/archify" = "Turn a plan or a codebase into a diagram for threads and READMEs"
+"excalidraw/excalidraw" = "Hand-drawn diagrams that do well in tech posts"
+"markmap/markmap" = "Markdown into mind maps for visual explainers"
+"JimmyLv/awesome-nano-banana" = "Image prompt examples for post visuals"
+"hr98w/awesome-sora-prompts" = "Video prompt examples"
+"neutraltone/awesome-stock-resources" = "Free stock photos and video"
+
+[[sections]]
+title = "Portfolio sites"
+[sections.repos]
+"emmabostian/developer-portfolios" = "Hundreds of portfolios to borrow ideas from"
+"dayinji/sen-3d-resume" = "Scroll-driven 3D résumé (MIT code, author's content excluded): a reference for TJ3D"
+"karngyan/karngyan.com" = "Personal site and blog template on TanStack Start and shadcn"
+"Gothsec/dark-minimal" = "Astro portfolio theme"
+
+[[sections]]
+title = "GitHub profile"
+[sections.repos]
+"abhisheknaiidu/awesome-github-profile-readme" = "Profile READMEs to copy ideas from"
+"coderjojo/creative-profile-readme" = ""
+"matiassingers/awesome-readme" = "README examples for your project repos, not just the profile"
+"Ileriayo/markdown-badges" = ""
+"alexandresanlim/Badges4-README.md-Profile" = ""
+"tandpfun/skill-icons" = ""
+"xandemon/developer-icons" = ""
+"simple-icons/simple-icons" = ""
+"ryo-ma/github-profile-trophy" = ""
+"Platane/snk" = ""
+"LuciNyan/pixel-profile" = ""
+"edgexhq/opbento" = ""
+"CatsJuice/ssr-contributions-img" = ""
+"nastyox/Repo-Roster" = ""
+"JasonEtco/activity-box" = ""
+"matchai/awesome-pinned-gists" = ""
+"maxam2017/productive-box" = ""
+"athul/waka-readme" = ""
+"anmol098/waka-readme-stats" = ""
+"th3c0d3br34ker/github-readme-info" = ""
+"pujux/badge-it" = ""
+"DenverCoder1/github-readme-youtube-cards" = ""
+"YouEclipse/steam-box" = ""
+"ArnavK-09/add-github-badge" = ""
+"ArnavK-09/readme-standards" = ""
