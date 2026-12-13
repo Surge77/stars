@@ -115,7 +115,7 @@ def readme(groups: list[Group], snapshot: dict, inbox: list[dict], gone: list[st
         "- `catalog/*.toml` says where each repo belongs and why. To sort a new star, add a line "
         "under the right section: `\"owner/name\" = \"what it does for you\"`.",
         "- `python scripts/build.py` regenerates this README and `groups/`. "
-        "`python scripts/sync_lists.py --apply` adds sorted repos to the matching GitHub star lists.",
+        "`python scripts/sync_lists.py --apply` puts each repo in the GitHub star list its section names (one list per repo).",
         "- 🗄️ archived · 💤 no commits for over a year.",
     ]
     return "\n".join(out) + "\n"

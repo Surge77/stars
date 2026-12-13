@@ -22,5 +22,5 @@ Empty: every star is sorted.
 
 - `data/stars.json` is a snapshot of the stars. Every Monday the `sync` workflow refreshes it and opens a pull request when stars were added or removed.
 - `catalog/*.toml` says where each repo belongs and why. To sort a new star, add a line under the right section: `"owner/name" = "what it does for you"`.
-- `python scripts/build.py` regenerates this README and `groups/`. `python scripts/sync_lists.py --apply` adds sorted repos to the matching GitHub star lists.
+- `python scripts/build.py` regenerates this README and `groups/`. `python scripts/sync_lists.py --apply` puts each repo in the GitHub star list its section names (one list per repo).
 - 🗄️ archived · 💤 no commits for over a year.
