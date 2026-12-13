@@ -1,0 +1,100 @@
+import sys
+import tempfile
+import unittest
+from pathlib import Path
+
+ROOT = Path(__file__).resolve().parent.parent
+sys.path.insert(0, str(ROOT / "scripts"))
+
+from catalog import CatalogError, load_catalog, load_group  # noqa: E402
+from sync_lists import plan  # noqa: E402
+
+GROUP = """order = {order}
+emoji = "🤖"
+title = "Group {order}"
+audience = "Someone"
+star_list = "💼 Client Work"
+
+[[sections]]
+title = "First"
+[sections.repos]
+{repos}
+"""
+
+
+def write(directory: Path, name: str, order: int, repos: str) -> Path:
+    path = directory / f"{name}.toml"
+    path.write_text(GROUP.format(order=order, repos=repos), encoding="utf-8")
+    return path
+
+
+class CatalogTest(unittest.TestCase):
+    def setUp(self) -> None:
+        self.tmp = tempfile.TemporaryDirectory()
+        self.dir = Path(self.tmp.name)
+
+    def tearDown(self) -> None:
+        self.tmp.cleanup()
+
+    def test_loads_sections_in_file_order(self) -> None:
+        group = load_group(write(self.dir, "ai", 1, '"b/two" = "note"\n"a/one" = ""'))
+        self.assertEqual(group.slug, "ai")
+        self.assertEqual(group.repos(), ["b/two", "a/one"])
+        self.assertEqual(group.sections[0].repos["b/two"], "note")
+        self.assertEqual(group.star_list, "💼 Client Work")
+
+    def test_groups_sorted_by_order(self) -> None:
+        write(self.dir, "a", 2, '"x/a" = ""')
+        write(self.dir, "b", 1, '"x/b" = ""')
+        self.assertEqual([g.slug for g in load_catalog(self.dir)], ["b", "a"])
+
+    def test_repo_in_two_groups_is_an_error(self) -> None:
+        write(self.dir, "a", 1, '"Owner/Repo" = ""')
+        write(self.dir, "b", 2, '"owner/repo" = ""')
+        with self.assertRaisesRegex(CatalogError, "is in both"):
+            load_catalog(self.dir)
+
+    def test_bad_repo_name_and_duplicate_order(self) -> None:
+        write(self.dir, "a", 1, '"not-a-repo" = ""')
+        write(self.dir, "b", 1, '"x/y" = ""')
+        with self.assertRaises(CatalogError) as caught:
+            load_catalog(self.dir)
+        self.assertIn("not owner/name", str(caught.exception))
+        self.assertIn("order 1 also used", str(caught.exception))
+
+    def test_missing_field_unknown_key_and_empty_section(self) -> None:
+        (self.dir / "a.toml").write_text('order = 1\nemoji = "x"\ntitle = "t"\n', encoding="utf-8")
+        with self.assertRaisesRegex(CatalogError, "missing 'audience'"):
+            load_group(self.dir / "a.toml")
+        (self.dir / "b.toml").write_text(
+            'order = 1\nemoji = "x"\ntitle = "t"\naudience = "a"\ncolour = "red"\n', encoding="utf-8"
+        )
+        with self.assertRaisesRegex(CatalogError, "unknown keys"):
+            load_group(self.dir / "b.toml")
+        (self.dir / "c.toml").write_text(
+            'order = 1\nemoji = "x"\ntitle = "t"\naudience = "a"\n[[sections]]\ntitle = "s"\n',
+            encoding="utf-8",
+        )
+        with self.assertRaisesRegex(CatalogError, "has no repos"):
+            load_group(self.dir / "c.toml")
+
+    def test_broken_toml_names_the_file(self) -> None:
+        (self.dir / "bad.toml").write_text("order = = 1", encoding="utf-8")
+        with self.assertRaisesRegex(CatalogError, "bad.toml"):
+            load_group(self.dir / "bad.toml")
+
+    def test_real_catalogue_is_valid(self) -> None:
+        groups = load_catalog(ROOT / "catalog")
+        self.assertGreater(sum(len(g.repos()) for g in groups), 0)
+
+
+class ListPlanTest(unittest.TestCase):
+    def test_keeps_existing_lists_and_skips_members(self) -> None:
+        lists = {"💼 Client Work": "L1", "🛠️ Tools": "L2"}
+        member = {"a/one": {"L2"}, "b/two": {"L1"}}
+        wanted = {"A/One": "💼 Client Work", "b/two": "💼 Client Work", "c/three": "💼 Client Work"}
+        self.assertEqual(plan(wanted, lists, member), {"A/One": ["L1", "L2"], "c/three": ["L1"]})
+
+
+if __name__ == "__main__":
+    unittest.main()
