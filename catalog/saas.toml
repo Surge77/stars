@@ -1,0 +1,131 @@
+order = 3
+emoji = "🚀"
+title = "Own SaaS products"
+audience = "Building, launching and growing products of your own"
+star_list = "🚀 Products & Brand"
+
+[[sections]]
+title = "Shipped"
+[sections.repos]
+"Surge77/DevTrends" = "Daily technology scores, live at devtrends.pro"
+
+[[sections]]
+title = "Code-graph tools to benchmark against"
+[sections.repos]
+"Graphify-Labs/graphify" = "The market leader: code, docs and schemas into a queryable graph. Track its features and pricing"
+"Egonex-AI/Understand-Anything" = "Teaching-first code graphs; study its onboarding flow"
+"tirth8205/code-review-graph" = "Local-first code graph over MCP and CLI, aimed at reviews"
+"zilliztech/claude-context" = "The vector-search take on codebase context for Claude Code"
+"coderamp-labs/gitingest" = "The simplest approach (whole repo into one prompt): the baseline a graph has to beat"
+
+[[sections]]
+title = "Backend and data"
+[sections.repos]
+"supabase/supabase" = "Postgres, auth and storage: the default backend for a new product"
+"appwrite/appwrite" = "Open-source backend when you want everything self-hosted"
+"vercel/turborepo" = "Monorepo builds once a product has web, API and shared packages"
+"localstack/localstack" = "Test AWS code locally without a cloud bill"
+"questdb/questdb" = "Time-series database for metric-heavy products like DevTrends"
+"judge0/judge0" = "Sandboxed code execution for an edtech or interview-practice product"
+"yosriady/awesome-api-devtools" = "Tools for designing, testing and documenting your API"
+"open-guides/og-aws" = "Practical AWS guide for when you outgrow free tiers"
+
+[[sections]]
+title = "Starters and reference apps"
+[sections.repos]
+"sujjeee/starter" = "Next.js, shadcn and Supabase starter for fast MVPs"
+"Puskar-Roy/create-my-api" = "CLI that scaffolds a backend project"
+"realworld-apps/realworld" = "The same Medium clone in many stacks: compare architectures before choosing one"
+"code100x/cms" = "100xDevs course platform: video, auth and payments in one real codebase"
+"100xdevs-cohort-2/paytm" = "Wallet and peer-to-peer transfer flow"
+"EzeibekweEmma/google-drive-clone" = "File upload, folders and sharing"
+"Abhinavhaldiya/FinPilot" = "Expense approval workflow: a small B2B product shape"
+"abhisek247767/PeopleHub-Frontend" = "Employee management portal"
+"abhirajadhikary06/eventstack" = ""
+"adityagarwal15/JobSync" = ""
+"SrigadaAkshayKumar/stock" = ""
+"Amarjha01/InfantCareCompass" = ""
+"opensource-society/CodeClip" = ""
+"abhisek2004/Dev-Elevate" = ""
+"iaadillatif/techxninjas-client" = ""
+"Aestheticsuraj234/orbital-cli-dev" = ""
+"forem/forem" = "The dev.to codebase: reference for a community product"
+
+[[sections]]
+title = "UI kits and components"
+[sections.repos]
+"shadcn-ui/ui" = "Default component base for your products"
+"tailwindlabs/tailwindcss" = ""
+"magicuidesign/magicui" = "Animated sections for landing pages"
+"DavidHDev/react-bits" = "Animated, interactive React components"
+"nolly-studio/cult-ui" = ""
+"heroui-inc/heroui" = ""
+"saadeghi/daisyui" = ""
+"themesberg/flowbite" = ""
+"karthikmudunuri/eldoraui" = ""
+"arihantcodes/spectrum-ui" = ""
+"empirecodefoundation/ui" = ""
+"VineeTagarwaL-code/v3cn-docs" = ""
+"thedevdojo/pines" = ""
+"framework7io/framework7" = "Mobile app UI when a product needs an iOS or Android shell"
+"nostalgic-css/NES.css" = ""
+"storybookjs/storybook" = "Build and document components in isolation once a product has a design system"
+"brillout/awesome-react-components" = ""
+"aniftyco/awesome-tailwindcss" = ""
+
+[[sections]]
+title = "Animation, icons and effects"
+[sections.repos]
+"motiondivision/motion" = "The animation library for React"
+"lucide-icons/lucide" = ""
+"pqoqubbw/icons" = ""
+"primer/octicons" = ""
+"bossadizenith/ground-v2" = ""
+"Motion-Provider/motion-provider" = ""
+"nolimits4web/atropos" = ""
+"hexagoncircle/pixel-canvas" = ""
+"ibelick/background-snippets" = ""
+"ruucm/shadergradient" = ""
+
+[[sections]]
+title = "Design and landing pages"
+[sections.repos]
+"penpot/penpot" = "Open-source Figma for product mockups"
+"bradtraversy/design-resources-for-developers" = "Stock images, fonts, palettes and templates"
+"goabstract/Awesome-Design-Tools" = ""
+"yashvikram30/saas-landing-page" = "SaaS landing page reference"
+"hanuchaudhary/tuf-landing" = "Landing page reference"
+
+[[sections]]
+title = "Libraries"
+[sections.repos]
+"bestofjs/bestofjs" = "Compare JavaScript libraries before adding a dependency"
+"react-hook-form/react-hook-form" = ""
+"jquense/yup" = ""
+"lingodotdev/lingo.dev" = "Translate a product into Hindi and Marathi to reach local markets"
+"vadimdemedes/ink" = "Build polished CLI products with React"
+"Munter/subfont" = ""
+"DefinitelyTyped/DefinitelyTyped" = ""
+
+[[sections]]
+title = "Launch, growth and analytics"
+[sections.repos]
+"umami-software/umami" = "Privacy-first analytics for product sites"
+"every-app/open-seo" = "Keyword and backlink research without paying for Ahrefs"
+"dubinc/dub.link" = "Short links with attribution: see which post brought the signups"
+"ripienaar/free-for-dev" = "Free tiers that keep an MVP at zero cost"
+"DigitalPlatDev/FreeDomain" = "Free domains and DNS for MVP experiments before buying a domain"
+
+[[sections]]
+title = "Ideas and market research"
+[sections.repos]
+"public-apis/public-apis" = "Free APIs to build product ideas without a data budget"
+"ZhuLinsen/daily_stock_analysis" = "LLM stock analysis with scheduled alerts: a template for paid niche-alert products"
+"HKUDS/DeepTutor" = "Personalized AI tutoring: reference for an edtech product"
+"THU-MAIC/OpenMAIC" = "Multi-agent classroom: another edtech reference"
+
+[[sections]]
+title = "Founder reading"
+[sections.repos]
+"subhashchy/The-Accidental-CTO" = "How Dukaan scaled to a million stores: an Indian SaaS scaling story"
+"kuchin/awesome-cto" = "Running the technical side of a company"

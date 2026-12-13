@@ -1,0 +1,43 @@
+order = 7
+emoji = "🔭"
+title = "Radar"
+audience = "Interesting, but no business use yet. Look again now and then"
+
+[[sections]]
+title = "AI research and experiments"
+[sections.repos]
+"karpathy/autoresearch" = ""
+"p-e-w/heretic" = ""
+"666ghj/MiroFish" = ""
+"OpenMined/PySyft" = ""
+"earthtojake/text-to-cad" = ""
+"jundot/omlx" = "Apple Silicon only"
+"milind-soni/OpenMausBot" = ""
+"sohzm/cheating-daddy" = ""
+"CommandDash/commanddash" = ""
+
+[[sections]]
+title = "Security and OSINT"
+[sections.repos]
+"BitterSecurity/Decepticon" = ""
+"sherlock-project/sherlock" = ""
+"morluto/rea" = ""
+"HunxByts/GhostTrack" = ""
+"koala73/worldmonitor" = ""
+"bilawalsidhu/gods-eye-view" = ""
+"calesthio/Crucix" = ""
+"ruvnet/RuView" = ""
+
+[[sections]]
+title = "Odds and ends"
+[sections.repos]
+"altic-dev/FluidVoice" = "macOS only; Handy covers this on Windows"
+"omacom/omarchy" = ""
+"HeyPuter/puter" = ""
+"lukechilds/dockerpi" = ""
+"kubeshop/monokle" = ""
+"metriport/metriport" = ""
+"EfficientStreet/youtube-subscriptions-ingest" = ""
+"pemattern/tui-shader" = ""
+"Annihil/github-spray" = "Novelty only: faked activity costs trust if a recruiter notices"
+"artiebits/fake-git-history" = "Novelty only: faked activity costs trust if a recruiter notices"

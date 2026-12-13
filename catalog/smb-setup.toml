@@ -1,0 +1,56 @@
+order = 2
+emoji = "🏪"
+title = "Open-source setups for small businesses"
+audience = "Installing, hosting and looking after self-hosted tools for small businesses, as a service with a monthly fee"
+star_list = "💼 Client Work"
+
+[[sections]]
+title = "Hosting and care plans"
+[sections.repos]
+"coollabsio/coolify" = "Self-hosted Vercel and Heroku: run every tool below for a client on one cheap VPS"
+"dokku/dokku" = "Lighter Heroku-style PaaS for single-app clients"
+"louislam/uptime-kuma" = "Watch every client install and sell it as a monthly care plan; also the benchmark for Uptick"
+"Infisical/infisical" = "Keep each client's passwords and API keys out of config files"
+"nginx/nginx" = "Reverse proxy and TLS in front of client apps"
+"dgtlmoon/changedetection.io" = "Alerts when a competitor's prices or pages change: an easy add-on for shops"
+"rustdesk/rustdesk" = "Self-hosted remote desktop for supporting a client's staff"
+
+[[sections]]
+title = "Sales, CRM and customer support"
+[sections.repos]
+"twentyhq/twenty" = "Modern open-source Salesforce to set up for sales teams"
+"frappe/crm" = "Simpler CRM that pairs with Frappe HRMS for clients who want one stack"
+"trycompai/crm" = "CRM built for AI agents: pitch it together with an automation retainer"
+"chatwoot/chatwoot" = "Shared inbox for WhatsApp, email and website chat; plug a support agent in later"
+"baptisteArno/typebot.io" = "Chatbot builder for lead capture and FAQs on a client's website"
+"formbricks/formbricks" = "Surveys and feedback forms without Typeform fees"
+"calcom/cal.diy" = "Booking pages for clinics, tutors and consultants; use it for your own client calls too"
+"documenso/documenso" = "E-signatures for quotes and contracts; sign your own freelance contracts with it"
+
+[[sections]]
+title = "Finance, HR and operations"
+[sections.repos]
+"invoiceninja/invoiceninja" = "Invoices, quotes and time tracking; also covers your own freelance billing"
+"frappe/hrms" = "HR and payroll for small teams"
+"inventree/InvenTree" = "Stock and parts tracking for workshops and small manufacturers"
+"paperless-ngx/paperless-ngx" = "Scan and file every paper document; sell RAG search over the archive as an add-on"
+"metabase/metabase" = "Dashboards on top of a client's database in an afternoon"
+"nocodb/nocodb" = "Airtable-style sheets over a real database for non-technical staff"
+"traccar/traccar" = "GPS tracking for delivery and field-service fleets"
+"blakeblackshear/frigate" = "Smart CCTV with local object detection for shops and offices"
+"ActivityWatch/activitywatch" = "Automatic time tracking; also logs your own billable hours"
+"immich-app/immich" = "Private photo and video library for studios and agencies"
+
+[[sections]]
+title = "Team workspace"
+[sections.repos]
+"nextcloud/server" = "Files, calendar and office documents without Google Workspace fees"
+"AppFlowy-IO/AppFlowy" = "Notion-style wiki and projects, self-hosted"
+"NYLLON-SOFTWARE/ember" = "Slack-style team chat with one-click deploy to Cloudflare"
+
+[[sections]]
+title = "Where to find more"
+[sections.repos]
+"awesome-selfhosted/awesome-selfhosted" = "The master list: check it when a client asks for a tool you don't know yet"
+"btw-so/open-source-alternatives" = "Open alternatives listed by paid product: match what the client pays for today"
+"every-app/every-app" = "Another directory of open-source alternatives"

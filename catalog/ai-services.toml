@@ -1,0 +1,106 @@
+order = 1
+emoji = "🤖"
+title = "AI services for clients"
+audience = "Freelance AI work: RAG over a client's documents, custom MCP servers, agents and automations, app rescue"
+star_list = "💼 Client Work"
+
+[[sections]]
+title = "RAG over client documents"
+[sections.repos]
+"pathwaycom/serviette" = "No-code RAG server that stays in sync with a folder: the fastest way to ship a docs Q&A pilot"
+"docling-project/docling" = "Parse client PDFs, Word files and slides into clean structured text before chunking"
+"opendatalab/MinerU" = "Second parser for scanned or table-heavy PDFs where Docling struggles"
+"lfnovo/open-notebook" = "Self-hosted NotebookLM: a ready demo to show a RAG client before any custom work"
+"Tencent/WeKnora" = "Full RAG knowledge platform to self-host when the client wants a UI, not an API"
+"qdrant/qdrant" = "Vector database to self-host per client; payload filters keep each tenant's data apart"
+"NirDiamant/RAG_Techniques" = "Reranking, query rewriting and chunking recipes for when the first answers are weak"
+"cocoindex-io/cocoindex" = "Incremental indexing, so changed client files re-embed without a full rebuild"
+"pathwaycom/pathway" = "Streaming pipelines for RAG over live sources such as tickets, chats and feeds"
+"memvid/memvid" = "Single-file memory instead of a vector database: a cheap option for small clients"
+"NVIDIA/auto-ontology" = "Graph reasoning layer over client data for questions plain RAG answers badly"
+"ray-project/llm-applications" = "Production RAG guide: evaluation, chunk sizes and cost trade-offs"
+"bragai/bRAG-langchain" = "Notebook walkthrough of RAG building blocks to brush up before a client call"
+
+[[sections]]
+title = "Agent platforms and automation"
+[sections.repos]
+"langgenius/dify" = "Visual agent and RAG builder: deliver internal assistants the client's team can edit themselves"
+"activepieces/activepieces" = "Open-source Zapier with about 400 MCP pieces: sell workflow automation as a retainer"
+"langbot-app/LangBot" = "Put a client's agent inside Discord, Telegram, Slack or LINE"
+"mastra-ai/mastra" = "TypeScript agent framework with workflows and memory that fits a Next.js stack"
+"i-am-bee/beeai-framework" = "Agent framework in Python and TypeScript for production builds"
+"alexfazio/crewAI-quickstart" = "CrewAI recipes for quick multi-agent demos"
+"hindsightai/hindsight" = "Long-term memory for client agents that should learn across sessions"
+"volcengine/OpenViking" = "Context database that unifies memory, RAG and skills for larger agent builds"
+
+[[sections]]
+title = "Agent interfaces"
+[sections.repos]
+"CopilotKit/CopilotKit" = "Drop an in-app copilot into a client's React product"
+"thesysdev/openui" = "Generative UI: the agent answers with components instead of walls of text"
+
+[[sections]]
+title = "Web data and browser agents"
+[sections.repos]
+"firecrawl/firecrawl" = "Turns websites into LLM-ready Markdown: the web layer under most client agents"
+"D4Vinci/Scrapling" = "Python scraping framework for jobs that need adaptive selectors and scale"
+"browser-use/browser-use" = "Agents that click through websites for clients whose tools have no API"
+"Panniantong/Agent-Reach" = "Read access to X, Reddit, YouTube and GitHub for research and monitoring bots"
+"daijro/camoufox" = "Anti-detect Firefox for scraping jobs blocked by bot walls; check the site's terms first"
+
+[[sections]]
+title = "Custom MCP servers"
+[sections.repos]
+"modelcontextprotocol/servers" = "Official reference servers: fork one as the starting point of each custom MCP job"
+"exa-labs/exa-mcp-server" = "A commercial MCP server done well: copy its tool design and README for client handoffs"
+
+[[sections]]
+title = "Voice agents and speech"
+[sections.repos]
+"pipecat-ai/pipecat" = "Realtime voice agents: phone receptionists and booking bots for clinics and shops"
+"m-bain/whisperX" = "Transcribe client calls and meetings with word timestamps and speaker labels"
+
+[[sections]]
+title = "Models, serving and evals"
+[sections.repos]
+"BerriAI/litellm" = "One gateway for 100+ model APIs, with a budget and key per client"
+"langfuse/langfuse" = "Tracing and evals to show a client what their agent did and what it cost"
+"promptfoo/promptfoo" = "Regression tests and red-teaming for prompts before each client release"
+"EleutherAI/lm-evaluation-harness" = "Benchmark open models before recommending one to a client"
+"vllm-project/vllm" = "Serve open models on the client's own GPU when data can't leave their network"
+"unslothai/unsloth" = "Fine-tune a small model when prompting alone doesn't reach the client's bar"
+"huggingface/transformers" = "Load and run any open model; most other tools build on it"
+"Niko1221/Strata" = "Run large models on consumer hardware: privacy-first demos from a laptop"
+"magnitudedev/magnitude" = "Spread a model across GPU, RAM and SSD to run bigger models on cheap machines"
+
+[[sections]]
+title = "Data and forecasting for clients"
+[sections.repos]
+"google-research/timesfm" = "Pretrained forecasting: sales and demand forecasts from a client's history without training"
+"business-science/ai-data-science-team" = "Agent team for routine data analysis: speeds up small analytics jobs"
+"mckinsey/vizro" = "Python dashboards that look client-ready with little front-end work"
+"mljar/supertree" = "Interactive decision-tree charts to explain a model to non-technical clients"
+"tomkwok/calplot" = "Calendar heatmaps for time-series reports"
+
+[[sections]]
+title = "App rescue and audits"
+[sections.repos]
+"cloudflare/security-audit-skill" = "Multi-phase security audit with verified findings: the first pass on any rescued app"
+"alibaba/open-code-review" = "Code review for large inherited codebases"
+"The-PR-Agent/pr-agent" = "Automated PR reviews to leave running on the client's repo after the rescue"
+"goldbergyoni/nodebestpractices" = "Checklist for auditing a client's Node.js backend"
+"thedaviddias/Front-End-Checklist" = "Checklist for auditing a client's front end before handoff"
+
+[[sections]]
+title = "Idea bank and reference builds"
+[sections.repos]
+"Shubhamsaboo/awesome-llm-apps" = "100+ working agent and RAG apps: borrow a demo for a proposal"
+"ashishpatel26/500-AI-Agents-Projects" = "Agent use cases sorted by industry: pick niches to pitch"
+"Arindam200/awesome-ai-apps" = "More RAG and agent examples to adapt into demos"
+"patchy631/ai-engineering-hub" = "Tutorials for real-world agent apps"
+"openai/openai-cookbook" = "API recipes; most of the patterns carry over to Claude"
+"anthropics/financial-services" = "Anthropic's reference agents for finance work: a template for industry-specific offers"
+"msitarzewski/agency-agents" = "Role agents for frontend, marketing and sales: ideas for packaging an AI agency"
+"CommandCodeAI/langbase-examples" = "Serverless agent, pipe and memory examples"
+"zaidmukaddam/scira" = "Minimal AI search engine to adapt into a client research tool"
+"karpathy/llm-council" = "Several models answer and review each other: a pattern for high-stakes client Q&A"

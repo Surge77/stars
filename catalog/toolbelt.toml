@@ -1,0 +1,142 @@
+order = 5
+emoji = "🧰"
+title = "Builder toolbelt"
+audience = "Tools that make you faster in every business above: coding agents, skills, context and the terminal"
+
+[[sections]]
+title = "Coding agents and harnesses"
+[sections.repos]
+"anthropics/claude-code" = "Your main coding agent"
+"NousResearch/hermes-agent" = ""
+"charmbracelet/crush" = ""
+"continuedev/continue" = ""
+"Twigpine/openclaude" = ""
+"1jehuang/jcode" = ""
+"deepseek-ai/deepseek-harness" = ""
+"andrewyng/openworker" = "Desktop agent for research, writing, code review and tasks across your tools"
+"odysseus-dev/odysseus" = "Self-hosted AI workspace for chat, agents, documents, email and calendar"
+"mindsdb/mindshub" = "Agent workspace for knowledge work and coding"
+"stablyai/orca" = "Run a fleet of agents on your own subscriptions"
+"paperclipai/paperclip" = ""
+"warpdotdev/warp" = ""
+"frankbria/ralph-claude-code" = "Autonomous development loop for Claude Code"
+"max-sixty/worktrunk" = "Git worktrees for running agents in parallel"
+"timharris707/modeldeck" = "Usage limits across Claude Code and Codex accounts (macOS only)"
+"phone-harness/phone-harness" = ""
+
+[[sections]]
+title = "Free and cheap model access"
+[sections.repos]
+"tashfeenahmed/freellmapi" = "Many free LLM providers behind one API: cheap batch jobs and prototypes"
+"Alishahryar1/free-claude-code" = "Coding harnesses on free tokens; check each provider's terms"
+
+[[sections]]
+title = "Spec-driven workflows"
+[sections.repos]
+"github/spec-kit" = ""
+"gsd-build/get-shit-done" = ""
+"bmad-code-org/BMAD-METHOD" = ""
+"eyaltoledano/claude-task-master" = ""
+
+[[sections]]
+title = "Agent skills and plugins"
+[sections.repos]
+"anthropics/skills" = "Official skills, and the format to follow when you write your own"
+"obra/superpowers" = ""
+"mattpocock/skills" = ""
+"addyosmani/agent-skills" = ""
+"garrytan/gstack" = ""
+"affaan-m/ECC" = ""
+"wshobson/agents" = ""
+"davila7/claude-code-templates" = ""
+"anthropics/knowledge-work-plugins" = ""
+"shanraisshan/claude-code-best-practice" = ""
+"JuliusBrussee/caveman" = ""
+"DietrichGebert/ponytail" = ""
+"ayghri/i-have-adhd" = ""
+"EfficientStreet/hindsight" = ""
+"humanlayer/skills" = "Claude Code skills from HumanLayer"
+"jsmastery-pro/skills" = ""
+"vudovn/ag-kit" = "Agent kit with rules, skills and workflows, built for Antigravity"
+"openai/skills" = ""
+"openai/plugins" = ""
+"JetBrains/go-modern-guidelines" = ""
+"K-Dense-AI/scientific-agent-skills" = ""
+"numman-ali/openskills" = ""
+"NVIDIA/SkillSpector" = "Scan a skill for malicious patterns before installing it"
+"ComposioHQ/awesome-claude-skills" = ""
+"sickn33/agentic-awesome-skills" = ""
+"VoltAgent/awesome-openclaw-skills" = ""
+"PatrickJS/awesome-cursorrules" = ""
+
+[[sections]]
+title = "Design skills for agents"
+[sections.repos]
+"Leonxlnx/taste-skill" = "Give generated UI taste: client sites and product pages that don't look templated"
+"pbakaus/impeccable" = ""
+"emilkowalski/skills" = ""
+"nexu-io/open-design" = ""
+"jakubkrehel/skills" = ""
+"MengTo/Skills" = ""
+"Owl-Listener/designer-skills" = ""
+"ConardLi/garden-skills" = ""
+"elayadesign/ai-design-skills" = "Design skills for Claude Code, Cursor and Codex"
+"zanwei/design-dna" = ""
+"codeswithroh/tastemaker" = ""
+"nateherkai/scroll-craft" = ""
+"VoltAgent/awesome-design-md" = "Brand DESIGN.md files to drop into a project so agents match a look"
+"21st-dev/magic-mcp" = ""
+"JCodesMore/ai-website-cloner-template" = "Rebuild a reference site with agents as a starting point; never ship a copy of someone's brand"
+
+[[sections]]
+title = "Context, memory and token savings"
+[sections.repos]
+"upstash/context7" = ""
+"thedotmack/claude-mem" = ""
+"mksglu/context-mode" = ""
+"vercel-labs/opensrc" = ""
+"andrewyng/context-hub" = "Curated, versioned docs for coding agents"
+"drona23/claude-token-efficient" = ""
+"alexgreensh/token-optimizer" = ""
+"nadimtuhin/claude-token-optimizer" = ""
+"wilpel/caveman-compression" = ""
+"Artistsyn/cortex_suite" = ""
+
+[[sections]]
+title = "Agent tools"
+[sections.repos]
+"vercel-labs/agent-browser" = ""
+"HKUDS/CLI-Anything" = ""
+
+[[sections]]
+title = "Terminal and editor"
+[sections.repos]
+"BurntSushi/ripgrep" = ""
+"hoppscotch/hoppscotch" = "API client for testing client and product APIs"
+"freeCodeCamp/devdocs" = ""
+"cjpais/Handy" = "Offline speech-to-text for dictating prompts and notes"
+"ohmyzsh/ohmyzsh" = ""
+"o2sh/onefetch" = ""
+"NvChad/NvChad" = ""
+"folke/snacks.nvim" = ""
+"rockerBOO/awesome-neovim" = ""
+"nvzone/showkeys" = ""
+"smolck/uivonim" = ""
+"anuragak021/Neovim" = ""
+
+[[sections]]
+title = "Back office"
+[sections.repos]
+"Onyx-Dev-Labs/doodle-note" = "Local meeting notes for client calls"
+"karakeep-app/karakeep" = "Bookmark everything with AI tags"
+
+[[sections]]
+title = "Quick references"
+[sections.repos]
+"jlevy/the-art-of-command-line" = ""
+"trimstray/the-book-of-secret-knowledge" = ""
+"tiimgreen/github-cheat-sheet" = ""
+"rstacruz/cheatsheets" = ""
+"Chalarangelo/30-seconds-of-code" = ""
+"LeCoupa/awesome-cheatsheets" = ""
+"sdmg15/Best-websites-a-programmer-should-visit" = ""

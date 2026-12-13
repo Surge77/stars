@@ -1,0 +1,5046 @@
+{
+ "user": "Surge77",
+ "fetched": "2026-12-13T05:53:29Z",
+ "stars": [
+  {
+   "repo": "frappe/hrms",
+   "url": "https://github.com/frappe/hrms",
+   "description": "Open Source HR and Payroll Software",
+   "stars": 9252,
+   "language": "Python",
+   "archived": false,
+   "pushed": "2026-12-11T11:38:17Z",
+   "starred": "2026-12-13T05:21:16Z"
+  },
+  {
+   "repo": "traccar/traccar",
+   "url": "https://github.com/traccar/traccar",
+   "description": "Open source GPS tracking platform - self-hosted or managed, 200+ device protocols",
+   "stars": 8314,
+   "language": "Java",
+   "archived": false,
+   "pushed": "2026-12-11T11:02:00Z",
+   "starred": "2026-12-13T05:21:11Z"
+  },
+  {
+   "repo": "baptisteArno/typebot.io",
+   "url": "https://github.com/baptisteArno/typebot.io",
+   "description": "💬 Typebot is a powerful chatbot builder that you can self-host.",
+   "stars": 10729,
+   "language": "TypeScript",
+   "archived": false,
+   "pushed": "2026-12-10T19:00:03Z",
+   "starred": "2026-12-13T05:20:57Z"
+  },
+  {
+   "repo": "inventree/InvenTree",
+   "url": "https://github.com/inventree/InvenTree",
+   "description": "Open Source Inventory Management System",
+   "stars": 8175,
+   "language": "Python",
+   "archived": false,
+   "pushed": "2026-12-12T20:03:37Z",
+   "starred": "2026-12-13T05:20:52Z"
+  },
+  {
+   "repo": "blakeblackshear/frigate",
+   "url": "https://github.com/blakeblackshear/frigate",
+   "description": "NVR with realtime local object detection for IP cameras",
+   "stars": 38550,
+   "language": "Python",
+   "archived": false,
+   "pushed": "2026-12-11T19:07:53Z",
+   "starred": "2026-12-13T05:20:47Z"
+  },
+  {
+   "repo": "ActivityWatch/activitywatch",
+   "url": "https://github.com/ActivityWatch/activitywatch",
+   "description": "The best free and open-source automated time tracker. Cross-platform, extensible, privacy-focused.",
+   "stars": 20053,
+   "language": "Python",
+   "archived": false,
+   "pushed": "2026-12-11T15:32:07Z",
+   "starred": "2026-12-13T05:20:37Z"
+  },
+  {
+   "repo": "louislam/uptime-kuma",
+   "url": "https://github.com/louislam/uptime-kuma",
+   "description": "A fancy self-hosted monitoring tool",
+   "stars": 95486,
+   "language": "JavaScript",
+   "archived": false,
+   "pushed": "2026-12-13T00:05:25Z",
+   "starred": "2026-12-13T05:20:30Z"
+  },
+  {
+   "repo": "dgtlmoon/changedetection.io",
+   "url": "https://github.com/dgtlmoon/changedetection.io",
+   "description": "Best and simplest tool for website change detection, web page monitoring, and website change alerts. Perfect for tracking content changes, price drops, restock alerts, and website defacement monitoring— MCP included! all for free or enjoy our SaaS plan!",
+   "stars": 36367,
+   "language": "Python",
+   "archived": false,
+   "pushed": "2026-12-12T14:01:39Z",
+   "starred": "2026-12-13T05:20:26Z"
+  },
+  {
+   "repo": "earthtojake/text-to-cad",
+   "url": "https://github.com/earthtojake/text-to-cad",
+   "description": "Design physical products with AI",
+   "stars": 28614,
+   "language": "Python",
+   "archived": false,
+   "pushed": "2026-12-12T04:58:45Z",
+   "starred": "2026-12-13T05:20:19Z"
+  },
+  {
+   "repo": "lfnovo/open-notebook",
+   "url": "https://github.com/lfnovo/open-notebook",
+   "description": "An Open Source implementation of Notebook LM with more flexibility and features",
+   "stars": 42810,
+   "language": "TypeScript",
+   "archived": false,
+   "pushed": "2026-12-12T14:55:17Z",
+   "starred": "2026-12-13T05:20:15Z"
+  },
+  {
+   "repo": "HKUDS/DeepTutor",
+   "url": "https://github.com/HKUDS/DeepTutor",
+   "description": "DeepTutor: Lifelong Personalized Tutoring. Open-Source Docs: https://deeptutor.info",
+   "stars": 67098,
+   "language": "Python",
+   "archived": false,
+   "pushed": "2026-12-13T00:31:36Z",
+   "starred": "2026-12-13T05:20:07Z"
+  },
+  {
+   "repo": "OpenMontageInc/OpenMontage",
+   "url": "https://github.com/OpenMontageInc/OpenMontage",
+   "description": "World's first open-source, agentic video production system. 12 production pipelines, 100+ tools, 700+ agent skill and production-knowledge files. Turn your AI coding assistant into a full video production studio.",
+   "stars": 87248,
+   "language": "Python",
+   "archived": false,
+   "pushed": "2026-12-11T17:44:34Z",
+   "starred": "2026-12-13T05:20:02Z"
+  },
+  {
+   "repo": "formbricks/formbricks",
+   "url": "https://github.com/formbricks/formbricks",
+   "description": "The Open Source Qualtrics Alternative",
+   "stars": 13371,
+   "language": "TypeScript",
+   "archived": false,
+   "pushed": "2026-12-13T04:45:16Z",
+   "starred": "2026-12-13T05:19:51Z"
+  },
+  {
+   "repo": "heygen-com/hyperframes",
+   "url": "https://github.com/heygen-com/hyperframes",
+   "description": "Open-source AI video editor: edit your own footage, or create and remake any video with Claude Code, Codex or the free Studio app. Write HTML, render MP4. By HeyGen.",
+   "stars": 100215,
+   "language": "TypeScript",
+   "archived": false,
+   "pushed": "2026-12-13T05:52:17Z",
+   "starred": "2026-12-13T05:19:46Z"
+  },
+  {
+   "repo": "activepieces/activepieces",
+   "url": "https://github.com/activepieces/activepieces",
+   "description": "AI Agents & MCPs & AI Workflow Automation • (~400 MCP servers for AI agents) • AI Automation / AI Agent with MCPs • AI Workflows & AI Agents • MCPs for AI Agents",
+   "stars": 26050,
+   "language": "TypeScript",
+   "archived": false,
+   "pushed": "2026-12-12T22:02:47Z",
+   "starred": "2026-12-13T05:19:42Z"
+  },
+  {
+   "repo": "firecrawl/firecrawl",
+   "url": "https://github.com/firecrawl/firecrawl",
+   "description": "Firecrawl is the knowledge infrastructure to make your agents smarter. It connects your agents to the web, and to Alexandria, our library of everything else.",
+   "stars": 219835,
+   "language": "TypeScript",
+   "archived": false,
+   "pushed": "2026-12-13T00:34:56Z",
+   "starred": "2026-12-13T05:19:28Z"
+  },
+  {
+   "repo": "Comfy-Org/ComfyUI",
+   "url": "https://github.com/Comfy-Org/ComfyUI",
+   "description": "The most powerful and modular diffusion model GUI, api and backend with a graph/nodes interface. The fastest local inference engine in the world.",
+   "stars": 151095,
+   "language": "Python",
+   "archived": false,
+   "pushed": "2026-12-13T03:18:17Z",
+   "starred": "2026-12-13T05:18:57Z"
+  },
+  {
+   "repo": "pipecat-ai/pipecat",
+   "url": "https://github.com/pipecat-ai/pipecat",
+   "description": "Open Source framework for voice agents, multimodal apps, and realtime AI. Maintained by Daily and the community.",
+   "stars": 17767,
+   "language": "Python",
+   "archived": false,
+   "pushed": "2026-12-12T17:11:06Z",
+   "starred": "2026-12-13T05:18:48Z"
+  },
+  {
+   "repo": "m-bain/whisperX",
+   "url": "https://github.com/m-bain/whisperX",
+   "description": "WhisperX: Automatic Speech Recognition with Word-level Timestamps (& Diarization)",
+   "stars": 26741,
+   "language": "Python",
+   "archived": false,
+   "pushed": "2026-11-21T12:32:21Z",
+   "starred": "2026-12-13T05:18:42Z"
+  },
+  {
+   "repo": "gitroomhq/postiz-app",
+   "url": "https://github.com/gitroomhq/postiz-app",
+   "description": "📨 The ultimate agentic social media scheduling tool 🤖",
+   "stars": 43665,
+   "language": "TypeScript",
+   "archived": false,
+   "pushed": "2026-12-13T05:29:33Z",
+   "starred": "2026-12-13T05:18:33Z"
+  },
+  {
+   "repo": "invoiceninja/invoiceninja",
+   "url": "https://github.com/invoiceninja/invoiceninja",
+   "description": "A source-available invoice, quote, project and time-tracking app built with Laravel",
+   "stars": 10695,
+   "language": "PHP",
+   "archived": false,
+   "pushed": "2026-12-13T03:13:06Z",
+   "starred": "2026-12-13T05:18:20Z"
+  },
+  {
+   "repo": "paperless-ngx/paperless-ngx",
+   "url": "https://github.com/paperless-ngx/paperless-ngx",
+   "description": "A community-supported supercharged document management system: scan, index and archive all your documents",
+   "stars": 49234,
+   "language": "Python",
+   "archived": false,
+   "pushed": "2026-12-13T00:40:43Z",
+   "starred": "2026-12-13T05:18:14Z"
+  },
+  {
+   "repo": "metabase/metabase",
+   "url": "https://github.com/metabase/metabase",
+   "description": "The easy-to-use open source Business Intelligence and Embedded Analytics tool that lets everyone work with data :bar_chart:",
+   "stars": 50911,
+   "language": "Clojure",
+   "archived": false,
+   "pushed": "2026-12-13T03:52:51Z",
+   "starred": "2026-12-13T05:18:08Z"
+  },
+  {
+   "repo": "Panniantong/Agent-Reach",
+   "url": "https://github.com/Panniantong/Agent-Reach",
+   "description": "Give your AI agent eyes to see the entire internet. Read & search Twitter, Reddit, YouTube, GitHub, Bilibili, XiaoHongShu — one CLI, zero API fees.",
+   "stars": 119913,
+   "language": "Python",
+   "archived": false,
+   "pushed": "2026-12-12T07:17:28Z",
+   "starred": "2026-12-13T05:18:02Z"
+  },
+  {
+   "repo": "cloudflare/security-audit-skill",
+   "url": "https://github.com/cloudflare/security-audit-skill",
+   "description": "A coding-agent skill for multi-phase security audits with independently verified, machine-readable findings",
+   "stars": 86419,
+   "language": "JavaScript",
+   "archived": false,
+   "pushed": "2026-12-09T20:51:48Z",
+   "starred": "2026-12-13T05:09:45Z"
+  },
+  {
+   "repo": "presenton/presenton",
+   "url": "https://github.com/presenton/presenton",
+   "description": "Open-Source AI Presentation Generator and API (Gamma, Canva, Beautiful AI, Decktopus, Presentations AI Alternative)",
+   "stars": 12277,
+   "language": "TypeScript",
+   "archived": false,
+   "pushed": "2026-12-11T06:16:39Z",
+   "starred": "2026-12-13T05:09:31Z"
+  },
+  {
+   "repo": "mutonby/openshorts",
+   "url": "https://github.com/mutonby/openshorts",
+   "description": "Open source AI clip generator: turns long videos into viral 9:16 shorts with AI moment detection, face tracking, subtitles and dubbing. Self-host free with Docker (MIT), or use the cloud with GPU speed from $12/mo. MCP server and API for AI agents.",
+   "stars": 10507,
+   "language": "Python",
+   "archived": false,
+   "pushed": "2026-12-10T21:55:51Z",
+   "starred": "2026-12-13T05:09:26Z"
+  },
+  {
+   "repo": "langgenius/dify",
+   "url": "https://github.com/langgenius/dify",
+   "description": "Build Agentic workflows, RAG pipelines, with rich AI model and tool support on one collaborative workspace. Deploy on cloud, VPC, or self-hosted, so teams move from prototype to production without rebuilding the stack.",
+   "stars": 162939,
+   "language": "Python",
+   "archived": false,
+   "pushed": "2026-12-13T04:45:42Z",
+   "starred": "2026-12-13T05:09:07Z"
+  },
+  {
+   "repo": "twitter/the-algorithm",
+   "url": "https://github.com/twitter/the-algorithm",
+   "description": "Source code for the X Recommendation Algorithm",
+   "stars": 74136,
+   "language": "Scala",
+   "archived": false,
+   "pushed": "2025-09-08T18:40:54Z",
+   "starred": "2026-12-12T13:37:04Z"
+  },
+  {
+   "repo": "langbot-app/LangBot",
+   "url": "https://github.com/langbot-app/LangBot",
+   "description": "AI agents that work in your chats - 让 AI 在对话里干活 / Workflow、Agent、知识库编排、插件系统 / Bots for Discord / Slack / LINE / Telegram / WeChat(企业微信, 企微智能机器人, 公众号) / 飞书 / 钉钉 / QQ / WhatsApp / Matrix e.g. Integrated with ChatGPT(GPT), DeepSeek, Dify, n8n, Langflow, Coze, Claude, Gemini, GLM, Ollama, SiliconFlow, Kimi, openclaw / hermes agent, Multica",
+   "stars": 24066,
+   "language": "Python",
+   "archived": false,
+   "pushed": "2026-12-13T05:51:19Z",
+   "starred": "2026-12-12T05:15:19Z"
+  },
+  {
+   "repo": "Infisical/infisical",
+   "url": "https://github.com/Infisical/infisical",
+   "description": "Infisical is the open-source platform for securing secrets, certificates, access, and AI Agents.",
+   "stars": 33922,
+   "language": "TypeScript",
+   "archived": false,
+   "pushed": "2026-12-13T05:53:08Z",
+   "starred": "2026-12-12T05:15:13Z"
+  },
+  {
+   "repo": "jundot/omlx",
+   "url": "https://github.com/jundot/omlx",
+   "description": "LLM inference server with continuous batching & SSD caching for Apple Silicon — managed from the macOS menu bar",
+   "stars": 25600,
+   "language": "Python",
+   "archived": false,
+   "pushed": "2026-12-13T02:22:24Z",
+   "starred": "2026-12-12T05:15:05Z"
+  },
+  {
+   "repo": "BitterSecurity/Decepticon",
+   "url": "https://github.com/BitterSecurity/Decepticon",
+   "description": "Autonomous Hacking Agent for Red Team",
+   "stars": 11324,
+   "language": "Python",
+   "archived": false,
+   "pushed": "2026-12-13T05:36:26Z",
+   "starred": "2026-12-12T05:14:57Z"
+  },
+  {
+   "repo": "andrewyng/openworker",
+   "url": "https://github.com/andrewyng/openworker",
+   "description": "",
+   "stars": 23363,
+   "language": "Python",
+   "archived": false,
+   "pushed": "2026-12-13T05:45:47Z",
+   "starred": "2026-12-12T05:14:40Z"
+  },
+  {
+   "repo": "Niko1221/Strata",
+   "url": "https://github.com/Niko1221/Strata",
+   "description": "Big AI models on any consumer hardware: one-click install for Windows / Linux / Mac. Strata inference engine supports all Intel, AMD, Nvidia and Apple hardware.",
+   "stars": 61788,
+   "language": "C++",
+   "archived": false,
+   "pushed": "2026-12-12T19:06:05Z",
+   "starred": "2026-12-12T05:14:26Z"
+  },
+  {
+   "repo": "magnitudedev/magnitude",
+   "url": "https://github.com/magnitudedev/magnitude",
+   "description": "Open source inference engine that spreads models across your GPU, RAM, and SSD so they run on everyday Macs and PCs. Works on Apple Silicon, NVIDIA, AMD, Intel, or just a CPU.",
+   "stars": 18523,
+   "language": "Rust",
+   "archived": false,
+   "pushed": "2026-12-13T05:42:14Z",
+   "starred": "2026-12-12T04:56:07Z"
+  },
+  {
+   "repo": "anaiel/-42projects",
+   "url": "https://github.com/anaiel/-42projects",
+   "description": "All projects completed at @42borntocode",
+   "stars": 133,
+   "language": "",
+   "archived": false,
+   "pushed": "2020-07-10T13:18:13Z",
+   "starred": "2026-12-02T19:37:03Z"
+  },
+  {
+   "repo": "yangshun/tech-interview-handbook",
+   "url": "https://github.com/yangshun/tech-interview-handbook",
+   "description": "Curated coding interview preparation materials for busy software engineers",
+   "stars": 143948,
+   "language": "TypeScript",
+   "archived": false,
+   "pushed": "2026-08-07T12:06:42Z",
+   "starred": "2026-12-02T19:36:23Z"
+  },
+  {
+   "repo": "thesysdev/openui",
+   "url": "https://github.com/thesysdev/openui",
+   "description": "The Open Standard for Generative UI",
+   "stars": 23195,
+   "language": "TypeScript",
+   "archived": false,
+   "pushed": "2026-12-12T21:20:55Z",
+   "starred": "2026-12-02T05:31:13Z"
+  },
+  {
+   "repo": "dayinji/sen-3d-resume",
+   "url": "https://github.com/dayinji/sen-3d-resume",
+   "description": "",
+   "stars": 720,
+   "language": "TypeScript",
+   "archived": false,
+   "pushed": "2026-08-08T06:24:59Z",
+   "starred": "2026-12-02T05:11:16Z"
+  },
+  {
+   "repo": "Alishahryar1/free-claude-code",
+   "url": "https://github.com/Alishahryar1/free-claude-code",
+   "description": "Use Claude Code, Codex, Antigravity, VSCode, Pi, and OpenCode (and 6 other harnesses) for free (1.3B+ free tokens) from your terminal, app, IDE, or phone, and now from the browser with native browser sessions (multi-harness + multi-model) like OpenClaw (voice supported + ToS friendly)",
+   "stars": 79063,
+   "language": "Python",
+   "archived": false,
+   "pushed": "2026-12-13T04:31:08Z",
+   "starred": "2026-12-01T05:39:53Z"
+  },
+  {
+   "repo": "EleutherAI/lm-evaluation-harness",
+   "url": "https://github.com/EleutherAI/lm-evaluation-harness",
+   "description": "A framework for few-shot evaluation of language models.",
+   "stars": 14659,
+   "language": "Python",
+   "archived": false,
+   "pushed": "2026-12-09T16:12:08Z",
+   "starred": "2026-11-28T09:40:14Z"
+  },
+  {
+   "repo": "daijro/camoufox",
+   "url": "https://github.com/daijro/camoufox",
+   "description": "🐱 Anti-detect browser based on Mozilla's Firefox",
+   "stars": 14411,
+   "language": "C",
+   "archived": false,
+   "pushed": "2026-12-13T04:47:19Z",
+   "starred": "2026-11-28T08:51:23Z"
+  },
+  {
+   "repo": "coollabsio/coolify",
+   "url": "https://github.com/coollabsio/coolify",
+   "description": "An open-source, self-hostable PaaS alternative to Vercel, Heroku & Netlify that lets you easily deploy static sites, databases, full-stack applications and 360+ one-click services on your own servers.",
+   "stars": 68243,
+   "language": "PHP",
+   "archived": false,
+   "pushed": "2026-12-12T14:11:37Z",
+   "starred": "2026-11-28T08:51:13Z"
+  },
+  {
+   "repo": "nexu-io/open-design",
+   "url": "https://github.com/nexu-io/open-design",
+   "description": "The 1st Collaborative AI Design Agent Workspace. Local-first and open source. Create motion, prototypes, websites, apps, dashboards, presentations, images, and videos with your team and AI agents. Share work, exchange feedback, and iterate together in one workspace.",
+   "stars": 112083,
+   "language": "TypeScript",
+   "archived": false,
+   "pushed": "2026-12-13T01:15:17Z",
+   "starred": "2026-11-28T08:50:52Z"
+  },
+  {
+   "repo": "JCodesMore/ai-website-cloner-template",
+   "url": "https://github.com/JCodesMore/ai-website-cloner-template",
+   "description": "Clone any website with one command using AI coding agents",
+   "stars": 41074,
+   "language": "TypeScript",
+   "archived": false,
+   "pushed": "2026-12-12T10:52:35Z",
+   "starred": "2026-11-28T08:50:02Z"
+  },
+  {
+   "repo": "every-app/every-app",
+   "url": "https://github.com/every-app/every-app",
+   "description": "Open source alternatives to everything.",
+   "stars": 1382,
+   "language": "TypeScript",
+   "archived": false,
+   "pushed": "2026-12-11T04:37:17Z",
+   "starred": "2026-11-28T08:47:47Z"
+  },
+  {
+   "repo": "NVIDIA/auto-ontology",
+   "url": "https://github.com/NVIDIA/auto-ontology",
+   "description": "Auto Ontology is a Python framework for building semantic, graph-based reasoning layers over data. It enables deterministic query generation, better context retrieval, and more explainable AI for LLM and agent workflows.",
+   "stars": 20014,
+   "language": "Python",
+   "archived": false,
+   "pushed": "2026-12-10T19:14:45Z",
+   "starred": "2026-11-25T18:29:07Z"
+  },
+  {
+   "repo": "ZhuLinsen/daily_stock_analysis",
+   "url": "https://github.com/ZhuLinsen/daily_stock_analysis",
+   "description": "LLM 驱动的多市场股票智能分析系统：多源行情、实时新闻、决策看板与自动推送，支持零成本定时运行。 LLM-powered multi-market stock analysis system with multi-source market data, real-time news, decision dashboard, automated notifications, and cost-free scheduled runs.",
+   "stars": 77251,
+   "language": "Python",
+   "archived": false,
+   "pushed": "2026-12-13T03:09:48Z",
+   "starred": "2026-11-25T17:13:19Z"
+  },
+  {
+   "repo": "vercel-labs/agent-browser",
+   "url": "https://github.com/vercel-labs/agent-browser",
+   "description": "Browser automation CLI for AI agents",
+   "stars": 56194,
+   "language": "Rust",
+   "archived": false,
+   "pushed": "2026-12-12T07:52:50Z",
+   "starred": "2026-11-25T17:07:19Z"
+  },
+  {
+   "repo": "milind-soni/OpenMausBot",
+   "url": "https://github.com/milind-soni/OpenMausBot",
+   "description": "Open-source Grok Bot alternative with a virtual machine that bots can use",
+   "stars": 32109,
+   "language": "TypeScript",
+   "archived": false,
+   "pushed": "2026-12-13T05:52:42Z",
+   "starred": "2026-11-25T17:03:04Z"
+  },
+  {
+   "repo": "NYLLON-SOFTWARE/ember",
+   "url": "https://github.com/NYLLON-SOFTWARE/ember",
+   "description": "Open Source Slack and Campfire inspired chat with one click deploy to Cloudflare.",
+   "stars": 1393,
+   "language": "TypeScript",
+   "archived": false,
+   "pushed": "2026-12-12T19:27:36Z",
+   "starred": "2026-11-25T16:51:17Z"
+  },
+  {
+   "repo": "JuneYaooo/rea-video",
+   "url": "https://github.com/JuneYaooo/rea-video",
+   "description": "Reverse-engineer any video, shot by shot: filmed, AI-generated or coded, and how to remake it. Breakdowns in the open VIDEO.md format. 逆向一切视频，逐个镜头看是拍的、AI 生成的还是代码做的，再告诉你怎么复刻；拆解结果按 VIDEO.md 格式输出。",
+   "stars": 18572,
+   "language": "Python",
+   "archived": false,
+   "pushed": "2026-12-11T07:29:04Z",
+   "starred": "2026-11-25T16:47:35Z"
+  },
+  {
+   "repo": "sherlock-project/sherlock",
+   "url": "https://github.com/sherlock-project/sherlock",
+   "description": "Hunt down social media accounts by username across social networks",
+   "stars": 122602,
+   "language": "Python",
+   "archived": false,
+   "pushed": "2026-12-13T05:14:33Z",
+   "starred": "2026-11-25T16:40:40Z"
+  },
+  {
+   "repo": "Anil-matcha/open-genjutsu",
+   "url": "https://github.com/Anil-matcha/open-genjutsu",
+   "description": "Local-first AI video recasting with draft review, explicit HD approval, and source-audio restoration.",
+   "stars": 1212,
+   "language": "Python",
+   "archived": false,
+   "pushed": "2026-11-03T14:03:21Z",
+   "starred": "2026-11-25T16:40:29Z"
+  },
+  {
+   "repo": "nginx/nginx",
+   "url": "https://github.com/nginx/nginx",
+   "description": "The official NGINX Open Source repository.",
+   "stars": 34485,
+   "language": "C",
+   "archived": false,
+   "pushed": "2026-12-10T18:18:09Z",
+   "starred": "2026-11-18T08:17:06Z"
+  },
+  {
+   "repo": "morluto/rea",
+   "url": "https://github.com/morluto/rea",
+   "description": "Reverse engineer anything, Reimagine everything. RE anything from app behavior down to native binaries. Discord: https://discord.gg/reatools",
+   "stars": 497654,
+   "language": "TypeScript",
+   "archived": false,
+   "pushed": "2026-12-12T14:15:19Z",
+   "starred": "2026-10-14T14:10:45Z"
+  },
+  {
+   "repo": "HKUDS/CLI-Anything",
+   "url": "https://github.com/HKUDS/CLI-Anything",
+   "description": "\"CLI-Anything: Making ALL Software Agent-Native\" -- CLI-Hub: https://clianything.cc/",
+   "stars": 73010,
+   "language": "Python",
+   "archived": false,
+   "pushed": "2026-11-20T10:05:15Z",
+   "starred": "2026-10-03T04:27:02Z"
+  },
+  {
+   "repo": "debpalash/VoiceStudio",
+   "url": "https://github.com/debpalash/VoiceStudio",
+   "description": "VoiceStudio is the open-source, fully-local ElevenLabs alternative — voice cloning, voice design, video dubbing, dictation, transcription & audiobook creation in 646 languages.",
+   "stars": 126546,
+   "language": "Python",
+   "archived": false,
+   "pushed": "2026-12-12T20:54:50Z",
+   "starred": "2026-10-03T04:24:50Z"
+  },
+  {
+   "repo": "hindsightai/hindsight",
+   "url": "https://github.com/hindsightai/hindsight",
+   "description": "Hindsight: Agent Memory That Learns",
+   "stars": 72080,
+   "language": "Python",
+   "archived": false,
+   "pushed": "2026-12-12T22:29:35Z",
+   "starred": "2026-10-03T04:20:17Z"
+  },
+  {
+   "repo": "Egonex-AI/Understand-Anything",
+   "url": "https://github.com/Egonex-AI/Understand-Anything",
+   "description": "Graphs that teach > graphs that impress. Turn any code into an interactive knowledge graph you can explore, search, and ask questions about. Works with Claude Code, Codex, Cursor, Copilot, Gemini CLI, and more.",
+   "stars": 96289,
+   "language": "TypeScript",
+   "archived": false,
+   "pushed": "2026-12-12T11:03:44Z",
+   "starred": "2026-09-30T04:02:53Z"
+  },
+  {
+   "repo": "anthropics/financial-services",
+   "url": "https://github.com/anthropics/financial-services",
+   "description": "",
+   "stars": 41820,
+   "language": "Python",
+   "archived": false,
+   "pushed": "2026-11-30T17:11:37Z",
+   "starred": "2026-09-26T18:23:08Z"
+  },
+  {
+   "repo": "anthropics/knowledge-work-plugins",
+   "url": "https://github.com/anthropics/knowledge-work-plugins",
+   "description": "Open source repository of plugins primarily intended for knowledge workers to use in Claude Cowork",
+   "stars": 37978,
+   "language": "Python",
+   "archived": false,
+   "pushed": "2026-12-11T16:28:38Z",
+   "starred": "2026-09-26T18:22:42Z"
+  },
+  {
+   "repo": "stablyai/orca",
+   "url": "https://github.com/stablyai/orca",
+   "description": "Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime.",
+   "stars": 178167,
+   "language": "TypeScript",
+   "archived": false,
+   "pushed": "2026-12-13T05:52:15Z",
+   "starred": "2026-09-26T18:22:31Z"
+  },
+  {
+   "repo": "davila7/claude-code-templates",
+   "url": "https://github.com/davila7/claude-code-templates",
+   "description": "Open-source registry and CLI for Claude Code components: agents, commands, skills, hooks, MCPs, settings and mods",
+   "stars": 34976,
+   "language": "Python",
+   "archived": false,
+   "pushed": "2026-12-13T05:32:40Z",
+   "starred": "2026-09-26T18:22:19Z"
+  },
+  {
+   "repo": "paperclipai/paperclip",
+   "url": "https://github.com/paperclipai/paperclip",
+   "description": "The open-source app everyone uses to manage agents at work",
+   "stars": 121377,
+   "language": "TypeScript",
+   "archived": false,
+   "pushed": "2026-12-13T05:47:16Z",
+   "starred": "2026-09-26T04:38:19Z"
+  },
+  {
+   "repo": "elvisun/newsjack",
+   "url": "https://github.com/elvisun/newsjack",
+   "description": "The open-source skills that turn your agent into a full PR team.",
+   "stars": 1752,
+   "language": "Go",
+   "archived": false,
+   "pushed": "2026-12-12T14:41:58Z",
+   "starred": "2026-09-26T04:37:30Z"
+  },
+  {
+   "repo": "anthropics/claude-code",
+   "url": "https://github.com/anthropics/claude-code",
+   "description": "Claude Code is an agentic coding tool that lives in your terminal, understands your codebase, and helps you code faster by executing routine tasks, explaining complex code, and handling git workflows - all through natural language commands.",
+   "stars": 159113,
+   "language": "TypeScript",
+   "archived": false,
+   "pushed": "2026-12-12T23:24:59Z",
+   "starred": "2026-09-19T10:40:58Z"
+  },
+  {
+   "repo": "max-sixty/worktrunk",
+   "url": "https://github.com/max-sixty/worktrunk",
+   "description": "Worktrunk is a CLI for Git worktree management, designed for parallel AI agent workflows",
+   "stars": 13025,
+   "language": "Rust",
+   "archived": false,
+   "pushed": "2026-12-12T23:07:43Z",
+   "starred": "2026-09-19T10:39:28Z"
+  },
+  {
+   "repo": "addyosmani/agent-skills",
+   "url": "https://github.com/addyosmani/agent-skills",
+   "description": "Production-grade engineering skills for AI coding agents.",
+   "stars": 124418,
+   "language": "JavaScript",
+   "archived": false,
+   "pushed": "2026-12-03T05:46:19Z",
+   "starred": "2026-09-19T10:37:09Z"
+  },
+  {
+   "repo": "Tencent/WeKnora",
+   "url": "https://github.com/Tencent/WeKnora",
+   "description": "Open-source LLM knowledge platform: turn raw documents into a queryable RAG, an autonomous reasoning agent, and a self-maintaining Wiki.",
+   "stars": 39404,
+   "language": "Go",
+   "archived": false,
+   "pushed": "2026-12-11T13:14:21Z",
+   "starred": "2026-09-19T10:35:31Z"
+  },
+  {
+   "repo": "ayghri/i-have-adhd",
+   "url": "https://github.com/ayghri/i-have-adhd",
+   "description": "A skill to stop your coding agent from burying the answer. ADHD-friendly output.",
+   "stars": 66241,
+   "language": "Python",
+   "archived": false,
+   "pushed": "2026-12-10T06:09:59Z",
+   "starred": "2026-09-19T10:34:56Z"
+  },
+  {
+   "repo": "alibaba/open-code-review",
+   "url": "https://github.com/alibaba/open-code-review",
+   "description": "Secure, fast, efficient, battle-tested at Alibaba's scale. Hybrid architecture code review tool: deterministic pipelines + LLM Agent, precise line-level comments, built-in multi-language ruleset (NPE, thread-safety, XSS, SQL injection), OpenAI & Anthropic compatible.",
+   "stars": 59322,
+   "language": "Go",
+   "archived": false,
+   "pushed": "2026-12-12T05:25:26Z",
+   "starred": "2026-09-19T10:34:30Z"
+  },
+  {
+   "repo": "Anil-matcha/Open-Generative-AI",
+   "url": "https://github.com/Anil-matcha/Open-Generative-AI",
+   "description": "Uncensored AI Image & Video Generator — Free AI image & video generation studio with 800+ models (Flux, Midjourney, Kling, Sora, Veo). No content filters. Self-hosted, MIT licensed.",
+   "stars": 38733,
+   "language": "JavaScript",
+   "archived": false,
+   "pushed": "2026-12-11T15:19:41Z",
+   "starred": "2026-09-19T03:50:18Z"
+  },
+  {
+   "repo": "unslothai/unsloth",
+   "url": "https://github.com/unslothai/unsloth",
+   "description": "Local UI to run and train LLMs and diffusion models. Supports GGUF, MLX, Qwen4, DeepSeek-V4.1, MiniMax-H3, Gemma 4, FLUX and more.",
+   "stars": 83712,
+   "language": "Python",
+   "archived": false,
+   "pushed": "2026-12-13T05:52:48Z",
+   "starred": "2026-09-16T18:48:20Z"
+  },
+  {
+   "repo": "modelcontextprotocol/servers",
+   "url": "https://github.com/modelcontextprotocol/servers",
+   "description": "Model Context Protocol Reference Servers",
+   "stars": 92800,
+   "language": "TypeScript",
+   "archived": false,
+   "pushed": "2026-12-11T08:00:32Z",
+   "starred": "2026-09-16T18:48:18Z"
+  },
+  {
+   "repo": "vllm-project/vllm",
+   "url": "https://github.com/vllm-project/vllm",
+   "description": "A high-throughput and memory-efficient inference and serving engine for LLMs",
+   "stars": 98753,
+   "language": "Python",
+   "archived": false,
+   "pushed": "2026-12-13T05:35:20Z",
+   "starred": "2026-09-16T18:48:18Z"
+  },
+  {
+   "repo": "The-PR-Agent/pr-agent",
+   "url": "https://github.com/The-PR-Agent/pr-agent",
+   "description": "🚀 PR Agent: The Original Open-Source PR Reviewer. This project is not the Qodo free tier.",
+   "stars": 17041,
+   "language": "Python",
+   "archived": false,
+   "pushed": "2026-12-07T23:16:01Z",
+   "starred": "2026-09-16T18:48:17Z"
+  },
+  {
+   "repo": "docling-project/docling",
+   "url": "https://github.com/docling-project/docling",
+   "description": "Get your documents ready for gen AI",
+   "stars": 71899,
+   "language": "Python",
+   "archived": false,
+   "pushed": "2026-12-12T03:27:59Z",
+   "starred": "2026-09-16T18:48:15Z"
+  },
+  {
+   "repo": "qdrant/qdrant",
+   "url": "https://github.com/qdrant/qdrant",
+   "description": "Qdrant - High-performance, massive-scale Vector Database and Vector Search Engine for the next generation of AI. Also available in the cloud https://cloud.qdrant.io/",
+   "stars": 36014,
+   "language": "Rust",
+   "archived": false,
+   "pushed": "2026-12-12T17:12:53Z",
+   "starred": "2026-09-16T18:48:14Z"
+  },
+  {
+   "repo": "BerriAI/litellm",
+   "url": "https://github.com/BerriAI/litellm",
+   "description": "The fastest, litest AI Gateway. Rust core with Python SDK. Call 100+ LLM APIs in OpenAI (or native) format with cost tracking, guardrails, load balancing, and logging [Bedrock, Azure, OpenAI, Anthropic, OpenAI, VertexAI, vLLM, Nvidia NIM]",
+   "stars": 65012,
+   "language": "Python",
+   "archived": false,
+   "pushed": "2026-12-13T05:50:30Z",
+   "starred": "2026-09-16T18:48:13Z"
+  },
+  {
+   "repo": "langfuse/langfuse",
+   "url": "https://github.com/langfuse/langfuse",
+   "description": "🪢 Open source AI engineering platform: AI Gateway, agent observability, evals, and prompt/skill management, built on OpenTelemetry. One open platform for every AI call and every agent. Self-host or use Langfuse Cloud.",
+   "stars": 38531,
+   "language": "TypeScript",
+   "archived": false,
+   "pushed": "2026-12-12T11:55:30Z",
+   "starred": "2026-09-16T18:48:12Z"
+  },
+  {
+   "repo": "jsmastery-pro/skills",
+   "url": "https://github.com/jsmastery-pro/skills",
+   "description": "Agentic Development skills behind the JS Mastery workflow",
+   "stars": 1703,
+   "language": "JavaScript",
+   "archived": false,
+   "pushed": "2026-08-09T20:39:51Z",
+   "starred": "2026-09-16T17:47:55Z"
+  },
+  {
+   "repo": "NVIDIA/SkillSpector",
+   "url": "https://github.com/NVIDIA/SkillSpector",
+   "description": "Security scanner for AI agent skills. Detect vulnerabilities, malicious patterns, security risks, prompt injection, data exfiltration, and supply-chain risks in Claude Code, Codex, and MCP skills before you install them.",
+   "stars": 29586,
+   "language": "Python",
+   "archived": false,
+   "pushed": "2026-12-11T17:47:16Z",
+   "starred": "2026-09-15T12:29:35Z"
+  },
+  {
+   "repo": "phone-harness/phone-harness",
+   "url": "https://github.com/phone-harness/phone-harness",
+   "description": "let your agent control your phone",
+   "stars": 7250,
+   "language": "Python",
+   "archived": false,
+   "pushed": "2026-12-11T19:22:30Z",
+   "starred": "2026-09-15T12:29:33Z"
+  },
+  {
+   "repo": "browser-use/video-use",
+   "url": "https://github.com/browser-use/video-use",
+   "description": "Edit videos with coding agents",
+   "stars": 32286,
+   "language": "Python",
+   "archived": false,
+   "pushed": "2026-10-08T22:17:01Z",
+   "starred": "2026-09-15T12:29:02Z"
+  },
+  {
+   "repo": "trycompai/crm",
+   "url": "https://github.com/trycompai/crm",
+   "description": "Comp AI CRM is an open source, CRM designed for AI agents. Agentic-first CRM.",
+   "stars": 12437,
+   "language": "TypeScript",
+   "archived": false,
+   "pushed": "2026-11-01T22:51:10Z",
+   "starred": "2026-09-15T12:28:45Z"
+  },
+  {
+   "repo": "petergyang/no-ai-slop",
+   "url": "https://github.com/petergyang/no-ai-slop",
+   "description": "Removes 20+ patterns of AI slop from any piece of writing.",
+   "stars": 14190,
+   "language": "Python",
+   "archived": false,
+   "pushed": "2026-09-02T04:19:00Z",
+   "starred": "2026-09-15T12:24:34Z"
+  },
+  {
+   "repo": "altic-dev/FluidVoice",
+   "url": "https://github.com/altic-dev/FluidVoice",
+   "description": "Fastest and only macOS Dictation app with on-device STT and custom trained AI enhancement model. Windows, iOS testflight! Android, Linux waitlist open! A local Wispr Flow alternative. Follow https://x.com/fluidvoiceapp for more",
+   "stars": 13557,
+   "language": "Swift",
+   "archived": false,
+   "pushed": "2026-12-12T20:46:34Z",
+   "starred": "2026-09-15T12:15:27Z"
+  },
+  {
+   "repo": "rustdesk/rustdesk",
+   "url": "https://github.com/rustdesk/rustdesk",
+   "description": "An open-source remote desktop application designed for self-hosting, as an alternative to TeamViewer.",
+   "stars": 134980,
+   "language": "Rust",
+   "archived": false,
+   "pushed": "2026-12-13T05:20:17Z",
+   "starred": "2026-09-15T12:15:14Z"
+  },
+  {
+   "repo": "dubinc/dub.link",
+   "url": "https://github.com/dubinc/dub.link",
+   "description": "The modern link attribution platform. Loved by world-class engineering teams at Twilio, Zillow, Jobber, Vercel, Raycast, and more.",
+   "stars": 25295,
+   "language": "TypeScript",
+   "archived": false,
+   "pushed": "2026-12-12T05:08:27Z",
+   "starred": "2026-09-15T12:14:46Z"
+  },
+  {
+   "repo": "knadh/listmonk",
+   "url": "https://github.com/knadh/listmonk",
+   "description": "High performance, self-hosted, newsletter and mailing list manager with a modern dashboard. Single binary app.",
+   "stars": 24678,
+   "language": "Go",
+   "archived": false,
+   "pushed": "2026-12-06T02:16:40Z",
+   "starred": "2026-09-15T12:14:38Z"
+  },
+  {
+   "repo": "calcom/cal.diy",
+   "url": "https://github.com/calcom/cal.diy",
+   "description": "Scheduling infrastructure for absolutely everyone.",
+   "stars": 50787,
+   "language": "TypeScript",
+   "archived": false,
+   "pushed": "2026-11-13T19:35:07Z",
+   "starred": "2026-09-15T12:13:50Z"
+  },
+  {
+   "repo": "penpot/penpot",
+   "url": "https://github.com/penpot/penpot",
+   "description": "Penpot: The open-source design platform for Product teams that need scalable collaboration.",
+   "stars": 63443,
+   "language": "Clojure",
+   "archived": false,
+   "pushed": "2026-12-12T16:58:12Z",
+   "starred": "2026-09-15T12:13:39Z"
+  },
+  {
+   "repo": "excalidraw/excalidraw",
+   "url": "https://github.com/excalidraw/excalidraw",
+   "description": "Virtual whiteboard for sketching hand-drawn like diagrams",
+   "stars": 137332,
+   "language": "TypeScript",
+   "archived": false,
+   "pushed": "2026-12-12T19:31:04Z",
+   "starred": "2026-09-15T12:13:25Z"
+  },
+  {
+   "repo": "documenso/documenso",
+   "url": "https://github.com/documenso/documenso",
+   "description": "The Open Source DocuSign Alternative.",
+   "stars": 16088,
+   "language": "TypeScript",
+   "archived": false,
+   "pushed": "2026-12-11T17:34:33Z",
+   "starred": "2026-09-15T12:13:17Z"
+  },
+  {
+   "repo": "immich-app/immich",
+   "url": "https://github.com/immich-app/immich",
+   "description": "High performance self-hosted photo and video management solution.",
+   "stars": 121298,
+   "language": "TypeScript",
+   "archived": false,
+   "pushed": "2026-12-13T04:02:29Z",
+   "starred": "2026-09-15T12:10:46Z"
+  },
+  {
+   "repo": "AppFlowy-IO/AppFlowy",
+   "url": "https://github.com/AppFlowy-IO/AppFlowy",
+   "description": "Bring projects, wikis, and teams together with AI. AppFlowy is the AI collaborative workspace where you achieve more without losing control of your data. The leading open source Notion alternative.",
+   "stars": 80336,
+   "language": "Dart",
+   "archived": false,
+   "pushed": "2026-12-11T08:25:22Z",
+   "starred": "2026-09-15T12:10:33Z"
+  },
+  {
+   "repo": "chatwoot/chatwoot",
+   "url": "https://github.com/chatwoot/chatwoot",
+   "description": "Open-source live-chat, email support, omni-channel desk. An alternative to Intercom, Zendesk, Salesforce Service Cloud etc. 🔥💬",
+   "stars": 41365,
+   "language": "Ruby",
+   "archived": false,
+   "pushed": "2026-12-13T05:43:28Z",
+   "starred": "2026-09-14T14:28:08Z"
+  },
+  {
+   "repo": "nextcloud/server",
+   "url": "https://github.com/nextcloud/server",
+   "description": "☁️ Nextcloud server, a safe home for all your data",
+   "stars": 37816,
+   "language": "PHP",
+   "archived": false,
+   "pushed": "2026-12-13T00:16:39Z",
+   "starred": "2026-09-14T14:28:01Z"
+  },
+  {
+   "repo": "umami-software/umami",
+   "url": "https://github.com/umami-software/umami",
+   "description": "Umami is a privacy-first web and product analytics platform. Traffic, campaigns, behavior, conversions, and revenue in one place. No cookies, no surveillance, self-hosted or in the cloud.",
+   "stars": 40760,
+   "language": "TypeScript",
+   "archived": false,
+   "pushed": "2026-12-13T03:15:27Z",
+   "starred": "2026-09-14T14:25:45Z"
+  },
+  {
+   "repo": "languagetool-org/languagetool",
+   "url": "https://github.com/languagetool-org/languagetool",
+   "description": "Style and Grammar Checker for 25+ Languages",
+   "stars": 15359,
+   "language": "Java",
+   "archived": false,
+   "pushed": "2026-12-13T05:25:32Z",
+   "starred": "2026-09-14T14:25:29Z"
+  },
+  {
+   "repo": "twentyhq/twenty",
+   "url": "https://github.com/twentyhq/twenty",
+   "description": "The open alternative to Salesforce, designed for AI.",
+   "stars": 62201,
+   "language": "TypeScript",
+   "archived": false,
+   "pushed": "2026-12-13T05:52:44Z",
+   "starred": "2026-09-14T14:24:37Z"
+  },
+  {
+   "repo": "TryGhost/Ghost",
+   "url": "https://github.com/TryGhost/Ghost",
+   "description": "Independent technology for modern publishing, memberships, subscriptions and newsletters.",
+   "stars": 56027,
+   "language": "TypeScript",
+   "archived": false,
+   "pushed": "2026-12-13T05:45:41Z",
+   "starred": "2026-09-14T14:23:16Z"
+  },
+  {
+   "repo": "CapSoftware/Cap",
+   "url": "https://github.com/CapSoftware/Cap",
+   "description": "Open source Loom alternative. Beautiful, shareable screen recordings.",
+   "stars": 26317,
+   "language": "Rust",
+   "archived": false,
+   "pushed": "2026-12-13T01:55:23Z",
+   "starred": "2026-09-14T09:33:29Z"
+  },
+  {
+   "repo": "Onyx-Dev-Labs/doodle-note",
+   "url": "https://github.com/Onyx-Dev-Labs/doodle-note",
+   "description": "Privacy-first, local-first meeting capture and AI notes.",
+   "stars": 188,
+   "language": "TypeScript",
+   "archived": false,
+   "pushed": "2026-12-07T15:36:24Z",
+   "starred": "2026-09-14T09:33:20Z"
+  },
+  {
+   "repo": "openai/skills",
+   "url": "https://github.com/openai/skills",
+   "description": "Skills Catalog for Codex",
+   "stars": 29511,
+   "language": "Python",
+   "archived": false,
+   "pushed": "2026-10-28T17:31:41Z",
+   "starred": "2026-09-13T11:12:07Z"
+  },
+  {
+   "repo": "blader/humanizer",
+   "url": "https://github.com/blader/humanizer",
+   "description": "Agent skill that removes signs of AI-generated writing from text",
+   "stars": 80009,
+   "language": "Python",
+   "archived": false,
+   "pushed": "2026-12-13T04:42:46Z",
+   "starred": "2026-09-13T11:12:04Z"
+  },
+  {
+   "repo": "openai/plugins",
+   "url": "https://github.com/openai/plugins",
+   "description": "OpenAI Plugins",
+   "stars": 8671,
+   "language": "JavaScript",
+   "archived": false,
+   "pushed": "2026-12-10T22:55:24Z",
+   "starred": "2026-09-13T11:11:36Z"
+  },
+  {
+   "repo": "humanlayer/skills",
+   "url": "https://github.com/humanlayer/skills",
+   "description": "",
+   "stars": 6113,
+   "language": "TypeScript",
+   "archived": false,
+   "pushed": "2026-11-01T21:13:11Z",
+   "starred": "2026-09-13T11:09:33Z"
+  },
+  {
+   "repo": "DietrichGebert/ponytail",
+   "url": "https://github.com/DietrichGebert/ponytail",
+   "description": "Makes your AI agent think like the laziest senior dev in the room. The best code is the code you never wrote.",
+   "stars": 210844,
+   "language": "JavaScript",
+   "archived": false,
+   "pushed": "2026-12-13T04:58:39Z",
+   "starred": "2026-09-13T11:09:14Z"
+  },
+  {
+   "repo": "EfficientStreet/youtube-subscriptions-ingest",
+   "url": "https://github.com/EfficientStreet/youtube-subscriptions-ingest",
+   "description": "Pull YouTube subscription metadata into a real cross-linked knowledge graph in your second-brain vault",
+   "stars": 191,
+   "language": "Python",
+   "archived": false,
+   "pushed": "2026-08-14T18:07:33Z",
+   "starred": "2026-09-12T20:08:10Z"
+  },
+  {
+   "repo": "Artistsyn/cortex_suite",
+   "url": "https://github.com/Artistsyn/cortex_suite",
+   "description": "Local MCP servers that give coding agents a reliable project memory. quartz-ctx serves live code structure in 10 languages, cross-language calls included; cortex keeps learned patterns and traps, pushes them into the agent's context at edits and failing builds, and measures outcomes and token cost from real sessions. No network, no API keys.",
+   "stars": 87,
+   "language": "Rust",
+   "archived": false,
+   "pushed": "2026-12-08T17:32:40Z",
+   "starred": "2026-09-12T20:07:25Z"
+  },
+  {
+   "repo": "timharris707/modeldeck",
+   "url": "https://github.com/timharris707/modeldeck",
+   "description": "macOS menu bar app that tracks usage limits across all your Claude Code and Codex CLI accounts — live \"% left\" meters per rate-limit window, reset countdowns, low-capacity alerts, and one-click account switching. Local-first: no cloud, no telemetry, credentials never touched. Native SwiftUI + a localhost Node daemon.",
+   "stars": 121,
+   "language": "JavaScript",
+   "archived": false,
+   "pushed": "2026-11-22T18:17:47Z",
+   "starred": "2026-09-12T20:05:58Z"
+  },
+  {
+   "repo": "EfficientStreet/hindsight",
+   "url": "https://github.com/EfficientStreet/hindsight",
+   "description": "A self-improvement skill for AI coding assistants — reviews a session end-to-end and saves only the durable process lessons as persistent memory.",
+   "stars": 178,
+   "language": "",
+   "archived": false,
+   "pushed": "2026-08-20T23:20:45Z",
+   "starred": "2026-09-12T20:04:59Z"
+  },
+  {
+   "repo": "google-research/timesfm",
+   "url": "https://github.com/google-research/timesfm",
+   "description": "TimesFM (Time Series Foundation Model) is a pretrained time-series foundation model developed by Google Research for time-series forecasting.",
+   "stars": 36261,
+   "language": "Python",
+   "archived": false,
+   "pushed": "2026-11-13T04:53:12Z",
+   "starred": "2026-09-12T19:58:53Z"
+  },
+  {
+   "repo": "omacom/omarchy",
+   "url": "https://github.com/omacom/omarchy",
+   "description": "Beautiful, Modern & Opinionated Linux",
+   "stars": 48513,
+   "language": "Shell",
+   "archived": false,
+   "pushed": "2026-12-12T22:29:01Z",
+   "starred": "2026-09-12T19:58:44Z"
+  },
+  {
+   "repo": "every-app/open-seo",
+   "url": "https://github.com/every-app/open-seo",
+   "description": "Open source alternative to Semrush and Ahrefs",
+   "stars": 30471,
+   "language": "TypeScript",
+   "archived": false,
+   "pushed": "2026-12-09T19:57:54Z",
+   "starred": "2026-09-12T19:58:36Z"
+  },
+  {
+   "repo": "jingyaogong/minimind",
+   "url": "https://github.com/jingyaogong/minimind",
+   "description": "🧠 两小时从 0 训出你的 64M 大模型。Train your own 64M LLM from scratch in 2 hours.",
+   "stars": 76743,
+   "language": "Python",
+   "archived": false,
+   "pushed": "2026-11-26T08:55:11Z",
+   "starred": "2026-09-12T19:58:27Z"
+  },
+  {
+   "repo": "K-Dense-AI/scientific-agent-skills",
+   "url": "https://github.com/K-Dense-AI/scientific-agent-skills",
+   "description": "Turn any AI agent into an AI Scientist. The #1 Agent Skills library for science, used by 250,000+ scientists worldwide. 177 ready-to-use validated skills plus 100+ scientific databases covering biology, chemistry, medicine, and drug discovery. Compatible with Cursor, Claude Code, Codex, Pi, Antigravity, and the open Agent Skills standard.",
+   "stars": 60396,
+   "language": "Python",
+   "archived": false,
+   "pushed": "2026-12-07T09:22:48Z",
+   "starred": "2026-09-12T19:58:16Z"
+  },
+  {
+   "repo": "THU-MAIC/OpenMAIC",
+   "url": "https://github.com/THU-MAIC/OpenMAIC",
+   "description": "Open Multi-Agent Interactive Classroom — Get an immersive, multi-agent learning experience in just one click",
+   "stars": 47072,
+   "language": "TypeScript",
+   "archived": false,
+   "pushed": "2026-12-13T02:59:18Z",
+   "starred": "2026-09-12T19:58:05Z"
+  },
+  {
+   "repo": "Twigpine/openclaude",
+   "url": "https://github.com/Twigpine/openclaude",
+   "description": "runs anywhere. uses anything",
+   "stars": 34767,
+   "language": "TypeScript",
+   "archived": false,
+   "pushed": "2026-12-12T23:36:12Z",
+   "starred": "2026-09-12T19:47:12Z"
+  },
+  {
+   "repo": "JetBrains/go-modern-guidelines",
+   "url": "https://github.com/JetBrains/go-modern-guidelines",
+   "description": "Help AI coding agents write modern Go",
+   "stars": 4046,
+   "language": "Go",
+   "archived": false,
+   "pushed": "2026-10-15T16:24:05Z",
+   "starred": "2026-09-12T19:47:03Z"
+  },
+  {
+   "repo": "bilawalsidhu/gods-eye-view",
+   "url": "https://github.com/bilawalsidhu/gods-eye-view",
+   "description": "God's Eye View: a spy satellite simulator in your browser, except the data is real. Live open source spatial intelligence on a photorealistic 3D globe. Official site: godseyeview.ai",
+   "stars": 69160,
+   "language": "JavaScript",
+   "archived": false,
+   "pushed": "2026-12-13T05:49:14Z",
+   "starred": "2026-09-12T19:46:45Z"
+  },
+  {
+   "repo": "tt-a1i/archify",
+   "url": "https://github.com/tt-a1i/archify",
+   "description": "Turn any idea, plan, or codebase into an interactive diagram or one-page answer: 10 diagram types, Architecture Diagnosis, Story video and PR walkthroughs. An Agent Skill for Claude Code, Codex, Cursor and more.",
+   "stars": 109135,
+   "language": "JavaScript",
+   "archived": false,
+   "pushed": "2026-12-13T01:26:04Z",
+   "starred": "2026-09-12T19:43:52Z"
+  },
+  {
+   "repo": "1jehuang/jcode",
+   "url": "https://github.com/1jehuang/jcode",
+   "description": "High performance coding agent harness written in Rust, built for heavy multi-agent dev workflows",
+   "stars": 22544,
+   "language": "Rust",
+   "archived": false,
+   "pushed": "2026-12-13T05:43:06Z",
+   "starred": "2026-09-07T16:57:55Z"
+  },
+  {
+   "repo": "codeswithroh/tastemaker",
+   "url": "https://github.com/codeswithroh/tastemaker",
+   "description": "A Claude Code skill that grounds AI-generated UI in real reference images and a persistent per-developer taste profile, instead of generic AI-slop defaults.",
+   "stars": 654,
+   "language": "Python",
+   "archived": false,
+   "pushed": "2026-12-07T11:26:24Z",
+   "starred": "2026-09-07T10:15:04Z"
+  },
+  {
+   "repo": "Owl-Listener/designer-skills",
+   "url": "https://github.com/Owl-Listener/designer-skills",
+   "description": "Designer Skills Collection: agentic skills, commands, and plugins for design — from research to systems, UI, interaction, and delivery.",
+   "stars": 3687,
+   "language": "Markdown",
+   "archived": false,
+   "pushed": "2026-11-30T23:30:15Z",
+   "starred": "2026-09-07T10:15:02Z"
+  },
+  {
+   "repo": "jakubkrehel/skills",
+   "url": "https://github.com/jakubkrehel/skills",
+   "description": "A collection of agent skills that help you build great interfaces.",
+   "stars": 14062,
+   "language": "Markdown",
+   "archived": false,
+   "pushed": "2026-12-12T16:30:24Z",
+   "starred": "2026-09-07T10:14:53Z"
+  },
+  {
+   "repo": "ConardLi/garden-skills",
+   "url": "https://github.com/ConardLi/garden-skills",
+   "description": "ConardLi's open-source Skills collection, featuring web design, knowledge retrieval, image generation, and more.",
+   "stars": 16642,
+   "language": "JavaScript",
+   "archived": false,
+   "pushed": "2026-12-09T15:10:57Z",
+   "starred": "2026-09-07T10:14:51Z"
+  },
+  {
+   "repo": "elayadesign/ai-design-skills",
+   "url": "https://github.com/elayadesign/ai-design-skills",
+   "description": "",
+   "stars": 17583,
+   "language": "Python",
+   "archived": false,
+   "pushed": "2026-11-01T23:24:10Z",
+   "starred": "2026-09-07T10:14:50Z"
+  },
+  {
+   "repo": "MengTo/Skills",
+   "url": "https://github.com/MengTo/Skills",
+   "description": "Agent skills for designers and builders using Codex, Claude, Cursor, and other AI coding agents",
+   "stars": 10319,
+   "language": "HTML",
+   "archived": false,
+   "pushed": "2026-12-12T08:07:15Z",
+   "starred": "2026-09-07T10:14:48Z"
+  },
+  {
+   "repo": "emilkowalski/skills",
+   "url": "https://github.com/emilkowalski/skills",
+   "description": "Skills for Designers and Engineers.",
+   "stars": 65021,
+   "language": "Markdown",
+   "archived": false,
+   "pushed": "2026-12-10T17:31:56Z",
+   "starred": "2026-09-07T10:00:05Z"
+  },
+  {
+   "repo": "zanwei/design-dna",
+   "url": "https://github.com/zanwei/design-dna",
+   "description": "Turn reference UIs (images, screenshots, URLs) into quantified Design DNA JSON—tokens, qualitative style, visual effects—then generate matching UI from your content.",
+   "stars": 2222,
+   "language": "JavaScript",
+   "archived": false,
+   "pushed": "2026-08-28T01:58:49Z",
+   "starred": "2026-09-04T17:01:24Z"
+  },
+  {
+   "repo": "nateherkai/scroll-craft",
+   "url": "https://github.com/nateherkai/scroll-craft",
+   "description": "An agent skill for building premium, immersive, scroll-driven websites. Works with Codex, Claude Code, and other coding agents. Also available as a Claude Code plugin.",
+   "stars": 6315,
+   "language": "JavaScript",
+   "archived": false,
+   "pushed": "2026-09-30T13:31:42Z",
+   "starred": "2026-09-04T04:22:01Z"
+  },
+  {
+   "repo": "karpathy/llm-council",
+   "url": "https://github.com/karpathy/llm-council",
+   "description": "LLM Council works together to answer your hardest questions",
+   "stars": 27580,
+   "language": "Python",
+   "archived": false,
+   "pushed": "2025-11-22T23:35:21Z",
+   "starred": "2026-08-22T13:35:23Z"
+  },
+  {
+   "repo": "deepseek-ai/deepseek-harness",
+   "url": "https://github.com/deepseek-ai/deepseek-harness",
+   "description": "DeepSeek Harness: Everything is a Plugin.",
+   "stars": 294139,
+   "language": "TypeScript",
+   "archived": false,
+   "pushed": "2026-12-12T11:33:26Z",
+   "starred": "2026-08-21T03:17:02Z"
+  },
+  {
+   "repo": "frappe/crm",
+   "url": "https://github.com/frappe/crm",
+   "description": "Fully featured, open source CRM",
+   "stars": 4123,
+   "language": "JavaScript",
+   "archived": false,
+   "pushed": "2026-12-12T08:46:22Z",
+   "starred": "2026-08-18T09:53:23Z"
+  },
+  {
+   "repo": "judge0/judge0",
+   "url": "https://github.com/judge0/judge0",
+   "description": "Robust, fast, scalable, and sandboxed open-source online code execution system for humans and AI.",
+   "stars": 4536,
+   "language": "HTML",
+   "archived": false,
+   "pushed": "2026-12-12T21:14:31Z",
+   "starred": "2026-07-07T10:35:07Z"
+  },
+  {
+   "repo": "odysseus-dev/odysseus",
+   "url": "https://github.com/odysseus-dev/odysseus",
+   "description": "Self-hosted AI workspace.",
+   "stars": 96400,
+   "language": "Python",
+   "archived": false,
+   "pushed": "2026-12-11T22:15:55Z",
+   "starred": "2026-06-04T05:06:32Z"
+  },
+  {
+   "repo": "systemdesign42/system-design-academy",
+   "url": "https://github.com/systemdesign42/system-design-academy",
+   "description": "If you want to become good at AI engineering & system design, join this newsletter 👇",
+   "stars": 30044,
+   "language": "",
+   "archived": false,
+   "pushed": "2026-12-10T14:10:29Z",
+   "starred": "2026-06-02T11:04:38Z"
+  },
+  {
+   "repo": "charmbracelet/crush",
+   "url": "https://github.com/charmbracelet/crush",
+   "description": "Glamourous agentic coding for all 💘",
+   "stars": 29638,
+   "language": "Go",
+   "archived": false,
+   "pushed": "2026-12-13T04:33:49Z",
+   "starred": "2026-06-01T14:23:47Z"
+  },
+  {
+   "repo": "tashfeenahmed/freellmapi",
+   "url": "https://github.com/tashfeenahmed/freellmapi",
+   "description": "10.1 billion tokens per month. 87 free LLM providers. 1,313 free model endpoints. All behind one /v1 endpoint, plus any custom OpenAI-compatible endpoint. Smart routing, automatic failover, encrypted keys. Personal experimentation only.",
+   "stars": 65001,
+   "language": "TypeScript",
+   "archived": false,
+   "pushed": "2026-12-11T23:14:14Z",
+   "starred": "2026-05-25T08:22:09Z"
+  },
+  {
+   "repo": "garrytan/gstack",
+   "url": "https://github.com/garrytan/gstack",
+   "description": "Ship agent-written code you can trust: review, QA, a destructive-command guard and PRs that carry their own evidence, for Claude Code and other coding agents.",
+   "stars": 143806,
+   "language": "TypeScript",
+   "archived": false,
+   "pushed": "2026-12-13T05:00:09Z",
+   "starred": "2026-05-25T08:21:00Z"
+  },
+  {
+   "repo": "rohitg00/ai-engineering-from-scratch",
+   "url": "https://github.com/rohitg00/ai-engineering-from-scratch",
+   "description": "Learn AI Engineering! Learn it. Build it. Ship it for others.",
+   "stars": 83117,
+   "language": "Python",
+   "archived": false,
+   "pushed": "2026-12-13T02:14:53Z",
+   "starred": "2026-05-24T13:16:59Z"
+  },
+  {
+   "repo": "vercel-labs/opensrc",
+   "url": "https://github.com/vercel-labs/opensrc",
+   "description": "Fetch source code for npm packages to give AI coding agents deeper context",
+   "stars": 3055,
+   "language": "Rust",
+   "archived": false,
+   "pushed": "2026-09-16T20:31:50Z",
+   "starred": "2026-05-22T04:21:07Z"
+  },
+  {
+   "repo": "drona23/claude-token-efficient",
+   "url": "https://github.com/drona23/claude-token-efficient",
+   "description": "One CLAUDE.md file. Keeps Claude responses terse. Reduces output verbosity on heavy workflows. Drop-in, no code changes.",
+   "stars": 6291,
+   "language": "Python",
+   "archived": false,
+   "pushed": "2026-06-16T03:10:06Z",
+   "starred": "2026-05-18T04:32:29Z"
+  },
+  {
+   "repo": "zilliztech/claude-context",
+   "url": "https://github.com/zilliztech/claude-context",
+   "description": "Code search MCP for Claude Code. Make entire codebase the context for any coding agent.",
+   "stars": 12774,
+   "language": "TypeScript",
+   "archived": false,
+   "pushed": "2026-11-24T09:49:54Z",
+   "starred": "2026-05-18T04:31:57Z"
+  },
+  {
+   "repo": "mksglu/context-mode",
+   "url": "https://github.com/mksglu/context-mode",
+   "description": "Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox and SQLite FTS5 search, 99% fewer bytes in context. Works with Claude Code, Codex, Pi, OMP, OpenCode, Gemini CLI, Copilot CLI and 4 more agents. Zero telemetry.",
+   "stars": 38080,
+   "language": "JavaScript",
+   "archived": false,
+   "pushed": "2026-12-13T03:33:21Z",
+   "starred": "2026-05-18T04:20:39Z"
+  },
+  {
+   "repo": "alexgreensh/token-optimizer",
+   "url": "https://github.com/alexgreensh/token-optimizer",
+   "description": "Find the ghost tokens. Fix them. Survive compaction. Avoid context quality decay.",
+   "stars": 3319,
+   "language": "Python",
+   "archived": false,
+   "pushed": "2026-12-12T22:37:44Z",
+   "starred": "2026-05-17T17:49:38Z"
+  },
+  {
+   "repo": "nadimtuhin/claude-token-optimizer",
+   "url": "https://github.com/nadimtuhin/claude-token-optimizer",
+   "description": "Cut the tokens Claude Code loads at session start. CLI that sets up a small CLAUDE.md with on-demand docs, measures startup tokens, and keeps them small.",
+   "stars": 683,
+   "language": "JavaScript",
+   "archived": false,
+   "pushed": "2026-12-07T06:24:44Z",
+   "starred": "2026-05-17T17:44:13Z"
+  },
+  {
+   "repo": "Munter/subfont",
+   "url": "https://github.com/Munter/subfont",
+   "description": "Command line tool to optimize your webfont loading. Aggressive subsetting based on your font use, self-hosting of Google fonts and preloading",
+   "stars": 1637,
+   "language": "JavaScript",
+   "archived": false,
+   "pushed": "2026-09-20T12:50:23Z",
+   "starred": "2026-05-05T17:01:58Z"
+  },
+  {
+   "repo": "Graphify-Labs/graphify",
+   "url": "https://github.com/Graphify-Labs/graphify",
+   "description": "Turn any codebase, with its docs, SQL schemas, configs, and PDFs, into a queryable knowledge graph. A /graphify skill for Claude Code, Cursor, Codex, and Gemini CLI: local deterministic AST parsing, every edge explained, no vector store.",
+   "stars": 160332,
+   "language": "Python",
+   "archived": false,
+   "pushed": "2026-12-12T06:51:48Z",
+   "starred": "2026-05-01T16:33:05Z"
+  },
+  {
+   "repo": "Leonxlnx/taste-skill",
+   "url": "https://github.com/Leonxlnx/taste-skill",
+   "description": "Agent skills that give coding agents taste: art direction, reference images and a browser check instead of generic AI pages",
+   "stars": 128763,
+   "language": "JavaScript",
+   "archived": false,
+   "pushed": "2026-12-13T05:31:14Z",
+   "starred": "2026-05-01T10:01:43Z"
+  },
+  {
+   "repo": "frankbria/ralph-claude-code",
+   "url": "https://github.com/frankbria/ralph-claude-code",
+   "description": "Autonomous AI development loop for Claude Code with intelligent exit detection",
+   "stars": 9751,
+   "language": "Shell",
+   "archived": false,
+   "pushed": "2026-12-13T05:49:03Z",
+   "starred": "2026-05-01T09:35:49Z"
+  },
+  {
+   "repo": "thedotmack/claude-mem",
+   "url": "https://github.com/thedotmack/claude-mem",
+   "description": "Persistent Context Across Sessions for Every Agent – Captures everything your agent does during sessions, compresses it with AI, and injects relevant context back into future sessions. Works with Claude Code, OpenClaw, Codex, Gemini, Hermes, Copilot, OpenCode + More",
+   "stars": 122733,
+   "language": "TypeScript",
+   "archived": false,
+   "pushed": "2026-12-13T05:27:22Z",
+   "starred": "2026-05-01T09:33:31Z"
+  },
+  {
+   "repo": "tirth8205/code-review-graph",
+   "url": "https://github.com/tirth8205/code-review-graph",
+   "description": "Local-first code intelligence graph for MCP and CLI. Builds a persistent map of your codebase so AI coding tools read only what matters, with benchmarked context reductions on reviews and large-repo workflows.",
+   "stars": 33148,
+   "language": "Python",
+   "archived": false,
+   "pushed": "2026-11-16T21:54:55Z",
+   "starred": "2026-05-01T09:21:38Z"
+  },
+  {
+   "repo": "warpdotdev/warp",
+   "url": "https://github.com/warpdotdev/warp",
+   "description": "Warp is an agentic development environment, born out of the terminal.",
+   "stars": 66312,
+   "language": "Rust",
+   "archived": false,
+   "pushed": "2026-12-13T03:47:50Z",
+   "starred": "2026-04-29T03:44:24Z"
+  },
+  {
+   "repo": "ashishpatel26/500-AI-Agents-Projects",
+   "url": "https://github.com/ashishpatel26/500-AI-Agents-Projects",
+   "description": "The 500 AI Agents Projects is a curated collection of AI agent use cases across various industries. It showcases practical applications and provides links to open-source projects for implementation, illustrating how AI agents are transforming sectors such as healthcare, finance, education, retail, and more.",
+   "stars": 41301,
+   "language": "Python",
+   "archived": false,
+   "pushed": "2026-11-24T10:35:47Z",
+   "starred": "2026-04-28T13:36:16Z"
+  },
+  {
+   "repo": "Surge77/DevTrends",
+   "url": "https://github.com/Surge77/DevTrends",
+   "description": "Daily scores for 100+ technologies built from GitHub, Stack Overflow, job postings, and community signal — so you know what to learn before it's obvious",
+   "stars": 3,
+   "language": "TypeScript",
+   "archived": false,
+   "pushed": "2026-09-27T07:45:10Z",
+   "starred": "2026-04-27T07:52:17Z"
+  },
+  {
+   "repo": "mattpocock/skills",
+   "url": "https://github.com/mattpocock/skills",
+   "description": "Skills for Real Engineers. Straight from my .agents directory.",
+   "stars": 345793,
+   "language": "Shell",
+   "archived": false,
+   "pushed": "2026-12-12T09:21:12Z",
+   "starred": "2026-04-27T06:16:17Z"
+  },
+  {
+   "repo": "nolly-studio/cult-ui",
+   "url": "https://github.com/nolly-studio/cult-ui",
+   "description": "Animated components for design engineers. 150+ free shadcn/ui components, built with Tailwind CSS and Motion. MIT licensed.",
+   "stars": 7999,
+   "language": "TypeScript",
+   "archived": false,
+   "pushed": "2026-10-29T03:57:51Z",
+   "starred": "2026-04-22T04:33:17Z"
+  },
+  {
+   "repo": "VoltAgent/awesome-design-md",
+   "url": "https://github.com/VoltAgent/awesome-design-md",
+   "description": "A collection of DESIGN.md files analysis by popular brand design systems. Drop one into your project and let coding agents generate a matching UI.",
+   "stars": 139776,
+   "language": "",
+   "archived": false,
+   "pushed": "2026-12-11T11:18:58Z",
+   "starred": "2026-04-14T05:14:35Z"
+  },
+  {
+   "repo": "cjpais/Handy",
+   "url": "https://github.com/cjpais/Handy",
+   "description": "A free, open source, and extensible speech-to-text application that works completely offline.",
+   "stars": 42364,
+   "language": "Rust",
+   "archived": false,
+   "pushed": "2026-12-09T21:32:26Z",
+   "starred": "2026-04-12T16:07:06Z"
+  },
+  {
+   "repo": "NousResearch/hermes-agent",
+   "url": "https://github.com/NousResearch/hermes-agent",
+   "description": "The agent that grows with you",
+   "stars": 271223,
+   "language": "Python",
+   "archived": false,
+   "pushed": "2026-12-13T05:51:47Z",
+   "starred": "2026-04-12T04:18:40Z"
+  },
+  {
+   "repo": "metriport/metriport",
+   "url": "https://github.com/metriport/metriport",
+   "description": "Healthcare data infrastructure for next generation care delivery.",
+   "stars": 804,
+   "language": "TypeScript",
+   "archived": false,
+   "pushed": "2026-08-28T00:46:05Z",
+   "starred": "2026-04-11T11:15:09Z"
+  },
+  {
+   "repo": "JuliusBrussee/caveman",
+   "url": "https://github.com/JuliusBrussee/caveman",
+   "description": "why use many token when few token do trick. Skill + local proxy for coding agents: shorter answers, smaller tool output, every original recoverable.",
+   "stars": 126433,
+   "language": "Go",
+   "archived": false,
+   "pushed": "2026-12-08T21:35:11Z",
+   "starred": "2026-04-11T04:13:54Z"
+  },
+  {
+   "repo": "wilpel/caveman-compression",
+   "url": "https://github.com/wilpel/caveman-compression",
+   "description": "Caveman Compression is a semantic compression method for LLM contexts. It removes predictable grammar while preserving the unpredictable, factual content that defines meaning.",
+   "stars": 1143,
+   "language": "Python",
+   "archived": false,
+   "pushed": "2025-12-03T17:04:50Z",
+   "starred": "2026-04-11T04:13:34Z"
+  },
+  {
+   "repo": "career-ops-hq/career-ops",
+   "url": "https://github.com/career-ops-hq/career-ops",
+   "description": "Open-source AI job search agent and job finder: scan job boards, score each job 1-5 against your CV before you apply, tailor an ATS-friendly resume and cover letter, get interview prep and an application tracker. It helps you fill in each application; you press Submit. Runs locally in Codex, OpenCode and other AI CLIs, or as a Claude Code plugin.",
+   "stars": 88151,
+   "language": "JavaScript",
+   "archived": false,
+   "pushed": "2026-12-13T02:23:21Z",
+   "starred": "2026-04-05T17:06:56Z"
+  },
+  {
+   "repo": "liquidslr/system-design-notes",
+   "url": "https://github.com/liquidslr/system-design-notes",
+   "description": "Notes of the book System Desgin Interview - An Insider's Guide",
+   "stars": 29847,
+   "language": "",
+   "archived": false,
+   "pushed": "2026-08-12T22:22:21Z",
+   "starred": "2026-04-03T08:10:22Z"
+  },
+  {
+   "repo": "DefinitelyTyped/DefinitelyTyped",
+   "url": "https://github.com/DefinitelyTyped/DefinitelyTyped",
+   "description": "The repository for high quality TypeScript type definitions.",
+   "stars": 51529,
+   "language": "TypeScript",
+   "archived": false,
+   "pushed": "2026-12-11T22:04:13Z",
+   "starred": "2026-03-29T12:18:48Z"
+  },
+  {
+   "repo": "affaan-m/ECC",
+   "url": "https://github.com/affaan-m/ECC",
+   "description": "The agent harness performance optimization system. Skills, instincts, memory, security, and research-first development for Claude Code, Codex, Opencode, Cursor and beyond.",
+   "stars": 321950,
+   "language": "JavaScript",
+   "archived": false,
+   "pushed": "2026-12-10T04:25:46Z",
+   "starred": "2026-03-25T16:08:25Z"
+  },
+  {
+   "repo": "calesthio/Crucix",
+   "url": "https://github.com/calesthio/Crucix",
+   "description": "Your personal intelligence agent. Watches the world from multiple data sources and pings you when something changes.",
+   "stars": 12284,
+   "language": "JavaScript",
+   "archived": false,
+   "pushed": "2026-05-20T00:50:21Z",
+   "starred": "2026-03-19T04:08:09Z"
+  },
+  {
+   "repo": "andrewyng/context-hub",
+   "url": "https://github.com/andrewyng/context-hub",
+   "description": "",
+   "stars": 14009,
+   "language": "JavaScript",
+   "archived": false,
+   "pushed": "2026-05-31T18:41:45Z",
+   "starred": "2026-03-17T04:32:33Z"
+  },
+  {
+   "repo": "vudovn/ag-kit",
+   "url": "https://github.com/vudovn/ag-kit",
+   "description": "",
+   "stars": 8255,
+   "language": "TypeScript",
+   "archived": false,
+   "pushed": "2026-10-18T11:52:56Z",
+   "starred": "2026-03-14T05:45:20Z"
+  },
+  {
+   "repo": "karpathy/autoresearch",
+   "url": "https://github.com/karpathy/autoresearch",
+   "description": "AI agents running research on single-GPU nanochat training automatically",
+   "stars": 102127,
+   "language": "Python",
+   "archived": false,
+   "pushed": "2026-03-26T00:07:37Z",
+   "starred": "2026-03-13T04:44:55Z"
+  },
+  {
+   "repo": "volcengine/OpenViking",
+   "url": "https://github.com/volcengine/OpenViking",
+   "description": "Self-evolving Context Database for AI Agents. Unify Agent Memory, Knowledge RAG and Skills.",
+   "stars": 43593,
+   "language": "Python",
+   "archived": false,
+   "pushed": "2026-12-13T03:30:54Z",
+   "starred": "2026-03-13T04:34:02Z"
+  },
+  {
+   "repo": "p-e-w/heretic",
+   "url": "https://github.com/p-e-w/heretic",
+   "description": "Training-free language model modification: Remove censorship, suppress slop, reduce sycophancy, and more",
+   "stars": 46932,
+   "language": "Python",
+   "archived": true,
+   "pushed": "2026-11-28T10:32:25Z",
+   "starred": "2026-03-13T04:33:53Z"
+  },
+  {
+   "repo": "pbakaus/impeccable",
+   "url": "https://github.com/pbakaus/impeccable",
+   "description": "The design vocabulary for your coding agent. Steer with polish and bolder, review with critique and audit, catch AI slop before it ships.",
+   "stars": 125859,
+   "language": "Rust",
+   "archived": false,
+   "pushed": "2026-12-13T05:35:59Z",
+   "starred": "2026-03-13T04:33:27Z"
+  },
+  {
+   "repo": "karpathy/nanochat",
+   "url": "https://github.com/karpathy/nanochat",
+   "description": "The best ChatGPT that $100 can buy.",
+   "stars": 61285,
+   "language": "Python",
+   "archived": false,
+   "pushed": "2026-09-07T20:06:43Z",
+   "starred": "2026-03-13T04:33:12Z"
+  },
+  {
+   "repo": "666ghj/MiroFish",
+   "url": "https://github.com/666ghj/MiroFish",
+   "description": "A Simple and Universal Swarm Intelligence Engine, Predicting Anything. 简洁通用的群体智能引擎，预测万物",
+   "stars": 88139,
+   "language": "Python",
+   "archived": false,
+   "pushed": "2026-10-16T03:32:19Z",
+   "starred": "2026-03-13T04:32:58Z"
+  },
+  {
+   "repo": "promptfoo/promptfoo",
+   "url": "https://github.com/promptfoo/promptfoo",
+   "description": "Test your prompts, agents, and RAGs. Red teaming/pentesting/vulnerability scanning for AI. Compare performance of GPT, Claude, Gemini, DeepSeek, and more. Simple declarative configs with command line and CI/CD integration. Used by OpenAI and Anthropic.",
+   "stars": 28303,
+   "language": "TypeScript",
+   "archived": false,
+   "pushed": "2026-12-13T05:51:27Z",
+   "starred": "2026-03-13T04:28:43Z"
+  },
+  {
+   "repo": "msitarzewski/agency-agents",
+   "url": "https://github.com/msitarzewski/agency-agents",
+   "description": "A complete AI agency at your fingertips - From frontend wizards to Reddit community ninjas, from whimsy injectors to reality checkers. Each agent is a specialized expert with personality, processes, and proven deliverables.",
+   "stars": 174461,
+   "language": "Shell",
+   "archived": false,
+   "pushed": "2026-12-03T17:06:38Z",
+   "starred": "2026-03-13T04:27:39Z"
+  },
+  {
+   "repo": "huggingface/transformers",
+   "url": "https://github.com/huggingface/transformers",
+   "description": "🤗 Transformers: the model-definition framework for state-of-the-art machine learning models in text, vision, audio, and multimodal models, for both inference and training.",
+   "stars": 169767,
+   "language": "Python",
+   "archived": false,
+   "pushed": "2026-12-12T23:43:20Z",
+   "starred": "2026-03-11T11:35:33Z"
+  },
+  {
+   "repo": "ruvnet/RuView",
+   "url": "https://github.com/ruvnet/RuView",
+   "description": "π RuView turns commodity WiFi signals into real-time spatial intelligence, vital sign monitoring, and presence detection — all without a single pixel of video.",
+   "stars": 107189,
+   "language": "Rust",
+   "archived": false,
+   "pushed": "2026-12-13T00:30:50Z",
+   "starred": "2026-03-08T17:02:46Z"
+  },
+  {
+   "repo": "anza-xyz/wallet-adapter",
+   "url": "https://github.com/anza-xyz/wallet-adapter",
+   "description": "Modular TypeScript wallet adapters and components for Solana applications.",
+   "stars": 2034,
+   "language": "TypeScript",
+   "archived": false,
+   "pushed": "2026-10-06T08:31:42Z",
+   "starred": "2026-03-06T10:38:31Z"
+  },
+  {
+   "repo": "shanraisshan/claude-code-best-practice",
+   "url": "https://github.com/shanraisshan/claude-code-best-practice",
+   "description": "from vibe coding to agentic engineering - practice makes claude perfect",
+   "stars": 69846,
+   "language": "HTML",
+   "archived": false,
+   "pushed": "2026-12-13T05:43:45Z",
+   "starred": "2026-03-04T10:30:25Z"
+  },
+  {
+   "repo": "github/spec-kit",
+   "url": "https://github.com/github/spec-kit",
+   "description": "💫 Toolkit to help you get started with SDD or any other process!",
+   "stars": 155365,
+   "language": "Python",
+   "archived": false,
+   "pushed": "2026-12-11T20:40:56Z",
+   "starred": "2026-03-03T05:13:12Z"
+  },
+  {
+   "repo": "bmad-code-org/BMAD-METHOD",
+   "url": "https://github.com/bmad-code-org/BMAD-METHOD",
+   "description": "Breakthrough Method for Agile Ai Driven Development",
+   "stars": 56602,
+   "language": "Python",
+   "archived": false,
+   "pushed": "2026-12-13T03:12:09Z",
+   "starred": "2026-03-02T05:43:48Z"
+  },
+  {
+   "repo": "gsd-build/get-shit-done",
+   "url": "https://github.com/gsd-build/get-shit-done",
+   "description": "A light-weight and powerful meta-prompting, context engineering and spec-driven development system for Claude Code by TÂCHES.",
+   "stars": 64046,
+   "language": "JavaScript",
+   "archived": true,
+   "pushed": "2026-05-31T17:46:54Z",
+   "starred": "2026-03-02T05:43:47Z"
+  },
+  {
+   "repo": "f/prompts.chat",
+   "url": "https://github.com/f/prompts.chat",
+   "description": "f.k.a. Awesome ChatGPT Prompts. Share, discover, and collect prompts from the community. Free and open source — self-host for your organization with complete privacy.",
+   "stars": 179919,
+   "language": "MDX",
+   "archived": false,
+   "pushed": "2026-12-12T07:00:13Z",
+   "starred": "2026-02-27T03:42:00Z"
+  },
+  {
+   "repo": "bitcoin/bitcoin",
+   "url": "https://github.com/bitcoin/bitcoin",
+   "description": "Bitcoin Core integration/staging tree",
+   "stars": 92403,
+   "language": "C++",
+   "archived": false,
+   "pushed": "2026-12-12T08:38:18Z",
+   "starred": "2026-02-26T15:49:05Z"
+  },
+  {
+   "repo": "koala73/worldmonitor",
+   "url": "https://github.com/koala73/worldmonitor",
+   "description": "Open-source real-time global intelligence dashboard, REST API, and MCP server — live geopolitics, conflicts, shipping chokepoints, markets, and country risk.",
+   "stars": 93646,
+   "language": "TypeScript",
+   "archived": false,
+   "pushed": "2026-12-13T05:40:18Z",
+   "starred": "2026-02-23T19:47:07Z"
+  },
+  {
+   "repo": "OSeMOSYS/OSeMOSYS",
+   "url": "https://github.com/OSeMOSYS/OSeMOSYS",
+   "description": "OSeMOSYS - the Open Source Energy Modelling System",
+   "stars": 200,
+   "language": "",
+   "archived": false,
+   "pushed": "2026-12-11T13:54:43Z",
+   "starred": "2026-02-23T15:11:58Z"
+  },
+  {
+   "repo": "fireform-core/fireform-backend",
+   "url": "https://github.com/fireform-core/fireform-backend",
+   "description": "FireForm is a tool to streamline documentational overhead for emergency departments.",
+   "stars": 65,
+   "language": "Python",
+   "archived": false,
+   "pushed": "2026-12-08T17:04:21Z",
+   "starred": "2026-02-22T15:50:13Z"
+  },
+  {
+   "repo": "EAPD-DRB/MUIOGO",
+   "url": "https://github.com/EAPD-DRB/MUIOGO",
+   "description": "Modelling User Interface for OG-Core & OSeMOSYS",
+   "stars": 26,
+   "language": "Python",
+   "archived": false,
+   "pushed": "2026-10-31T02:27:09Z",
+   "starred": "2026-02-22T15:49:04Z"
+  },
+  {
+   "repo": "vadimdemedes/ink",
+   "url": "https://github.com/vadimdemedes/ink",
+   "description": "🌈 React for interactive command-line apps",
+   "stars": 40387,
+   "language": "TypeScript",
+   "archived": false,
+   "pushed": "2026-11-24T05:57:31Z",
+   "starred": "2026-02-22T09:22:51Z"
+  },
+  {
+   "repo": "kuchin/awesome-cto",
+   "url": "https://github.com/kuchin/awesome-cto",
+   "description": "A curated and opinionated list of resources for Chief Technology Officers, with the emphasis on startups",
+   "stars": 35855,
+   "language": "",
+   "archived": false,
+   "pushed": "2026-03-02T12:50:21Z",
+   "starred": "2026-02-11T15:13:35Z"
+  },
+  {
+   "repo": "ComposioHQ/awesome-claude-skills",
+   "url": "https://github.com/ComposioHQ/awesome-claude-skills",
+   "description": "A curated list of awesome Claude Skills, resources, and tools for customizing Claude AI workflows",
+   "stars": 81549,
+   "language": "Python",
+   "archived": false,
+   "pushed": "2026-09-18T07:16:11Z",
+   "starred": "2026-02-10T10:13:28Z"
+  },
+  {
+   "repo": "wshobson/agents",
+   "url": "https://github.com/wshobson/agents",
+   "description": "Plugins, agents, skills, and commands for Claude Code, Codex CLI, Cursor, OpenCode, Antigravity CLI, GitHub Copilot, and Pi, written once in Markdown and adapted to each tool by generators with validation and evals.",
+   "stars": 43523,
+   "language": "Python",
+   "archived": false,
+   "pushed": "2026-12-12T15:42:04Z",
+   "starred": "2026-02-10T09:45:05Z"
+  },
+  {
+   "repo": "obra/superpowers",
+   "url": "https://github.com/obra/superpowers",
+   "description": "An agentic skills framework & software development methodology that works.",
+   "stars": 336957,
+   "language": "Shell",
+   "archived": false,
+   "pushed": "2026-12-12T00:33:23Z",
+   "starred": "2026-02-10T09:07:08Z"
+  },
+  {
+   "repo": "numman-ali/openskills",
+   "url": "https://github.com/numman-ali/openskills",
+   "description": "Universal skills loader for AI coding agents - npm i -g openskills",
+   "stars": 10836,
+   "language": "TypeScript",
+   "archived": false,
+   "pushed": "2026-01-18T13:09:50Z",
+   "starred": "2026-02-10T09:04:22Z"
+  },
+  {
+   "repo": "anthropics/skills",
+   "url": "https://github.com/anthropics/skills",
+   "description": "Public repository for Agent Skills",
+   "stars": 207513,
+   "language": "Python",
+   "archived": false,
+   "pushed": "2026-12-04T17:29:03Z",
+   "starred": "2026-02-10T09:03:03Z"
+  },
+  {
+   "repo": "coderamp-labs/gitingest",
+   "url": "https://github.com/coderamp-labs/gitingest",
+   "description": "Replace 'hub' with 'ingest' in any GitHub URL to get a prompt-friendly extract of a codebase",
+   "stars": 16327,
+   "language": "Python",
+   "archived": false,
+   "pushed": "2026-12-11T22:10:08Z",
+   "starred": "2026-02-07T04:39:59Z"
+  },
+  {
+   "repo": "exa-labs/exa-mcp-server",
+   "url": "https://github.com/exa-labs/exa-mcp-server",
+   "description": "Exa MCP for web search and web crawling!",
+   "stars": 5330,
+   "language": "TypeScript",
+   "archived": false,
+   "pushed": "2026-12-13T04:53:52Z",
+   "starred": "2026-02-07T04:32:08Z"
+  },
+  {
+   "repo": "21st-dev/magic-mcp",
+   "url": "https://github.com/21st-dev/magic-mcp",
+   "description": "It's like v0, but in your Cursor / Claude Code / Windsurf: search 10,000+ React/Tailwind components, generate new UI with AI, and publish your own — right from your editor. Magic MCP is now the 21st MCP; this package keeps old configs working. Setup: 21st.dev/mcp",
+   "stars": 6986,
+   "language": "TypeScript",
+   "archived": false,
+   "pushed": "2026-12-09T21:09:03Z",
+   "starred": "2026-02-07T04:31:47Z"
+  },
+  {
+   "repo": "eyaltoledano/claude-task-master",
+   "url": "https://github.com/eyaltoledano/claude-task-master",
+   "description": "An AI-powered task-management system you can drop into Cursor, Lovable, Windsurf, Roo, and others.",
+   "stars": 28618,
+   "language": "JavaScript",
+   "archived": false,
+   "pushed": "2026-12-02T00:17:04Z",
+   "starred": "2026-02-07T03:58:53Z"
+  },
+  {
+   "repo": "upstash/context7",
+   "url": "https://github.com/upstash/context7",
+   "description": "Context7 Platform -- Up-to-date docs for AI agents",
+   "stars": 66328,
+   "language": "TypeScript",
+   "archived": false,
+   "pushed": "2026-12-12T21:45:52Z",
+   "starred": "2026-02-06T16:34:30Z"
+  },
+  {
+   "repo": "mlabonne/llm-course",
+   "url": "https://github.com/mlabonne/llm-course",
+   "description": "Course to get into Large Language Models (LLMs) with roadmaps and Colab notebooks.",
+   "stars": 85683,
+   "language": "",
+   "archived": false,
+   "pushed": "2026-02-05T13:09:26Z",
+   "starred": "2026-02-05T03:17:54Z"
+  },
+  {
+   "repo": "VoltAgent/awesome-openclaw-skills",
+   "url": "https://github.com/VoltAgent/awesome-openclaw-skills",
+   "description": "The awesome collection of OpenClaw skills. 5,400+ skills filtered and categorized from the official OpenClaw Skills Registry.🦞",
+   "stars": 54227,
+   "language": "",
+   "archived": false,
+   "pushed": "2026-12-13T04:05:48Z",
+   "starred": "2026-01-26T11:53:02Z"
+  },
+  {
+   "repo": "sickn33/agentic-awesome-skills",
+   "url": "https://github.com/sickn33/agentic-awesome-skills",
+   "description": "3,000+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog discovery, agent-owned selection and plan preview. CLI, MCP and plugins.",
+   "stars": 51416,
+   "language": "Python",
+   "archived": false,
+   "pushed": "2026-12-13T00:07:16Z",
+   "starred": "2026-01-24T04:07:05Z"
+  },
+  {
+   "repo": "adrianhajdin/coinpulse",
+   "url": "https://github.com/adrianhajdin/coinpulse",
+   "description": "CryptoPulse is a high-performance analytics dashboard built with Next.js 16. It leverages WebSockets and CoinGecko to provide real-time market data, live orderbooks, and integrated TradingView charts.",
+   "stars": 154,
+   "language": "TypeScript",
+   "archived": false,
+   "pushed": "2026-01-07T16:32:15Z",
+   "starred": "2026-01-13T14:52:59Z"
+  },
+  {
+   "repo": "ankuanand/Algorithms",
+   "url": "https://github.com/ankuanand/Algorithms",
+   "description": "Books on Algorothms",
+   "stars": 70,
+   "language": "Ruby",
+   "archived": false,
+   "pushed": "2020-09-30T12:38:28Z",
+   "starred": "2025-12-31T19:25:41Z"
+  },
+  {
+   "repo": "ossu/math",
+   "url": "https://github.com/ossu/math",
+   "description": "🧮 Path to a free self-taught education in Mathematics!",
+   "stars": 9440,
+   "language": "",
+   "archived": false,
+   "pushed": "2026-08-08T08:12:54Z",
+   "starred": "2025-12-31T19:19:00Z"
+  },
+  {
+   "repo": "ossu/data-science",
+   "url": "https://github.com/ossu/data-science",
+   "description": "📊 Path to a free self-taught education in Data Science!",
+   "stars": 22527,
+   "language": "",
+   "archived": false,
+   "pushed": "2025-05-13T02:19:48Z",
+   "starred": "2025-12-31T19:18:35Z"
+  },
+  {
+   "repo": "benthecoder/yt-channels-DS-AI-ML-CS",
+   "url": "https://github.com/benthecoder/yt-channels-DS-AI-ML-CS",
+   "description": "A comprehensive list of 180+ YouTube Channels for Data Science, Data Engineering, Machine Learning, Deep learning, Computer Science, programming, software engineering, etc.",
+   "stars": 1739,
+   "language": "",
+   "archived": false,
+   "pushed": "2026-07-19T13:06:00Z",
+   "starred": "2025-12-31T19:14:16Z"
+  },
+  {
+   "repo": "fffaraz/awesome-cpp",
+   "url": "https://github.com/fffaraz/awesome-cpp",
+   "description": "A curated list of awesome C++ (or C) frameworks, libraries, resources, and shiny things. Inspired by awesome-... stuff.",
+   "stars": 74901,
+   "language": "",
+   "archived": false,
+   "pushed": "2026-12-12T20:13:25Z",
+   "starred": "2025-12-31T19:00:17Z"
+  },
+  {
+   "repo": "hkirat/what-im-learning",
+   "url": "https://github.com/hkirat/what-im-learning",
+   "description": "",
+   "stars": 1022,
+   "language": "",
+   "archived": false,
+   "pushed": "2026-05-05T05:54:58Z",
+   "starred": "2025-12-07T17:55:41Z"
+  },
+  {
+   "repo": "Aestheticsuraj234/orbital-cli-dev",
+   "url": "https://github.com/Aestheticsuraj234/orbital-cli-dev",
+   "description": "",
+   "stars": 23,
+   "language": "TypeScript",
+   "archived": false,
+   "pushed": "2025-11-13T06:31:07Z",
+   "starred": "2025-12-01T04:32:57Z"
+  },
+  {
+   "repo": "Harshdev625/SDEverse",
+   "url": "https://github.com/Harshdev625/SDEverse",
+   "description": "Collaborative platform to learn Data Structures & Algorithms with multi-language support, community contributions, and interactive visualizations.",
+   "stars": 25,
+   "language": "JavaScript",
+   "archived": false,
+   "pushed": "2026-07-01T00:09:33Z",
+   "starred": "2025-10-17T05:25:19Z"
+  },
+  {
+   "repo": "Sansi-28/KidCode",
+   "url": "https://github.com/Sansi-28/KidCode",
+   "description": "For any queries regarding the contribution in the repo feel free to jump into the discord : https://discord.com/channels/707751027973161132/1426930376844115968",
+   "stars": 11,
+   "language": "Java",
+   "archived": false,
+   "pushed": "2025-11-28T19:42:19Z",
+   "starred": "2025-10-17T05:24:45Z"
+  },
+  {
+   "repo": "angelabera/ShareBite",
+   "url": "https://github.com/angelabera/ShareBite",
+   "description": "A responsive web platform connecting restaurants and households with NGOs and volunteers to reduce food waste while fighting hunger in communities.",
+   "stars": 46,
+   "language": "JavaScript",
+   "archived": false,
+   "pushed": "2026-03-01T18:14:20Z",
+   "starred": "2025-10-10T12:12:45Z"
+  },
+  {
+   "repo": "EzeibekweEmma/google-drive-clone",
+   "url": "https://github.com/EzeibekweEmma/google-drive-clone",
+   "description": "This project aims to replicate the core functionalities of Google Drive, providing users with cloud storage and efficient file management capabilities. It was built using modern web technologies and tools for a responsive and user-friendly experience.",
+   "stars": 68,
+   "language": "TypeScript",
+   "archived": false,
+   "pushed": "2026-06-29T03:00:57Z",
+   "starred": "2025-10-09T03:56:04Z"
+  },
+  {
+   "repo": "idontknowjs/gsoc-web-projects",
+   "url": "https://github.com/idontknowjs/gsoc-web-projects",
+   "description": "List of web based GSoC Open Source organizations & projects 🚀",
+   "stars": 457,
+   "language": "",
+   "archived": false,
+   "pushed": "2025-03-12T00:45:41Z",
+   "starred": "2025-10-06T03:01:09Z"
+  },
+  {
+   "repo": "lingdojo/kana-dojo",
+   "url": "https://github.com/lingdojo/kana-dojo",
+   "description": "Aesthetic, minimalist platform for learning Japanese inspired by Duolingo and Monkeytype, built with Next.js and sponsored by Vercel. Beginner-friendly with plenty of good first issues - all contributions are welcome!",
+   "stars": 3985,
+   "language": "TypeScript",
+   "archived": false,
+   "pushed": "2026-12-13T05:27:04Z",
+   "starred": "2025-10-04T08:36:38Z"
+  },
+  {
+   "repo": "JinsoRaj/TelegramBots",
+   "url": "https://github.com/JinsoRaj/TelegramBots",
+   "description": "This repository is for HacktoberFest 2025. Contribute Telegram bot source codes.",
+   "stars": 34,
+   "language": "Python",
+   "archived": false,
+   "pushed": "2025-10-29T05:07:52Z",
+   "starred": "2025-10-01T10:30:50Z"
+  },
+  {
+   "repo": "vatsalsinghkv/portfolio-website",
+   "url": "https://github.com/vatsalsinghkv/portfolio-website",
+   "description": "Personal portfolio website, build with NextJs, TypeScript & Tailwindcss",
+   "stars": 216,
+   "language": "TypeScript",
+   "archived": false,
+   "pushed": "2026-09-24T13:58:23Z",
+   "starred": "2025-10-01T10:29:47Z"
+  },
+  {
+   "repo": "rohitdasu/projectmate",
+   "url": "https://github.com/rohitdasu/projectmate",
+   "description": "Discover open-source projects, connect with experienced maintainers, and collaborate with a community of passionate contributors.",
+   "stars": 169,
+   "language": "TypeScript",
+   "archived": false,
+   "pushed": "2026-11-13T19:36:19Z",
+   "starred": "2025-10-01T10:29:37Z"
+  },
+  {
+   "repo": "lingodotdev/lingo.dev",
+   "url": "https://github.com/lingodotdev/lingo.dev",
+   "description": "Open-source localization engineering tools. Connects to Lingo.dev localization engineering platform for consistent, quality translations.",
+   "stars": 5400,
+   "language": "TypeScript",
+   "archived": false,
+   "pushed": "2026-12-11T13:48:29Z",
+   "starred": "2025-09-30T12:21:31Z"
+  },
+  {
+   "repo": "lukechilds/dockerpi",
+   "url": "https://github.com/lukechilds/dockerpi",
+   "description": "A Virtualised Raspberry Pi inside a Docker image",
+   "stars": 2045,
+   "language": "Dockerfile",
+   "archived": false,
+   "pushed": "2023-12-21T13:09:35Z",
+   "starred": "2025-09-30T05:38:28Z"
+  },
+  {
+   "repo": "JimmyLv/awesome-nano-banana",
+   "url": "https://github.com/JimmyLv/awesome-nano-banana",
+   "description": "Awesome curated collection of images and prompts generated by gemini-2.5-flash-image (aka Nano Banana) state-of-the-art image generation and editing model. Explore AI generated visuals created with Gemini, showcasing Google’s advanced image generation capabilities.",
+   "stars": 8780,
+   "language": "JavaScript",
+   "archived": false,
+   "pushed": "2025-09-08T15:05:52Z",
+   "starred": "2025-09-28T09:51:11Z"
+  },
+  {
+   "repo": "subhashchy/The-Accidental-CTO",
+   "url": "https://github.com/subhashchy/The-Accidental-CTO",
+   "description": "How I Scaled from Zero to a Million Store on Dukaan, Without a CS Degree. .. A System Design Handbook by Subhash Choudhary",
+   "stars": 3938,
+   "language": "TypeScript",
+   "archived": false,
+   "pushed": "2026-12-01T16:12:38Z",
+   "starred": "2025-09-27T10:35:38Z"
+  },
+  {
+   "repo": "PatrickJS/awesome-cursorrules",
+   "url": "https://github.com/PatrickJS/awesome-cursorrules",
+   "description": "📄 Configuration files that enhance Cursor AI editor experience with custom rules and behaviors",
+   "stars": 41235,
+   "language": "JavaScript",
+   "archived": false,
+   "pushed": "2026-05-30T18:01:29Z",
+   "starred": "2025-09-26T16:49:22Z"
+  },
+  {
+   "repo": "xandemon/developer-icons",
+   "url": "https://github.com/xandemon/developer-icons",
+   "description": "A collection of well-optimized SVG tech logos for developers and designers—customizable, scalable, and free.",
+   "stars": 2698,
+   "language": "TypeScript",
+   "archived": false,
+   "pushed": "2026-11-15T10:38:34Z",
+   "starred": "2025-09-26T07:56:06Z"
+  },
+  {
+   "repo": "alexandresanlim/Badges4-README.md-Profile",
+   "url": "https://github.com/alexandresanlim/Badges4-README.md-Profile",
+   "description": ":octocat: Improve your README.md profile with these amazing badges.",
+   "stars": 13630,
+   "language": "Markdown",
+   "archived": false,
+   "pushed": "2026-11-12T11:31:41Z",
+   "starred": "2025-09-26T07:55:13Z"
+  },
+  {
+   "repo": "WebGoat/WebGoat",
+   "url": "https://github.com/WebGoat/WebGoat",
+   "description": "WebGoat is a deliberately insecure application",
+   "stars": 9526,
+   "language": "Java",
+   "archived": false,
+   "pushed": "2026-12-12T16:26:52Z",
+   "starred": "2025-09-23T04:35:35Z"
+  },
+  {
+   "repo": "TheAlgorithms/Rust",
+   "url": "https://github.com/TheAlgorithms/Rust",
+   "description": "All Algorithms implemented in Rust",
+   "stars": 26267,
+   "language": "Rust",
+   "archived": false,
+   "pushed": "2026-11-26T16:03:37Z",
+   "starred": "2025-09-21T06:49:12Z"
+  },
+  {
+   "repo": "TheAlgorithms/C-Plus-Plus",
+   "url": "https://github.com/TheAlgorithms/C-Plus-Plus",
+   "description": "Collection of various algorithms in mathematics, machine learning, computer science and physics implemented in C++ for educational purposes.",
+   "stars": 34969,
+   "language": "C++",
+   "archived": false,
+   "pushed": "2026-12-12T01:38:33Z",
+   "starred": "2025-09-21T06:48:53Z"
+  },
+  {
+   "repo": "TheAlgorithms/Go",
+   "url": "https://github.com/TheAlgorithms/Go",
+   "description": "Algorithms and Data Structures implemented in Go for beginners, following best practices.",
+   "stars": 18299,
+   "language": "Go",
+   "archived": false,
+   "pushed": "2026-12-08T22:06:56Z",
+   "starred": "2025-09-21T06:48:47Z"
+  },
+  {
+   "repo": "TheAlgorithms/C",
+   "url": "https://github.com/TheAlgorithms/C",
+   "description": "Collection of various algorithms in mathematics, machine learning, computer science, physics, etc implemented in C for educational purposes.",
+   "stars": 22720,
+   "language": "C",
+   "archived": false,
+   "pushed": "2024-08-07T21:56:16Z",
+   "starred": "2025-09-21T06:48:40Z"
+  },
+  {
+   "repo": "TheAlgorithms/Java",
+   "url": "https://github.com/TheAlgorithms/Java",
+   "description": "All Algorithms implemented in Java",
+   "stars": 67484,
+   "language": "Java",
+   "archived": false,
+   "pushed": "2026-12-10T16:51:26Z",
+   "starred": "2025-09-21T06:48:32Z"
+  },
+  {
+   "repo": "TheAlgorithms/Python",
+   "url": "https://github.com/TheAlgorithms/Python",
+   "description": "All Algorithms implemented in Python",
+   "stars": 226788,
+   "language": "Python",
+   "archived": false,
+   "pushed": "2026-12-08T10:48:34Z",
+   "starred": "2025-09-21T06:48:24Z"
+  },
+  {
+   "repo": "emmabostian/developer-portfolios",
+   "url": "https://github.com/emmabostian/developer-portfolios",
+   "description": "A list of developer portfolios for your inspiration",
+   "stars": 27990,
+   "language": "Python",
+   "archived": false,
+   "pushed": "2026-12-12T15:36:24Z",
+   "starred": "2025-09-17T16:01:08Z"
+  },
+  {
+   "repo": "ryo-ma/github-profile-trophy",
+   "url": "https://github.com/ryo-ma/github-profile-trophy",
+   "description": "🏆 Add dynamically generated GitHub Stat Trophies on your readme",
+   "stars": 6699,
+   "language": "TypeScript",
+   "archived": false,
+   "pushed": "2026-10-27T10:11:32Z",
+   "starred": "2025-09-16T08:07:46Z"
+  },
+  {
+   "repo": "aishwaryanr/awesome-generative-ai-guide",
+   "url": "https://github.com/aishwaryanr/awesome-generative-ai-guide",
+   "description": "A one stop repository for generative AI research updates, interview resources, notebooks and much more!",
+   "stars": 30612,
+   "language": "HTML",
+   "archived": false,
+   "pushed": "2026-11-02T21:23:41Z",
+   "starred": "2025-09-12T17:21:00Z"
+  },
+  {
+   "repo": "avelino/awesome-go",
+   "url": "https://github.com/avelino/awesome-go",
+   "description": "A curated list of awesome Go frameworks, libraries and software",
+   "stars": 199263,
+   "language": "Go",
+   "archived": false,
+   "pushed": "2026-12-13T00:05:28Z",
+   "starred": "2025-09-09T17:52:25Z"
+  },
+  {
+   "repo": "The-Cool-Coders/Project-Ideas-And-Resources",
+   "url": "https://github.com/The-Cool-Coders/Project-Ideas-And-Resources",
+   "description": "A Collection of application ideas that can be used to improve your coding skills ❤.",
+   "stars": 17432,
+   "language": "",
+   "archived": false,
+   "pushed": "2026-10-16T19:53:53Z",
+   "starred": "2025-09-08T06:05:53Z"
+  },
+  {
+   "repo": "HackerNews/API",
+   "url": "https://github.com/HackerNews/API",
+   "description": "Documentation and Samples for the Official HN API",
+   "stars": 13493,
+   "language": "",
+   "archived": false,
+   "pushed": "2025-01-01T07:55:30Z",
+   "starred": "2025-09-06T12:45:02Z"
+  },
+  {
+   "repo": "jumaschion/You-Dont-Know-JS-1",
+   "url": "https://github.com/jumaschion/You-Dont-Know-JS-1",
+   "description": "A book series on JavaScript. @YDKJS on twitter.",
+   "stars": 224,
+   "language": "",
+   "archived": false,
+   "pushed": "2019-01-23T07:16:49Z",
+   "starred": "2025-09-03T16:35:14Z"
+  },
+  {
+   "repo": "code100x/cms",
+   "url": "https://github.com/code100x/cms",
+   "description": "Repo for https://app.100xdevs.com/",
+   "stars": 1457,
+   "language": "TypeScript",
+   "archived": false,
+   "pushed": "2026-07-24T18:29:03Z",
+   "starred": "2025-09-03T12:13:42Z"
+  },
+  {
+   "repo": "DigitalPlatDev/FreeDomain",
+   "url": "https://github.com/DigitalPlatDev/FreeDomain",
+   "description": "Free domain registration and practical DNS learning resources for everyone.",
+   "stars": 210990,
+   "language": "Markdown",
+   "archived": false,
+   "pushed": "2026-08-12T10:36:46Z",
+   "starred": "2025-08-26T03:32:18Z"
+  },
+  {
+   "repo": "o2sh/onefetch",
+   "url": "https://github.com/o2sh/onefetch",
+   "description": "Command-line Git information tool",
+   "stars": 12106,
+   "language": "Rust",
+   "archived": false,
+   "pushed": "2026-12-12T20:04:01Z",
+   "starred": "2025-08-24T16:12:39Z"
+  },
+  {
+   "repo": "HunxByts/GhostTrack",
+   "url": "https://github.com/HunxByts/GhostTrack",
+   "description": "Useful tool to track location or mobile number",
+   "stars": 21145,
+   "language": "Python",
+   "archived": true,
+   "pushed": "2024-01-11T15:36:46Z",
+   "starred": "2025-08-24T14:12:59Z"
+  },
+  {
+   "repo": "100xdevs-cohort-2/paytm",
+   "url": "https://github.com/100xdevs-cohort-2/paytm",
+   "description": "",
+   "stars": 274,
+   "language": "CSS",
+   "archived": false,
+   "pushed": "2024-08-21T16:18:43Z",
+   "starred": "2025-08-23T16:06:57Z"
+  },
+  {
+   "repo": "thedaviddias/Front-End-Checklist",
+   "url": "https://github.com/thedaviddias/Front-End-Checklist",
+   "description": "🗂 The essential checklist for modern web development, for humans and AI agents",
+   "stars": 74997,
+   "language": "MDX",
+   "archived": false,
+   "pushed": "2026-12-06T02:09:53Z",
+   "starred": "2025-08-23T07:25:18Z"
+  },
+  {
+   "repo": "Bharat2044/100xDevs-Cohort3-Web3",
+   "url": "https://github.com/Bharat2044/100xDevs-Cohort3-Web3",
+   "description": "100xDevs Cohort 3.0 Web3 🚀 by Harkirat Singh. This repository contains Lecture/Class Codes, Notes, Assignments, Assignment Solution Code & Some good articles/blog link. 🔥",
+   "stars": 104,
+   "language": "JavaScript",
+   "archived": false,
+   "pushed": "2026-02-19T08:28:36Z",
+   "starred": "2025-08-23T05:58:33Z"
+  },
+  {
+   "repo": "Bharat2044/100xDevs-Cohort3-WebDev-and-Devops",
+   "url": "https://github.com/Bharat2044/100xDevs-Cohort3-WebDev-and-Devops",
+   "description": "100xDevs Cohort 3 🚀 by Harkirat Singh. This repository contains Lecture Codes, Notes, Assignments, Assignment Solution Code and Some Good Articles/Blogs Link. 🔥",
+   "stars": 1540,
+   "language": "JavaScript",
+   "archived": false,
+   "pushed": "2025-06-05T13:14:43Z",
+   "starred": "2025-08-23T05:58:28Z"
+  },
+  {
+   "repo": "type-challenges/type-challenges",
+   "url": "https://github.com/type-challenges/type-challenges",
+   "description": "Collection of TypeScript type challenges with online judge",
+   "stars": 48577,
+   "language": "TypeScript",
+   "archived": false,
+   "pushed": "2026-10-26T04:40:30Z",
+   "starred": "2025-08-19T15:09:43Z"
+  },
+  {
+   "repo": "mtdvio/every-programmer-should-know",
+   "url": "https://github.com/mtdvio/every-programmer-should-know",
+   "description": "A collection of (mostly) technical things every software developer should know about",
+   "stars": 100703,
+   "language": "",
+   "archived": false,
+   "pushed": "2025-12-29T19:37:02Z",
+   "starred": "2025-08-17T16:59:53Z"
+  },
+  {
+   "repo": "kdeldycke/awesome-falsehood",
+   "url": "https://github.com/kdeldycke/awesome-falsehood",
+   "description": "😱 Falsehoods Programmers Believe in",
+   "stars": 27943,
+   "language": "",
+   "archived": false,
+   "pushed": "2026-12-05T04:31:09Z",
+   "starred": "2025-08-17T16:54:53Z"
+  },
+  {
+   "repo": "LeCoupa/awesome-cheatsheets",
+   "url": "https://github.com/LeCoupa/awesome-cheatsheets",
+   "description": "👩‍💻👨‍💻 Awesome cheatsheets for popular programming languages, frameworks and development tools. They include everything you should know in one single file.",
+   "stars": 46770,
+   "language": "JavaScript",
+   "archived": false,
+   "pushed": "2026-12-10T15:30:03Z",
+   "starred": "2025-08-17T15:31:27Z"
+  },
+  {
+   "repo": "tayllan/awesome-algorithms",
+   "url": "https://github.com/tayllan/awesome-algorithms",
+   "description": "A curated list of awesome places to learn and/or practice algorithms.",
+   "stars": 25687,
+   "language": "",
+   "archived": false,
+   "pushed": "2026-12-11T18:35:36Z",
+   "starred": "2025-08-17T15:30:30Z"
+  },
+  {
+   "repo": "yangshun/front-end-interview-handbook",
+   "url": "https://github.com/yangshun/front-end-interview-handbook",
+   "description": "Front End interview preparation materials for busy engineers (updated for 2026)",
+   "stars": 43995,
+   "language": "JavaScript",
+   "archived": false,
+   "pushed": "2026-10-05T08:51:50Z",
+   "starred": "2025-08-17T15:28:34Z"
+  },
+  {
+   "repo": "denysdovhan/wtfjs",
+   "url": "https://github.com/denysdovhan/wtfjs",
+   "description": "🤪 A list of funny and tricky JavaScript examples",
+   "stars": 37688,
+   "language": "JavaScript",
+   "archived": false,
+   "pushed": "2026-10-05T18:17:43Z",
+   "starred": "2025-08-17T15:27:35Z"
+  },
+  {
+   "repo": "tpn/pdfs",
+   "url": "https://github.com/tpn/pdfs",
+   "description": "Technically-oriented PDF Collection (Papers, Specs, Decks, Manuals, etc) — browse & search it at tpn.github.io/pdfs",
+   "stars": 10277,
+   "language": "HTML",
+   "archived": false,
+   "pushed": "2026-11-29T21:54:36Z",
+   "starred": "2025-08-17T13:54:24Z"
+  },
+  {
+   "repo": "openai/openai-cookbook",
+   "url": "https://github.com/openai/openai-cookbook",
+   "description": "Examples and guides for using the OpenAI API",
+   "stars": 77844,
+   "language": "Jupyter Notebook",
+   "archived": false,
+   "pushed": "2026-12-12T08:57:13Z",
+   "starred": "2025-08-15T15:33:39Z"
+  },
+  {
+   "repo": "chiphuyen/machine-learning-systems-design",
+   "url": "https://github.com/chiphuyen/machine-learning-systems-design",
+   "description": "A booklet on machine learning systems design with exercises. NOT the repo for the book \"Designing Machine Learning Systems\", which is `dmls-book`",
+   "stars": 10763,
+   "language": "HTML",
+   "archived": false,
+   "pushed": "2023-04-15T16:33:50Z",
+   "starred": "2025-08-10T15:57:29Z"
+  },
+  {
+   "repo": "khangich/machine-learning-interview",
+   "url": "https://github.com/khangich/machine-learning-interview",
+   "description": "Machine Learning Interviews from FAANG, Snapchat, LinkedIn. I have offers from Snapchat, Coupang, Stitchfix etc. Blog: mlengineer.io.",
+   "stars": 12881,
+   "language": "",
+   "archived": false,
+   "pushed": "2023-08-31T17:49:30Z",
+   "starred": "2025-08-10T15:57:14Z"
+  },
+  {
+   "repo": "Engineer1999/A-Curated-List-of-ML-System-Design-Case-Studies",
+   "url": "https://github.com/Engineer1999/A-Curated-List-of-ML-System-Design-Case-Studies",
+   "description": "This repository contains a curated collection of 300+ case studies from over 80 companies, detailing practical applications and insights into machine learning (ML) system design. The contents are organized to help you easily find relevant case studies based on industry or specific ML use cases.",
+   "stars": 11175,
+   "language": "",
+   "archived": false,
+   "pushed": "2025-08-05T04:07:00Z",
+   "starred": "2025-08-10T15:56:42Z"
+  },
+  {
+   "repo": "greatfrontend/awesome-front-end-system-design",
+   "url": "https://github.com/greatfrontend/awesome-front-end-system-design",
+   "description": "Curated front end system design resources for interviews and learning",
+   "stars": 8662,
+   "language": "",
+   "archived": false,
+   "pushed": "2026-11-10T08:34:36Z",
+   "starred": "2025-08-10T15:55:18Z"
+  },
+  {
+   "repo": "prasadgujar/low-level-design-primer",
+   "url": "https://github.com/prasadgujar/low-level-design-primer",
+   "description": "Dedicated Resources for the Low-Level System Design. Learn how to design and implement large-scale systems. Prep for the system design interview.",
+   "stars": 8015,
+   "language": "",
+   "archived": false,
+   "pushed": "2024-01-01T20:34:02Z",
+   "starred": "2025-08-10T15:54:59Z"
+  },
+  {
+   "repo": "ByteByteGoHq/system-design-101",
+   "url": "https://github.com/ByteByteGoHq/system-design-101",
+   "description": "Explain complex systems using visuals and simple terms. Help you prepare for system design interviews.",
+   "stars": 91691,
+   "language": "",
+   "archived": false,
+   "pushed": "2025-04-04T17:30:30Z",
+   "starred": "2025-08-10T15:53:58Z"
+  },
+  {
+   "repo": "karanpratapsingh/system-design",
+   "url": "https://github.com/karanpratapsingh/system-design",
+   "description": "Learn how to design systems at scale and prepare for system design interviews",
+   "stars": 47372,
+   "language": "",
+   "archived": false,
+   "pushed": "2026-12-06T20:42:58Z",
+   "starred": "2025-08-10T15:53:37Z"
+  },
+  {
+   "repo": "VineeTagarwaL-code/v3cn-docs",
+   "url": "https://github.com/VineeTagarwaL-code/v3cn-docs",
+   "description": "Get Components Like Never Before",
+   "stars": 46,
+   "language": "TypeScript",
+   "archived": false,
+   "pushed": "2026-11-24T19:08:18Z",
+   "starred": "2025-08-08T02:04:32Z"
+  },
+  {
+   "repo": "ArnavK-09/add-github-badge",
+   "url": "https://github.com/ArnavK-09/add-github-badge",
+   "description": "🦡 Add a customizable GitHub badge to your website...",
+   "stars": 7,
+   "language": "TypeScript",
+   "archived": false,
+   "pushed": "2026-07-24T15:23:00Z",
+   "starred": "2025-08-08T02:04:26Z"
+  },
+  {
+   "repo": "public-apis/public-apis",
+   "url": "https://github.com/public-apis/public-apis",
+   "description": "A collective list of free APIs",
+   "stars": 504554,
+   "language": "Python",
+   "archived": false,
+   "pushed": "2026-12-11T19:46:46Z",
+   "starred": "2025-08-08T02:04:23Z"
+  },
+  {
+   "repo": "storybookjs/storybook",
+   "url": "https://github.com/storybookjs/storybook",
+   "description": "Storybook is the industry standard workshop for building, documenting, and testing UI components in isolation",
+   "stars": 91937,
+   "language": "TypeScript",
+   "archived": false,
+   "pushed": "2026-12-13T03:01:04Z",
+   "starred": "2025-08-08T02:04:19Z"
+  },
+  {
+   "repo": "bradtraversy/design-resources-for-developers",
+   "url": "https://github.com/bradtraversy/design-resources-for-developers",
+   "description": "Curated list of design and UI resources from stock photos, web templates, CSS frameworks, UI libraries, tools and much more",
+   "stars": 67573,
+   "language": "",
+   "archived": false,
+   "pushed": "2026-11-26T10:54:48Z",
+   "starred": "2025-08-08T02:04:12Z"
+  },
+  {
+   "repo": "motiondivision/motion",
+   "url": "https://github.com/motiondivision/motion",
+   "description": "A modern animation library for React and JavaScript",
+   "stars": 36338,
+   "language": "TypeScript",
+   "archived": false,
+   "pushed": "2026-12-13T02:40:40Z",
+   "starred": "2025-08-08T02:04:02Z"
+  },
+  {
+   "repo": "pomber/stargazer",
+   "url": "https://github.com/pomber/stargazer",
+   "description": "Your repo reached a stars milestone? Celebrate with a video of your stargazers!",
+   "stars": 1408,
+   "language": "TypeScript",
+   "archived": false,
+   "pushed": "2026-11-24T17:20:21Z",
+   "starred": "2025-08-08T02:00:12Z"
+  },
+  {
+   "repo": "simple-icons/simple-icons",
+   "url": "https://github.com/simple-icons/simple-icons",
+   "description": "SVG icons for popular brands",
+   "stars": 26356,
+   "language": "JavaScript",
+   "archived": false,
+   "pushed": "2026-12-13T01:28:52Z",
+   "starred": "2025-08-08T02:00:09Z"
+  },
+  {
+   "repo": "ArnavK-09/readme-standards",
+   "url": "https://github.com/ArnavK-09/readme-standards",
+   "description": "📝 Personal readme standards....",
+   "stars": 5,
+   "language": "",
+   "archived": false,
+   "pushed": "2026-10-18T05:58:06Z",
+   "starred": "2025-08-08T02:00:07Z"
+  },
+  {
+   "repo": "DenverCoder1/github-readme-youtube-cards",
+   "url": "https://github.com/DenverCoder1/github-readme-youtube-cards",
+   "description": "Workflow for displaying recent YouTube videos as SVG cards in your readme. Show your YouTube Feed on your GitHub profile!",
+   "stars": 293,
+   "language": "Python",
+   "archived": false,
+   "pushed": "2026-12-07T22:51:27Z",
+   "starred": "2025-08-08T02:00:05Z"
+  },
+  {
+   "repo": "markmap/markmap",
+   "url": "https://github.com/markmap/markmap",
+   "description": "Build mindmaps with plain text",
+   "stars": 13362,
+   "language": "TypeScript",
+   "archived": false,
+   "pushed": "2026-12-03T08:12:51Z",
+   "starred": "2025-08-08T02:00:02Z"
+  },
+  {
+   "repo": "LuciNyan/pixel-profile",
+   "url": "https://github.com/LuciNyan/pixel-profile",
+   "description": "Generate a pixel art style profile card from your GitHub data! ✨",
+   "stars": 571,
+   "language": "TypeScript",
+   "archived": false,
+   "pushed": "2026-04-14T14:13:46Z",
+   "starred": "2025-08-08T01:59:58Z"
+  },
+  {
+   "repo": "edgexhq/opbento",
+   "url": "https://github.com/edgexhq/opbento",
+   "description": "Make your Github Profile modern and trendy !",
+   "stars": 52,
+   "language": "TypeScript",
+   "archived": false,
+   "pushed": "2026-05-06T04:34:41Z",
+   "starred": "2025-08-08T01:59:55Z"
+  },
+  {
+   "repo": "CatsJuice/ssr-contributions-img",
+   "url": "https://github.com/CatsJuice/ssr-contributions-img",
+   "description": "Server side rendering of Github contribution wall API",
+   "stars": 234,
+   "language": "TypeScript",
+   "archived": false,
+   "pushed": "2026-03-22T16:02:41Z",
+   "starred": "2025-08-08T01:59:52Z"
+  },
+  {
+   "repo": "nastyox/Repo-Roster",
+   "url": "https://github.com/nastyox/Repo-Roster",
+   "description": "Shout-out supporters in your GitHub README file.",
+   "stars": 308,
+   "language": "PHP",
+   "archived": false,
+   "pushed": "2021-05-31T19:52:08Z",
+   "starred": "2025-08-08T01:59:49Z"
+  },
+  {
+   "repo": "JasonEtco/activity-box",
+   "url": "https://github.com/JasonEtco/activity-box",
+   "description": "⚡️📌 Update a pinned gist to contain the latest activity of a user",
+   "stars": 227,
+   "language": "JavaScript",
+   "archived": false,
+   "pushed": "2023-12-21T05:50:40Z",
+   "starred": "2025-08-08T01:59:46Z"
+  },
+  {
+   "repo": "Platane/snk",
+   "url": "https://github.com/Platane/snk",
+   "description": "🟩⬜ Generates a snake game from a github user contributions graph and output a screen capture as animated svg or gif",
+   "stars": 6225,
+   "language": "TypeScript",
+   "archived": false,
+   "pushed": "2026-11-17T00:39:09Z",
+   "starred": "2025-08-08T01:59:43Z"
+  },
+  {
+   "repo": "pujux/badge-it",
+   "url": "https://github.com/pujux/badge-it",
+   "description": "An API serving useful badges for your GitHub Profile README 🚀🎉 Formerly known as git-badges.",
+   "stars": 237,
+   "language": "TypeScript",
+   "archived": false,
+   "pushed": "2026-02-24T08:51:46Z",
+   "starred": "2025-08-08T01:59:40Z"
+  },
+  {
+   "repo": "YouEclipse/steam-box",
+   "url": "https://github.com/YouEclipse/steam-box",
+   "description": "🎮 Update profile README / pinned gist to contain your Steam playtime leaderboard. 在你的 profile README / pinned gist 上显示你的 steam 游玩时间排行榜。",
+   "stars": 174,
+   "language": "Go",
+   "archived": false,
+   "pushed": "2024-07-10T07:09:17Z",
+   "starred": "2025-08-08T01:59:37Z"
+  },
+  {
+   "repo": "th3c0d3br34ker/github-readme-info",
+   "url": "https://github.com/th3c0d3br34ker/github-readme-info",
+   "description": "✨ This GitHub action helps to add cool Stats to your GitHub profile README.",
+   "stars": 90,
+   "language": "Python",
+   "archived": false,
+   "pushed": "2023-01-12T16:15:54Z",
+   "starred": "2025-08-08T01:59:34Z"
+  },
+  {
+   "repo": "matchai/awesome-pinned-gists",
+   "url": "https://github.com/matchai/awesome-pinned-gists",
+   "description": "📌✨ A collection of awesome dynamic pinned gists for GitHub",
+   "stars": 2126,
+   "language": "",
+   "archived": false,
+   "pushed": "2026-11-16T04:13:51Z",
+   "starred": "2025-08-08T01:59:31Z"
+  },
+  {
+   "repo": "athul/waka-readme",
+   "url": "https://github.com/athul/waka-readme",
+   "description": "Wakatime Weekly Metrics on your Profile Readme.",
+   "stars": 1838,
+   "language": "Python",
+   "archived": false,
+   "pushed": "2026-10-23T14:38:30Z",
+   "starred": "2025-08-08T01:59:28Z"
+  },
+  {
+   "repo": "anmol098/waka-readme-stats",
+   "url": "https://github.com/anmol098/waka-readme-stats",
+   "description": "This GitHub action helps to add cool dev metrics to your github profile Readme",
+   "stars": 4010,
+   "language": "Python",
+   "archived": false,
+   "pushed": "2026-11-16T13:43:13Z",
+   "starred": "2025-08-08T01:59:24Z"
+  },
+  {
+   "repo": "maxam2017/productive-box",
+   "url": "https://github.com/maxam2017/productive-box",
+   "description": "Are you an early 🐤 or a night 🦉? Let's check out in gist",
+   "stars": 544,
+   "language": "TypeScript",
+   "archived": false,
+   "pushed": "2024-08-14T15:10:26Z",
+   "starred": "2025-08-08T01:59:12Z"
+  },
+  {
+   "repo": "Ileriayo/markdown-badges",
+   "url": "https://github.com/Ileriayo/markdown-badges",
+   "description": "The largest curated collection of markdown badges for your personal developer branding, profile, and projects.",
+   "stars": 17265,
+   "language": "SCSS",
+   "archived": false,
+   "pushed": "2026-12-13T04:04:57Z",
+   "starred": "2025-08-08T01:59:02Z"
+  },
+  {
+   "repo": "neutraltone/awesome-stock-resources",
+   "url": "https://github.com/neutraltone/awesome-stock-resources",
+   "description": ":city_sunrise: A collection of links for free stock photography, video and Illustration websites",
+   "stars": 14936,
+   "language": "Ruby",
+   "archived": false,
+   "pushed": "2026-02-11T22:01:53Z",
+   "starred": "2025-08-08T01:58:01Z"
+  },
+  {
+   "repo": "appwrite/appwrite",
+   "url": "https://github.com/appwrite/appwrite",
+   "description": "The open-source cloud for agents & devs. Including Auth, Databases, Storage, Functions, Messaging, Hosting, Realtime, WAF and more",
+   "stars": 58884,
+   "language": "TypeScript",
+   "archived": false,
+   "pushed": "2026-12-13T03:29:43Z",
+   "starred": "2025-08-08T01:57:37Z"
+  },
+  {
+   "repo": "sujjeee/starter",
+   "url": "https://github.com/sujjeee/starter",
+   "description": "Build full-stack web apps with Next.js, Shadcn UI, and Supabase",
+   "stars": 44,
+   "language": "TypeScript",
+   "archived": false,
+   "pushed": "2024-09-19T12:14:59Z",
+   "starred": "2025-08-08T01:57:32Z"
+  },
+  {
+   "repo": "Puskar-Roy/create-my-api",
+   "url": "https://github.com/Puskar-Roy/create-my-api",
+   "description": "An Awesome API Library and a CLI, designed to accelerate the creation of Backend projects.",
+   "stars": 45,
+   "language": "TypeScript",
+   "archived": false,
+   "pushed": "2026-06-30T12:13:12Z",
+   "starred": "2025-08-08T01:57:27Z"
+  },
+  {
+   "repo": "CommandDash/commanddash",
+   "url": "https://github.com/CommandDash/commanddash",
+   "description": "AI assist to integrate APIs and SDKs without reading docs.",
+   "stars": 307,
+   "language": "TypeScript",
+   "archived": false,
+   "pushed": "2024-10-21T11:17:17Z",
+   "starred": "2025-08-08T01:57:25Z"
+  },
+  {
+   "repo": "CopilotKit/CopilotKit",
+   "url": "https://github.com/CopilotKit/CopilotKit",
+   "description": "The Frontend Stack for Agents & Generative UI. React, Angular, Mobile, Slack, and more. Makers of the AG-UI Protocol",
+   "stars": 39258,
+   "language": "TypeScript",
+   "archived": false,
+   "pushed": "2026-12-13T01:43:09Z",
+   "starred": "2025-08-08T01:57:22Z"
+  },
+  {
+   "repo": "mindsdb/mindshub",
+   "url": "https://github.com/mindsdb/mindshub",
+   "description": "The unified workspace where open-source models get things done for you.",
+   "stars": 39915,
+   "language": "Makefile",
+   "archived": false,
+   "pushed": "2026-11-25T22:13:45Z",
+   "starred": "2025-08-08T01:57:17Z"
+  },
+  {
+   "repo": "yosriady/awesome-api-devtools",
+   "url": "https://github.com/yosriady/awesome-api-devtools",
+   "description": ":books: A collection of useful resources for building RESTful HTTP+JSON APIs.",
+   "stars": 4009,
+   "language": "",
+   "archived": false,
+   "pushed": "2025-12-20T03:13:46Z",
+   "starred": "2025-08-08T01:57:12Z"
+  },
+  {
+   "repo": "localstack/localstack",
+   "url": "https://github.com/localstack/localstack",
+   "description": "💻 A fully functional local AWS cloud stack. Develop and test your cloud & Serverless apps offline",
+   "stars": 65087,
+   "language": "Python",
+   "archived": true,
+   "pushed": "2026-03-23T08:52:01Z",
+   "starred": "2025-08-08T01:57:09Z"
+  },
+  {
+   "repo": "hoppscotch/hoppscotch",
+   "url": "https://github.com/hoppscotch/hoppscotch",
+   "description": "Open-Source API Development Ecosystem • https://hoppscotch.io • Offline, On-Prem & Cloud • Web, Desktop & CLI • Open-Source Alternative to Postman, Insomnia",
+   "stars": 81103,
+   "language": "TypeScript",
+   "archived": false,
+   "pushed": "2026-11-30T11:15:26Z",
+   "starred": "2025-08-08T01:57:05Z"
+  },
+  {
+   "repo": "break-into-data/ai-engineer-toolkit",
+   "url": "https://github.com/break-into-data/ai-engineer-toolkit",
+   "description": "Projects & Resources to help you become a better AI Developer.",
+   "stars": 2192,
+   "language": "TypeScript",
+   "archived": false,
+   "pushed": "2025-09-15T22:31:21Z",
+   "starred": "2025-08-08T01:56:02Z"
+  },
+  {
+   "repo": "hkirat/Algorithmic-Resources",
+   "url": "https://github.com/hkirat/Algorithmic-Resources",
+   "description": "A Curated list of Topic wise Theory and Questions to Get You Started On Competitive Coding.",
+   "stars": 1807,
+   "language": "",
+   "archived": false,
+   "pushed": "2024-07-16T13:38:46Z",
+   "starred": "2025-08-08T01:55:58Z"
+  },
+  {
+   "repo": "sudheerj/reactjs-interview-questions",
+   "url": "https://github.com/sudheerj/reactjs-interview-questions",
+   "description": "List of top 500 ReactJS Interview Questions & Answers....Coding exercise questions are coming soon!!",
+   "stars": 44922,
+   "language": "JavaScript",
+   "archived": false,
+   "pushed": "2026-10-13T20:30:23Z",
+   "starred": "2025-08-08T01:55:55Z"
+  },
+  {
+   "repo": "hiteshchoudhary/apihub",
+   "url": "https://github.com/hiteshchoudhary/apihub",
+   "description": "Your own API Hub to learn and master API interaction. Ideal for frontend, mobile dev and backend developers.",
+   "stars": 9879,
+   "language": "JavaScript",
+   "archived": false,
+   "pushed": "2026-10-26T21:07:34Z",
+   "starred": "2025-08-08T01:55:50Z"
+  },
+  {
+   "repo": "priyankarpal/projectshut",
+   "url": "https://github.com/priyankarpal/projectshut",
+   "description": "Projectshut is an open source web app that enables users to freely publish their projects and create user profiles within the platform ✨🚀",
+   "stars": 426,
+   "language": "TypeScript",
+   "archived": true,
+   "pushed": "2026-11-13T09:19:50Z",
+   "starred": "2025-08-08T01:55:44Z"
+  },
+  {
+   "repo": "nikitaprasad21/ML-Cheat-Codes",
+   "url": "https://github.com/nikitaprasad21/ML-Cheat-Codes",
+   "description": "Machine Learning Cheatsheet 2024",
+   "stars": 138,
+   "language": "Jupyter Notebook",
+   "archived": false,
+   "pushed": "2024-10-04T08:10:28Z",
+   "starred": "2025-08-08T01:55:39Z"
+  },
+  {
+   "repo": "liuchong/awesome-roadmaps",
+   "url": "https://github.com/liuchong/awesome-roadmaps",
+   "description": "A curated list of roadmaps.",
+   "stars": 7547,
+   "language": "",
+   "archived": false,
+   "pushed": "2026-11-21T17:23:47Z",
+   "starred": "2025-08-08T01:55:37Z"
+  },
+  {
+   "repo": "MohamedAdelZidane/Roadmap-to-become-a-professional-Software-Engineer",
+   "url": "https://github.com/MohamedAdelZidane/Roadmap-to-become-a-professional-Software-Engineer",
+   "description": "",
+   "stars": 339,
+   "language": "",
+   "archived": false,
+   "pushed": "2017-06-18T14:35:24Z",
+   "starred": "2025-08-08T01:55:34Z"
+  },
+  {
+   "repo": "nikitaprasad21/Statistics-Cheatcode",
+   "url": "https://github.com/nikitaprasad21/Statistics-Cheatcode",
+   "description": "For Data Enthusiasts Statistics Cheatsheet 2024",
+   "stars": 26,
+   "language": "Jupyter Notebook",
+   "archived": false,
+   "pushed": "2024-05-14T09:48:36Z",
+   "starred": "2025-08-08T01:54:01Z"
+  },
+  {
+   "repo": "hanuchaudhary/tuf-landing",
+   "url": "https://github.com/hanuchaudhary/tuf-landing",
+   "description": "",
+   "stars": 17,
+   "language": "TypeScript",
+   "archived": false,
+   "pushed": "2025-12-24T17:59:02Z",
+   "starred": "2025-08-08T01:52:28Z"
+  },
+  {
+   "repo": "empirecodefoundation/ui",
+   "url": "https://github.com/empirecodefoundation/ui",
+   "description": "A beautifully designed UI component library that you can copy and paste into your Next.js apps by Empire Code Foundation. Accessible. Customizable. Open Source.",
+   "stars": 30,
+   "language": "TypeScript",
+   "archived": false,
+   "pushed": "2025-06-27T18:28:42Z",
+   "starred": "2025-08-08T01:52:25Z"
+  },
+  {
+   "repo": "yashvikram30/saas-landing-page",
+   "url": "https://github.com/yashvikram30/saas-landing-page",
+   "description": "Modern, responsive landing page built with Next.js, React, TypeScript, Tailwind CSS, and Framer Motion. Features smooth animations and a clean design – perfect for showcasing your SaaS product. ⚡️",
+   "stars": 4,
+   "language": "TypeScript",
+   "archived": false,
+   "pushed": "2025-01-21T06:16:31Z",
+   "starred": "2025-08-08T01:52:22Z"
+  },
+  {
+   "repo": "bossadizenith/ground-v2",
+   "url": "https://github.com/bossadizenith/ground-v2",
+   "description": "Web animations built for performance",
+   "stars": 188,
+   "language": "TypeScript",
+   "archived": false,
+   "pushed": "2025-09-02T00:25:56Z",
+   "starred": "2025-08-08T01:52:19Z"
+  },
+  {
+   "repo": "lucide-icons/lucide",
+   "url": "https://github.com/lucide-icons/lucide",
+   "description": "Beautiful & consistent icon toolkit made by the community. Lucide is an open-source icon library that provides 2000+ vector (svg) files for displaying icons and symbols in digital and non-digital projects.",
+   "stars": 26455,
+   "language": "TypeScript",
+   "archived": false,
+   "pushed": "2026-12-12T06:05:12Z",
+   "starred": "2025-08-08T01:52:16Z"
+  },
+  {
+   "repo": "primer/octicons",
+   "url": "https://github.com/primer/octicons",
+   "description": "A scalable set of icons handcrafted with ❤️ by GitHub",
+   "stars": 8797,
+   "language": "TypeScript",
+   "archived": false,
+   "pushed": "2026-12-09T14:02:01Z",
+   "starred": "2025-08-08T01:52:14Z"
+  },
+  {
+   "repo": "Motion-Provider/motion-provider",
+   "url": "https://github.com/Motion-Provider/motion-provider",
+   "description": "Animate everything in your react web app, code in 1 minute, test in 5 second, make the web better.",
+   "stars": 28,
+   "language": "TypeScript",
+   "archived": false,
+   "pushed": "2026-12-09T21:12:17Z",
+   "starred": "2025-08-08T01:52:11Z"
+  },
+  {
+   "repo": "pemattern/tui-shader",
+   "url": "https://github.com/pemattern/tui-shader",
+   "description": "A Ratatui Widget for computing styles in the terminal at runtime using the power of the GPU",
+   "stars": 69,
+   "language": "Rust",
+   "archived": false,
+   "pushed": "2026-04-09T12:00:43Z",
+   "starred": "2025-08-08T01:52:08Z"
+  },
+  {
+   "repo": "nostalgic-css/NES.css",
+   "url": "https://github.com/nostalgic-css/NES.css",
+   "description": "NES-style CSS Framework | ファミコン風CSSフレームワーク",
+   "stars": 21881,
+   "language": "SCSS",
+   "archived": false,
+   "pushed": "2024-01-17T20:53:09Z",
+   "starred": "2025-08-08T01:52:03Z"
+  },
+  {
+   "repo": "arihantcodes/spectrum-ui",
+   "url": "https://github.com/arihantcodes/spectrum-ui",
+   "description": "Spectrum UI ⭐ is a collection of re-usable components built using Aceternity UI Magic UI and ShadCN UI that you can copy and paste into your apps.",
+   "stars": 1569,
+   "language": "TypeScript",
+   "archived": false,
+   "pushed": "2026-12-10T07:51:57Z",
+   "starred": "2025-08-08T01:52:01Z"
+  },
+  {
+   "repo": "aniftyco/awesome-tailwindcss",
+   "url": "https://github.com/aniftyco/awesome-tailwindcss",
+   "description": "😎 Awesome things related to Tailwind CSS",
+   "stars": 15246,
+   "language": "",
+   "archived": false,
+   "pushed": "2026-12-10T20:51:36Z",
+   "starred": "2025-08-08T01:51:56Z"
+  },
+  {
+   "repo": "hexagoncircle/pixel-canvas",
+   "url": "https://github.com/hexagoncircle/pixel-canvas",
+   "description": "Web Component that applies a shimmering pixel background on element hover",
+   "stars": 344,
+   "language": "JavaScript",
+   "archived": false,
+   "pushed": "2024-12-05T01:29:18Z",
+   "starred": "2025-08-08T01:51:53Z"
+  },
+  {
+   "repo": "nolimits4web/atropos",
+   "url": "https://github.com/nolimits4web/atropos",
+   "description": "Stunning touch-friendly 3D parallax hover effects",
+   "stars": 3621,
+   "language": "JavaScript",
+   "archived": false,
+   "pushed": "2026-10-06T17:16:46Z",
+   "starred": "2025-08-08T01:51:51Z"
+  },
+  {
+   "repo": "pqoqubbw/icons",
+   "url": "https://github.com/pqoqubbw/icons",
+   "description": "beautifully crafted animated icons",
+   "stars": 8358,
+   "language": "TypeScript",
+   "archived": false,
+   "pushed": "2026-11-15T14:06:37Z",
+   "starred": "2025-08-08T01:51:48Z"
+  },
+  {
+   "repo": "ibelick/background-snippets",
+   "url": "https://github.com/ibelick/background-snippets",
+   "description": "Modern background snippets: copy, paste, ready-to-use",
+   "stars": 2027,
+   "language": "TypeScript",
+   "archived": false,
+   "pushed": "2024-09-26T14:05:46Z",
+   "starred": "2025-08-08T01:51:45Z"
+  },
+  {
+   "repo": "thedevdojo/pines",
+   "url": "https://github.com/thedevdojo/pines",
+   "description": "The Pines UI library",
+   "stars": 3439,
+   "language": "HTML",
+   "archived": false,
+   "pushed": "2025-08-23T13:25:31Z",
+   "starred": "2025-08-08T01:51:42Z"
+  },
+  {
+   "repo": "magicuidesign/magicui",
+   "url": "https://github.com/magicuidesign/magicui",
+   "description": "UI Library for Design Engineers. Animated components and effects you can copy and paste into your apps. Free. Open Source.",
+   "stars": 24190,
+   "language": "MDX",
+   "archived": false,
+   "pushed": "2026-12-11T05:17:30Z",
+   "starred": "2025-08-08T01:51:40Z"
+  },
+  {
+   "repo": "karthikmudunuri/eldoraui",
+   "url": "https://github.com/karthikmudunuri/eldoraui",
+   "description": "Eldora UI is a collection of re-usable components that you can copy and paste into your web apps. It primarily features components, blocks, and templates.",
+   "stars": 1977,
+   "language": "TypeScript",
+   "archived": false,
+   "pushed": "2026-09-26T17:39:23Z",
+   "starred": "2025-08-08T01:51:37Z"
+  },
+  {
+   "repo": "themesberg/flowbite",
+   "url": "https://github.com/themesberg/flowbite",
+   "description": "Open-source UI component library and front-end development framework based on Tailwind CSS",
+   "stars": 9415,
+   "language": "HTML",
+   "archived": false,
+   "pushed": "2026-12-05T13:09:46Z",
+   "starred": "2025-08-08T01:51:35Z"
+  },
+  {
+   "repo": "saadeghi/daisyui",
+   "url": "https://github.com/saadeghi/daisyui",
+   "description": "🌼 🌼 🌼 🌼 🌼 The most popular, free and open-source Tailwind CSS component library",
+   "stars": 43191,
+   "language": "JavaScript",
+   "archived": false,
+   "pushed": "2026-12-10T20:23:00Z",
+   "starred": "2025-08-08T01:51:32Z"
+  },
+  {
+   "repo": "ruucm/shadergradient",
+   "url": "https://github.com/ruucm/shadergradient",
+   "description": "Create beautiful moving gradients on Framer, Figma and React",
+   "stars": 3382,
+   "language": "TypeScript",
+   "archived": false,
+   "pushed": "2026-09-23T03:52:26Z",
+   "starred": "2025-08-08T01:51:27Z"
+  },
+  {
+   "repo": "framework7io/framework7",
+   "url": "https://github.com/framework7io/framework7",
+   "description": "Full featured HTML framework for building iOS & Android apps",
+   "stars": 18803,
+   "language": "JavaScript",
+   "archived": false,
+   "pushed": "2026-12-02T16:48:59Z",
+   "starred": "2025-08-08T01:51:20Z"
+  },
+  {
+   "repo": "cocoindex-io/cocoindex",
+   "url": "https://github.com/cocoindex-io/cocoindex",
+   "description": "Incremental engine for long horizon agents 🌟 Star if you like it!",
+   "stars": 12039,
+   "language": "Rust",
+   "archived": false,
+   "pushed": "2026-12-12T03:34:24Z",
+   "starred": "2025-08-08T01:47:22Z"
+  },
+  {
+   "repo": "Arindam200/awesome-ai-apps",
+   "url": "https://github.com/Arindam200/awesome-ai-apps",
+   "description": "A collection of projects showcasing RAG, agents, workflows, and other AI use cases",
+   "stars": 17324,
+   "language": "Python",
+   "archived": false,
+   "pushed": "2026-12-11T14:00:27Z",
+   "starred": "2025-08-08T01:47:19Z"
+  },
+  {
+   "repo": "memvid/memvid",
+   "url": "https://github.com/memvid/memvid",
+   "description": "Memory layer for AI Agents. Replace complex RAG pipelines with a serverless, single-file memory layer. Give your agents instant retrieval and long-term memory.",
+   "stars": 17462,
+   "language": "Rust",
+   "archived": false,
+   "pushed": "2026-07-14T14:39:07Z",
+   "starred": "2025-08-08T01:47:16Z"
+  },
+  {
+   "repo": "CommandCodeAI/langbase-examples",
+   "url": "https://github.com/CommandCodeAI/langbase-examples",
+   "description": "Langbase open source Serverless AI agents, pipes, memory, and AI examples.",
+   "stars": 94,
+   "language": "TypeScript",
+   "archived": false,
+   "pushed": "2026-05-15T21:04:04Z",
+   "starred": "2025-08-08T01:47:14Z"
+  },
+  {
+   "repo": "patchy631/ai-engineering-hub",
+   "url": "https://github.com/patchy631/ai-engineering-hub",
+   "description": "In-depth tutorials on LLMs, RAGs and real-world AI agent applications.",
+   "stars": 42376,
+   "language": "Jupyter Notebook",
+   "archived": false,
+   "pushed": "2026-11-01T04:39:16Z",
+   "starred": "2025-08-08T01:47:11Z"
+  },
+  {
+   "repo": "zaidmukaddam/scira",
+   "url": "https://github.com/zaidmukaddam/scira",
+   "description": "Scira (Formerly MiniPerplx) is a minimalistic AI-powered search engine that helps you find information on the internet and cites it too. Powered by Vercel AI SDK!",
+   "stars": 11983,
+   "language": "TypeScript",
+   "archived": false,
+   "pushed": "2026-08-12T22:28:59Z",
+   "starred": "2025-08-08T01:47:09Z"
+  },
+  {
+   "repo": "bragai/bRAG-langchain",
+   "url": "https://github.com/bragai/bRAG-langchain",
+   "description": "Everything you need to know to build your own RAG application",
+   "stars": 4207,
+   "language": "Jupyter Notebook",
+   "archived": false,
+   "pushed": "2026-10-18T20:43:21Z",
+   "starred": "2025-08-08T01:47:07Z"
+  },
+  {
+   "repo": "i-am-bee/beeai-framework",
+   "url": "https://github.com/i-am-bee/beeai-framework",
+   "description": "Build production-ready AI agents in both Python and Typescript.",
+   "stars": 3464,
+   "language": "Python",
+   "archived": false,
+   "pushed": "2026-12-11T07:36:40Z",
+   "starred": "2025-08-08T01:47:05Z"
+  },
+  {
+   "repo": "mastra-ai/mastra",
+   "url": "https://github.com/mastra-ai/mastra",
+   "description": "Mastra is the modern TypeScript framework for AI-powered applications and agents.",
+   "stars": 30166,
+   "language": "TypeScript",
+   "archived": false,
+   "pushed": "2026-12-13T00:40:14Z",
+   "starred": "2025-08-08T01:47:03Z"
+  },
+  {
+   "repo": "browser-use/browser-use",
+   "url": "https://github.com/browser-use/browser-use",
+   "description": "Stealth browser infrastructure for AI agents. 90.5% through bot walls on Stealth Bench V2, #1 of 7.",
+   "stars": 123337,
+   "language": "Python",
+   "archived": false,
+   "pushed": "2026-12-12T03:48:42Z",
+   "starred": "2025-08-08T01:47:00Z"
+  },
+  {
+   "repo": "ray-project/llm-applications",
+   "url": "https://github.com/ray-project/llm-applications",
+   "description": "A comprehensive guide to building RAG-based LLM applications for production.",
+   "stars": 1872,
+   "language": "Jupyter Notebook",
+   "archived": false,
+   "pushed": "2026-08-15T00:14:04Z",
+   "starred": "2025-08-08T01:46:57Z"
+  },
+  {
+   "repo": "alexfazio/crewAI-quickstart",
+   "url": "https://github.com/alexfazio/crewAI-quickstart",
+   "description": "A collection of notebooks, cookbooks, and recipes showcasing fun and effective ways to use CrewAI's agentic workflow implementations and tools.",
+   "stars": 426,
+   "language": "Jupyter Notebook",
+   "archived": false,
+   "pushed": "2024-09-25T16:24:38Z",
+   "starred": "2025-08-08T01:46:54Z"
+  },
+  {
+   "repo": "business-science/ai-data-science-team",
+   "url": "https://github.com/business-science/ai-data-science-team",
+   "description": "An AI-powered data science team of agents to help you perform common data science tasks 10X faster.",
+   "stars": 5537,
+   "language": "Python",
+   "archived": false,
+   "pushed": "2026-01-28T15:44:35Z",
+   "starred": "2025-08-08T01:46:50Z"
+  },
+  {
+   "repo": "Aryan-Chharia/Computer-Vision-Projects",
+   "url": "https://github.com/Aryan-Chharia/Computer-Vision-Projects",
+   "description": "Check out my Computer Vision Repository for projects showcasing advanced image processing techniques like object detection, image stitching, and segmentation using Python and OpenCV. Whether you're a researcher, developer, or enthusiast, you'll find comprehensive insights and practical implementations to advance your computer vision skills.",
+   "stars": 324,
+   "language": "Jupyter Notebook",
+   "archived": false,
+   "pushed": "2024-11-10T14:03:02Z",
+   "starred": "2025-08-08T01:46:42Z"
+  },
+  {
+   "repo": "mljar/supertree",
+   "url": "https://github.com/mljar/supertree",
+   "description": "Impress your boss with interactive Decision Tree visualization",
+   "stars": 701,
+   "language": "JavaScript",
+   "archived": false,
+   "pushed": "2026-08-11T09:33:53Z",
+   "starred": "2025-08-08T01:46:40Z"
+  },
+  {
+   "repo": "tomkwok/calplot",
+   "url": "https://github.com/tomkwok/calplot",
+   "description": "Calendar heatmaps from Pandas time series data.",
+   "stars": 163,
+   "language": "Python",
+   "archived": false,
+   "pushed": "2024-02-12T04:36:14Z",
+   "starred": "2025-08-08T01:46:37Z"
+  },
+  {
+   "repo": "mckinsey/vizro",
+   "url": "https://github.com/mckinsey/vizro",
+   "description": "Vizro is a low-code toolkit for building high-quality data visualization apps.",
+   "stars": 3828,
+   "language": "Python",
+   "archived": false,
+   "pushed": "2026-12-07T19:55:48Z",
+   "starred": "2025-08-08T01:46:34Z"
+  },
+  {
+   "repo": "lutzroeder/netron",
+   "url": "https://github.com/lutzroeder/netron",
+   "description": "Visualizer for neural network, deep learning and machine learning models",
+   "stars": 33789,
+   "language": "JavaScript",
+   "archived": false,
+   "pushed": "2026-12-12T16:15:29Z",
+   "starred": "2025-08-08T01:46:29Z"
+  },
+  {
+   "repo": "ElizaLo/Data-Science",
+   "url": "https://github.com/ElizaLo/Data-Science",
+   "description": "Projects and awesome list for all Data Science fields",
+   "stars": 413,
+   "language": "Jupyter Notebook",
+   "archived": false,
+   "pushed": "2024-11-07T18:03:31Z",
+   "starred": "2025-08-08T01:46:26Z"
+  },
+  {
+   "repo": "Shubhamsaboo/awesome-llm-apps",
+   "url": "https://github.com/Shubhamsaboo/awesome-llm-apps",
+   "description": "100+ AI Agents, Agent Skills and RAG Apps - Free and Open Source.",
+   "stars": 147860,
+   "language": "Python",
+   "archived": false,
+   "pushed": "2026-12-11T20:29:35Z",
+   "starred": "2025-08-08T01:46:23Z"
+  },
+  {
+   "repo": "pathwaycom/serviette",
+   "url": "https://github.com/pathwaycom/serviette",
+   "description": "A no-code RAG server that keeps answers in sync with your documents. Works with 8 vector databases. Built on Pathway.",
+   "stars": 58601,
+   "language": "Python",
+   "archived": false,
+   "pushed": "2026-11-10T17:46:00Z",
+   "starred": "2025-08-08T01:46:21Z"
+  },
+  {
+   "repo": "NirDiamant/RAG_Techniques",
+   "url": "https://github.com/NirDiamant/RAG_Techniques",
+   "description": "This repository showcases various advanced techniques for Retrieval-Augmented Generation (RAG) systems. Each technique has a detailed notebook tutorial.",
+   "stars": 30729,
+   "language": "Jupyter Notebook",
+   "archived": false,
+   "pushed": "2026-11-02T00:36:15Z",
+   "starred": "2025-08-08T01:46:18Z"
+  },
+  {
+   "repo": "pathwaycom/pathway",
+   "url": "https://github.com/pathwaycom/pathway",
+   "description": "Python ETL framework for stream processing, real-time analytics, LLM pipelines, and RAG.",
+   "stars": 61893,
+   "language": "Python",
+   "archived": false,
+   "pushed": "2026-12-12T16:52:57Z",
+   "starred": "2025-08-08T01:46:15Z"
+  },
+  {
+   "repo": "dswh/ai-engineer-roadmap",
+   "url": "https://github.com/dswh/ai-engineer-roadmap",
+   "description": "A roadmap describing the required skills, learning resources and sample tools to become an AI Engineer",
+   "stars": 698,
+   "language": "",
+   "archived": false,
+   "pushed": "2024-06-05T06:16:59Z",
+   "starred": "2025-08-08T01:46:12Z"
+  },
+  {
+   "repo": "microsoft/generative-ai-for-beginners",
+   "url": "https://github.com/microsoft/generative-ai-for-beginners",
+   "description": "21 Lessons, Get Started Building with Generative AI",
+   "stars": 125299,
+   "language": "Jupyter Notebook",
+   "archived": false,
+   "pushed": "2026-12-12T07:47:11Z",
+   "starred": "2025-08-08T01:46:03Z"
+  },
+  {
+   "repo": "folke/snacks.nvim",
+   "url": "https://github.com/folke/snacks.nvim",
+   "description": "🍿 A collection of QoL plugins for Neovim",
+   "stars": 8274,
+   "language": "Lua",
+   "archived": false,
+   "pushed": "2026-12-11T18:02:50Z",
+   "starred": "2025-08-08T01:43:16Z"
+  },
+  {
+   "repo": "anuragak021/Neovim",
+   "url": "https://github.com/anuragak021/Neovim",
+   "description": "",
+   "stars": 12,
+   "language": "Lua",
+   "archived": false,
+   "pushed": "2026-01-10T09:03:07Z",
+   "starred": "2025-08-08T01:43:14Z"
+  },
+  {
+   "repo": "NvChad/NvChad",
+   "url": "https://github.com/NvChad/NvChad",
+   "description": "Blazing fast Neovim framework providing solid defaults and a beautiful UI, enhancing your neovim experience.",
+   "stars": 28583,
+   "language": "Lua",
+   "archived": false,
+   "pushed": "2026-10-24T22:01:42Z",
+   "starred": "2025-08-08T01:43:10Z"
+  },
+  {
+   "repo": "smolck/uivonim",
+   "url": "https://github.com/smolck/uivonim",
+   "description": "Fork of the Veonim Neovim GUI",
+   "stars": 651,
+   "language": "TypeScript",
+   "archived": false,
+   "pushed": "2023-12-11T14:21:22Z",
+   "starred": "2025-08-08T01:43:08Z"
+  },
+  {
+   "repo": "nvzone/showkeys",
+   "url": "https://github.com/nvzone/showkeys",
+   "description": "Minimal Eye-candy keys screencaster for Neovim 200 ~ LOC",
+   "stars": 368,
+   "language": "Lua",
+   "archived": false,
+   "pushed": "2025-05-24T07:49:06Z",
+   "starred": "2025-08-08T01:43:05Z"
+  },
+  {
+   "repo": "rockerBOO/awesome-neovim",
+   "url": "https://github.com/rockerBOO/awesome-neovim",
+   "description": "Collections of awesome neovim plugins.",
+   "stars": 21667,
+   "language": "Shell",
+   "archived": false,
+   "pushed": "2026-12-12T14:21:38Z",
+   "starred": "2025-08-08T01:42:54Z"
+  },
+  {
+   "repo": "Annihil/github-spray",
+   "url": "https://github.com/Annihil/github-spray",
+   "description": ":octocat: Draw on your GitHub contribution graph ░▒▓█",
+   "stars": 1471,
+   "language": "JavaScript",
+   "archived": false,
+   "pushed": "2023-12-09T13:02:17Z",
+   "starred": "2025-08-05T04:52:53Z"
+  },
+  {
+   "repo": "Amarjha01/InfantCareCompass",
+   "url": "https://github.com/Amarjha01/InfantCareCompass",
+   "description": "InfantCareCompass is a dedicated platform designed to simplify childcare management for modern parents. Balancing the joys and challenges of parenting, this application empowers users to efficiently track their child’s healthcare needs, particularly focusing on vaccination schedules, educational resources, and more. Discord - available soon",
+   "stars": 29,
+   "language": "JavaScript",
+   "archived": false,
+   "pushed": "2025-11-09T09:00:24Z",
+   "starred": "2025-08-03T16:55:27Z"
+  },
+  {
+   "repo": "SrigadaAkshayKumar/stock",
+   "url": "https://github.com/SrigadaAkshayKumar/stock",
+   "description": "A web-based stock analysis application built with React and Flask, offering interactive visualizations and machine learning-based stock price predictions.",
+   "stars": 40,
+   "language": "Jupyter Notebook",
+   "archived": false,
+   "pushed": "2026-12-12T04:12:56Z",
+   "starred": "2025-08-03T16:46:49Z"
+  },
+  {
+   "repo": "jasontang-ai/Context-Engineering",
+   "url": "https://github.com/jasontang-ai/Context-Engineering",
+   "description": "\"Context engineering is the delicate art and science of filling the context window with just the right information for the next step.\" — Andrej Karpathy. A frontier, first-principles handbook inspired by Karpathy and 3Blue1Brown for moving beyond prompt engineering to the wider discipline of context design, orchestration, and optimization.",
+   "stars": 9325,
+   "language": "Python",
+   "archived": false,
+   "pushed": "2026-02-27T05:04:18Z",
+   "starred": "2025-08-03T05:03:14Z"
+  },
+  {
+   "repo": "opensource-society/CodeClip",
+   "url": "https://github.com/opensource-society/CodeClip",
+   "description": "CodeClip is a comprehensive coding challenge platform built with HTML, CSS, and JavaScript, designed specifically for GSSoC contributors and the broader coding community.",
+   "stars": 72,
+   "language": "CSS",
+   "archived": false,
+   "pushed": "2026-02-04T06:23:00Z",
+   "starred": "2025-08-02T12:47:08Z"
+  },
+  {
+   "repo": "Gothsec/dark-minimal",
+   "url": "https://github.com/Gothsec/dark-minimal",
+   "description": "Official Astro theme portfolio template built with React, TypeScript & Tailwind CSS. Handcrafted with Figma.",
+   "stars": 278,
+   "language": "Astro",
+   "archived": false,
+   "pushed": "2026-11-29T13:33:15Z",
+   "starred": "2025-07-31T13:59:25Z"
+  },
+  {
+   "repo": "adityagarwal15/JobSync",
+   "url": "https://github.com/adityagarwal15/JobSync",
+   "description": "",
+   "stars": 25,
+   "language": "EJS",
+   "archived": false,
+   "pushed": "2025-10-18T21:01:29Z",
+   "starred": "2025-07-31T07:55:41Z"
+  },
+  {
+   "repo": "abhisek247767/PeopleHub-Frontend",
+   "url": "https://github.com/abhisek247767/PeopleHub-Frontend",
+   "description": "This project is a comprehensive Employee Management Portal with secure login authentication.",
+   "stars": 18,
+   "language": "CSS",
+   "archived": false,
+   "pushed": "2025-10-01T04:55:39Z",
+   "starred": "2025-07-31T07:39:53Z"
+  },
+  {
+   "repo": "abhisek2004/Dev-Elevate",
+   "url": "https://github.com/abhisek2004/Dev-Elevate",
+   "description": "Welcome back, Developer! 👋 Ready to continue your learning journey?",
+   "stars": 58,
+   "language": "TypeScript",
+   "archived": false,
+   "pushed": "2026-07-08T14:22:04Z",
+   "starred": "2025-07-30T04:44:45Z"
+  },
+  {
+   "repo": "abhirajadhikary06/eventstack",
+   "url": "https://github.com/abhirajadhikary06/eventstack",
+   "description": "EventStack is a platform for managing, organizing, and stacking events efficiently.",
+   "stars": 20,
+   "language": "Python",
+   "archived": false,
+   "pushed": "2025-10-15T13:31:57Z",
+   "starred": "2025-07-30T04:44:07Z"
+  },
+  {
+   "repo": "Abhinavhaldiya/FinPilot",
+   "url": "https://github.com/Abhinavhaldiya/FinPilot",
+   "description": "FinPilot is an open-source, enterprise-grade expense approval system that streamlines reimbursements with secure workflows. Employees submit claims, managers approve, and finance teams validate and settle—all with transparency, control, and efficiency.",
+   "stars": 17,
+   "language": "TypeScript",
+   "archived": false,
+   "pushed": "2025-10-16T06:14:33Z",
+   "starred": "2025-07-30T04:43:28Z"
+  },
+  {
+   "repo": "iaadillatif/techxninjas-client",
+   "url": "https://github.com/iaadillatif/techxninjas-client",
+   "description": "Official Repo of TechXNinjas – A student-first community platform built with React.js (Typescript), Next.js, Tailwind CSS, and Express.js. Contribute, collaborate, and grow with real-world open source experience.",
+   "stars": 33,
+   "language": "TypeScript",
+   "archived": false,
+   "pushed": "2025-11-25T04:54:48Z",
+   "starred": "2025-07-30T04:42:01Z"
+  },
+  {
+   "repo": "srbhr/Resume-Matcher",
+   "url": "https://github.com/srbhr/Resume-Matcher",
+   "description": "The #1 AI Harness for Building Resumes, PDFs, Cover Letters & more, locally with 100+ LLMs support.",
+   "stars": 29586,
+   "language": "Python",
+   "archived": false,
+   "pushed": "2026-12-11T07:32:12Z",
+   "starred": "2025-07-26T16:21:21Z"
+  },
+  {
+   "repo": "tensorflow/tensorflow",
+   "url": "https://github.com/tensorflow/tensorflow",
+   "description": "An Open Source Machine Learning Framework for Everyone",
+   "stars": 201301,
+   "language": "C++",
+   "archived": false,
+   "pushed": "2026-12-13T05:48:32Z",
+   "starred": "2025-07-24T07:58:16Z"
+  },
+  {
+   "repo": "ohmyzsh/ohmyzsh",
+   "url": "https://github.com/ohmyzsh/ohmyzsh",
+   "description": "🙃 A delightful, community-driven framework for managing your zsh configuration. Built by 2,600+ contributors, with hundreds of plugins (git, rails, laravel, node, python, docker, kubectl, aws, and more), themes to spice up your terminal, and automatic updates to keep your command line feeling like home.",
+   "stars": 191165,
+   "language": "Shell",
+   "archived": false,
+   "pushed": "2026-12-10T19:52:18Z",
+   "starred": "2025-07-24T07:57:38Z"
+  },
+  {
+   "repo": "realworld-apps/realworld",
+   "url": "https://github.com/realworld-apps/realworld",
+   "description": "\"The mother of all demo apps\" — Exemplary fullstack Medium.com clone powered by React, Angular, Node, Django, and many more",
+   "stars": 84449,
+   "language": "TypeScript",
+   "archived": false,
+   "pushed": "2026-11-20T12:36:08Z",
+   "starred": "2025-07-24T07:56:29Z"
+  },
+  {
+   "repo": "lydiahallie/javascript-questions",
+   "url": "https://github.com/lydiahallie/javascript-questions",
+   "description": "A long list of (advanced) JavaScript questions, and their explanations :sparkles:",
+   "stars": 65235,
+   "language": "",
+   "archived": false,
+   "pushed": "2024-08-04T16:08:40Z",
+   "starred": "2025-07-24T07:56:21Z"
+  },
+  {
+   "repo": "open-guides/og-aws",
+   "url": "https://github.com/open-guides/og-aws",
+   "description": "📙 Amazon Web Services — a practical guide",
+   "stars": 36452,
+   "language": "Shell",
+   "archived": false,
+   "pushed": "2024-08-16T02:51:54Z",
+   "starred": "2025-07-24T07:56:12Z"
+  },
+  {
+   "repo": "ryanmcdermott/clean-code-javascript",
+   "url": "https://github.com/ryanmcdermott/clean-code-javascript",
+   "description": "Clean Code concepts adapted for JavaScript",
+   "stars": 94670,
+   "language": "JavaScript",
+   "archived": false,
+   "pushed": "2024-07-29T07:24:37Z",
+   "starred": "2025-07-24T07:56:00Z"
+  },
+  {
+   "repo": "goldbergyoni/nodebestpractices",
+   "url": "https://github.com/goldbergyoni/nodebestpractices",
+   "description": "✅ The Node.js best practices list (July 2026)",
+   "stars": 105808,
+   "language": "Dockerfile",
+   "archived": false,
+   "pushed": "2026-06-15T11:41:04Z",
+   "starred": "2025-07-24T07:55:39Z"
+  },
+  {
+   "repo": "trekhleb/javascript-algorithms",
+   "url": "https://github.com/trekhleb/javascript-algorithms",
+   "description": "📝 Algorithms and data structures implemented in JavaScript with explanations and links to further readings",
+   "stars": 196766,
+   "language": "JavaScript",
+   "archived": false,
+   "pushed": "2026-07-26T02:43:08Z",
+   "starred": "2025-07-24T07:55:25Z"
+  },
+  {
+   "repo": "dokku/dokku",
+   "url": "https://github.com/dokku/dokku",
+   "description": "A docker-powered PaaS that helps you build and manage the lifecycle of applications",
+   "stars": 32272,
+   "language": "Go",
+   "archived": false,
+   "pushed": "2026-12-13T04:46:59Z",
+   "starred": "2025-07-24T07:52:53Z"
+  },
+  {
+   "repo": "heroui-inc/heroui",
+   "url": "https://github.com/heroui-inc/heroui",
+   "description": "🚀 Beautiful, fast and modern React UI library. (Previously NextUI)",
+   "stars": 31422,
+   "language": "TypeScript",
+   "archived": false,
+   "pushed": "2026-12-11T16:07:18Z",
+   "starred": "2025-07-24T07:52:45Z"
+  },
+  {
+   "repo": "nocodb/nocodb",
+   "url": "https://github.com/nocodb/nocodb",
+   "description": "🔥 🔥 🔥 A Free & Self-hostable Airtable Alternative",
+   "stars": 65734,
+   "language": "TypeScript",
+   "archived": false,
+   "pushed": "2026-12-12T15:44:31Z",
+   "starred": "2025-07-24T07:52:36Z"
+  },
+  {
+   "repo": "denoland/deno",
+   "url": "https://github.com/denoland/deno",
+   "description": "A modern runtime for JavaScript and TypeScript.",
+   "stars": 109122,
+   "language": "Rust",
+   "archived": false,
+   "pushed": "2026-12-11T09:01:47Z",
+   "starred": "2025-07-24T07:51:44Z"
+  },
+  {
+   "repo": "OpenMined/PySyft",
+   "url": "https://github.com/OpenMined/PySyft",
+   "description": "Perform data science on data that remains in someone else's server",
+   "stars": 10071,
+   "language": "Python",
+   "archived": false,
+   "pushed": "2026-12-11T04:32:03Z",
+   "starred": "2025-07-24T07:51:19Z"
+  },
+  {
+   "repo": "supabase/supabase",
+   "url": "https://github.com/supabase/supabase",
+   "description": "The Postgres development platform. Supabase gives you a dedicated Postgres database to build your web, mobile, and AI applications.",
+   "stars": 115923,
+   "language": "TypeScript",
+   "archived": false,
+   "pushed": "2026-12-13T00:27:46Z",
+   "starred": "2025-07-24T07:51:13Z"
+  },
+  {
+   "repo": "ziglang/zig",
+   "url": "https://github.com/ziglang/zig",
+   "description": "Moved to Codeberg",
+   "stars": 43550,
+   "language": "Zig",
+   "archived": false,
+   "pushed": "2026-12-09T17:44:11Z",
+   "starred": "2025-07-24T07:51:04Z"
+  },
+  {
+   "repo": "vercel/turborepo",
+   "url": "https://github.com/vercel/turborepo",
+   "description": "The build system for coding agents.",
+   "stars": 31469,
+   "language": "Rust",
+   "archived": false,
+   "pushed": "2026-12-13T02:13:58Z",
+   "starred": "2025-07-24T07:50:55Z"
+  },
+  {
+   "repo": "Chandu6702/Anime-Ecstasy",
+   "url": "https://github.com/Chandu6702/Anime-Ecstasy",
+   "description": "Anime-Ecstasy",
+   "stars": 19,
+   "language": "JavaScript",
+   "archived": false,
+   "pushed": "2025-09-20T07:16:47Z",
+   "starred": "2025-07-24T02:26:01Z"
+  },
+  {
+   "repo": "ruchikakengal/WebDevIn100_Days",
+   "url": "https://github.com/ruchikakengal/WebDevIn100_Days",
+   "description": "This repository contains 100 web projects from basic to intermediate using html css and js Please star the repo before start working on it.",
+   "stars": 112,
+   "language": "JavaScript",
+   "archived": false,
+   "pushed": "2025-10-22T11:37:32Z",
+   "starred": "2025-07-24T02:25:13Z"
+  },
+  {
+   "repo": "rutikakengal/100DAYS_OF_100WEBPROJECTS",
+   "url": "https://github.com/rutikakengal/100DAYS_OF_100WEBPROJECTS",
+   "description": "100 Days 100 Web Projects is a frontend-focused open-source challenge where I build one project daily using HTML, CSS, and JavaScript. Contributors are welcome to add creative mini-projects, improve existing ones, fix bugs, or enhance UI/UX. A great opportunity to learn, build, and grow together in the open-source community!",
+   "stars": 61,
+   "language": "HTML",
+   "archived": false,
+   "pushed": "2025-10-25T14:19:11Z",
+   "starred": "2025-07-24T02:24:10Z"
+  },
+  {
+   "repo": "PreetySinha84/VerveBridge-Task-1-Weather-App",
+   "url": "https://github.com/PreetySinha84/VerveBridge-Task-1-Weather-App",
+   "description": "\"This Weather App was developed as part of an internship project with Vervebridge. The app provides real-time weather updates for various locations using a weather API, designed to enhance my understanding of API integration and project development.\"",
+   "stars": 9,
+   "language": "JavaScript",
+   "archived": false,
+   "pushed": "2025-07-31T19:27:48Z",
+   "starred": "2025-07-24T02:23:24Z"
+  },
+  {
+   "repo": "18Prachi/airplane-boarding-simulation",
+   "url": "https://github.com/18Prachi/airplane-boarding-simulation",
+   "description": "",
+   "stars": 17,
+   "language": "Python",
+   "archived": false,
+   "pushed": "2025-11-26T11:43:57Z",
+   "starred": "2025-07-24T02:22:57Z"
+  },
+  {
+   "repo": "pavitraag/Project-Vault",
+   "url": "https://github.com/pavitraag/Project-Vault",
+   "description": "",
+   "stars": 44,
+   "language": "Jupyter Notebook",
+   "archived": false,
+   "pushed": "2025-09-01T03:56:51Z",
+   "starred": "2025-07-24T02:21:53Z"
+  },
+  {
+   "repo": "Vaishnavi-Manne/LetsDoDsaTogether",
+   "url": "https://github.com/Vaishnavi-Manne/LetsDoDsaTogether",
+   "description": "",
+   "stars": 15,
+   "language": "JavaScript",
+   "archived": false,
+   "pushed": "2025-09-27T06:40:25Z",
+   "starred": "2025-07-24T02:19:18Z"
+  },
+  {
+   "repo": "Kritika75/TheCawnporeMag.github.io",
+   "url": "https://github.com/Kritika75/TheCawnporeMag.github.io",
+   "description": "",
+   "stars": 26,
+   "language": "HTML",
+   "archived": false,
+   "pushed": "2026-06-28T01:45:02Z",
+   "starred": "2025-07-24T02:18:40Z"
+  },
+  {
+   "repo": "apu52/Travel_Website",
+   "url": "https://github.com/apu52/Travel_Website",
+   "description": "🚀 Welcome🌈 , This repo is officially accepted for🌟 KWOC 2025 🌟SWOC'26🌟This repo contains my project on Travel Website ✈️ using HTML,CSS . It contains the landing page of a travel tour company website. If you have any front end project on this or you can add new features in the project or in this repos.",
+   "stars": 444,
+   "language": "HTML",
+   "archived": false,
+   "pushed": "2026-01-04T04:53:56Z",
+   "starred": "2025-07-23T16:50:01Z"
+  },
+  {
+   "repo": "AnujShrivastava01/AnimateItNow",
+   "url": "https://github.com/AnujShrivastava01/AnimateItNow",
+   "description": "",
+   "stars": 74,
+   "language": "HTML",
+   "archived": false,
+   "pushed": "2026-10-23T12:57:34Z",
+   "starred": "2025-07-23T16:49:20Z"
+  },
+  {
+   "repo": "opensource-society/notesvault",
+   "url": "https://github.com/opensource-society/notesvault",
+   "description": "Your Smart Study Locker",
+   "stars": 86,
+   "language": "CSS",
+   "archived": false,
+   "pushed": "2026-02-04T06:09:11Z",
+   "starred": "2025-07-23T16:45:58Z"
+  },
+  {
+   "repo": "Akki-jaiswal/pong-game",
+   "url": "https://github.com/Akki-jaiswal/pong-game",
+   "description": "An simple Pong game built with HTML, CSS, and JavaScript, featuring AI, difficulty levels, and sound effects.",
+   "stars": 22,
+   "language": "JavaScript",
+   "archived": false,
+   "pushed": "2025-10-14T17:11:23Z",
+   "starred": "2025-07-23T16:27:43Z"
+  },
+  {
+   "repo": "Jadhav124Akshada/Quiz-App-",
+   "url": "https://github.com/Jadhav124Akshada/Quiz-App-",
+   "description": "",
+   "stars": 30,
+   "language": "JavaScript",
+   "archived": false,
+   "pushed": "2025-08-11T14:37:22Z",
+   "starred": "2025-07-23T15:09:42Z"
+  },
+  {
+   "repo": "malgamves/CommunityWriterPrograms",
+   "url": "https://github.com/malgamves/CommunityWriterPrograms",
+   "description": "A list of Developer Community Writer Programs",
+   "stars": 4213,
+   "language": "",
+   "archived": false,
+   "pushed": "2026-07-31T10:02:13Z",
+   "starred": "2025-07-23T13:13:28Z"
+  },
+  {
+   "repo": "poteto/hiring-without-whiteboards",
+   "url": "https://github.com/poteto/hiring-without-whiteboards",
+   "description": "⭐️ Companies that don't have a broken hiring process",
+   "stars": 54089,
+   "language": "JavaScript",
+   "archived": false,
+   "pushed": "2026-11-30T15:57:12Z",
+   "starred": "2025-07-23T13:13:11Z"
+  },
+  {
+   "repo": "j-delaney/easy-application",
+   "url": "https://github.com/j-delaney/easy-application",
+   "description": "Over 400 software engineering companies that are easy to apply to",
+   "stars": 7887,
+   "language": "",
+   "archived": true,
+   "pushed": "2024-02-09T20:29:54Z",
+   "starred": "2025-07-23T13:12:36Z"
+  },
+  {
+   "repo": "AndrewStetsenko/tech-jobs-with-relocation",
+   "url": "https://github.com/AndrewStetsenko/tech-jobs-with-relocation",
+   "description": "All-in-one guide to getting a tech job abroad 🌎",
+   "stars": 4616,
+   "language": "",
+   "archived": false,
+   "pushed": "2026-11-12T17:23:44Z",
+   "starred": "2025-07-23T13:12:12Z"
+  },
+  {
+   "repo": "remoteintech/remote-jobs",
+   "url": "https://github.com/remoteintech/remote-jobs",
+   "description": "Source for remoteintech.company — a community-maintained directory of remote-friendly tech companies",
+   "stars": 41406,
+   "language": "JavaScript",
+   "archived": false,
+   "pushed": "2026-12-11T10:12:48Z",
+   "starred": "2025-07-23T13:11:29Z"
+  },
+  {
+   "repo": "speedyapply/2027-AI-College-Jobs",
+   "url": "https://github.com/speedyapply/2027-AI-College-Jobs",
+   "description": "2027 AI/ML internship & new graduate job list updated daily",
+   "stars": 6715,
+   "language": "",
+   "archived": false,
+   "pushed": "2026-12-13T04:09:06Z",
+   "starred": "2025-07-23T13:10:51Z"
+  },
+  {
+   "repo": "speedyapply/2027-SWE-College-Jobs",
+   "url": "https://github.com/speedyapply/2027-SWE-College-Jobs",
+   "description": "2027 SWE internship & new graduate job list updated daily",
+   "stars": 9721,
+   "language": "",
+   "archived": false,
+   "pushed": "2026-12-13T04:09:53Z",
+   "starred": "2025-07-23T13:10:41Z"
+  },
+  {
+   "repo": "deepanshu1422/List-Of-Open-Source-Internships-Programs",
+   "url": "https://github.com/deepanshu1422/List-Of-Open-Source-Internships-Programs",
+   "description": "A curated list of all the open-source internships/Programs",
+   "stars": 5256,
+   "language": "",
+   "archived": false,
+   "pushed": "2026-04-20T07:49:08Z",
+   "starred": "2025-07-23T13:08:58Z"
+  },
+  {
+   "repo": "SimplifyJobs/Summer2027-Internships",
+   "url": "https://github.com/SimplifyJobs/Summer2027-Internships",
+   "description": "Summer 2027 software engineering, data science, AI, quant, product management, and hardware internship postings. Updated daily by Simplify and Pitt CSC.",
+   "stars": 48615,
+   "language": "Python",
+   "archived": false,
+   "pushed": "2026-12-13T05:32:00Z",
+   "starred": "2025-07-23T13:08:47Z"
+  },
+  {
+   "repo": "hr98w/awesome-sora-prompts",
+   "url": "https://github.com/hr98w/awesome-sora-prompts",
+   "description": "This repository contains curated prompts aimed at maximizing the effectiveness of Sora for generating videos.",
+   "stars": 29,
+   "language": "",
+   "archived": false,
+   "pushed": "2025-10-05T18:55:55Z",
+   "starred": "2025-07-20T04:31:53Z"
+  },
+  {
+   "repo": "donnemartin/system-design-primer",
+   "url": "https://github.com/donnemartin/system-design-primer",
+   "description": "Learn how to design large-scale systems. Prep for the system design interview. Includes Anki flashcards.",
+   "stars": 380218,
+   "language": "Python",
+   "archived": false,
+   "pushed": "2026-09-15T01:10:09Z",
+   "starred": "2025-07-19T13:22:37Z"
+  },
+  {
+   "repo": "binhnguyennus/awesome-scalability",
+   "url": "https://github.com/binhnguyennus/awesome-scalability",
+   "description": "The Patterns of Scalable, Reliable, and Performant Large-Scale Systems",
+   "stars": 76423,
+   "language": "",
+   "archived": false,
+   "pushed": "2026-01-04T03:51:47Z",
+   "starred": "2025-07-19T13:22:22Z"
+  },
+  {
+   "repo": "ashishps1/awesome-low-level-design",
+   "url": "https://github.com/ashishps1/awesome-low-level-design",
+   "description": "Learn Low Level Design (LLD) and prepare for interviews using free resources.",
+   "stars": 28495,
+   "language": "Java",
+   "archived": false,
+   "pushed": "2026-12-05T13:07:54Z",
+   "starred": "2025-07-19T13:10:55Z"
+  },
+  {
+   "repo": "rails/rails",
+   "url": "https://github.com/rails/rails",
+   "description": "Ruby on Rails",
+   "stars": 59065,
+   "language": "Ruby",
+   "archived": false,
+   "pushed": "2026-12-13T05:34:31Z",
+   "starred": "2025-07-18T06:32:53Z"
+  },
+  {
+   "repo": "opendatalab/MinerU",
+   "url": "https://github.com/opendatalab/MinerU",
+   "description": "Transforms complex documents like PDFs and Office docs into LLM-ready markdown/JSON for your Agentic workflows.",
+   "stars": 85131,
+   "language": "Python",
+   "archived": false,
+   "pushed": "2026-12-13T03:27:19Z",
+   "starred": "2025-07-14T05:53:47Z"
+  },
+  {
+   "repo": "sohzm/cheating-daddy",
+   "url": "https://github.com/sohzm/cheating-daddy",
+   "description": "Free, open-source AI assistant for live interviews, meetings and calls. Real-time answers from your screen and audio, hidden from screen sharing. macOS and Windows.",
+   "stars": 5726,
+   "language": "JavaScript",
+   "archived": false,
+   "pushed": "2026-12-10T12:46:50Z",
+   "starred": "2025-07-14T05:53:06Z"
+  },
+  {
+   "repo": "trimstray/the-book-of-secret-knowledge",
+   "url": "https://github.com/trimstray/the-book-of-secret-knowledge",
+   "description": "A collection of inspiring lists, manuals, cheatsheets, blogs, hacks, one-liners, cli/web tools and more.",
+   "stars": 265570,
+   "language": "",
+   "archived": false,
+   "pushed": "2024-11-19T14:00:38Z",
+   "starred": "2025-07-14T05:51:28Z"
+  },
+  {
+   "repo": "react-hook-form/react-hook-form",
+   "url": "https://github.com/react-hook-form/react-hook-form",
+   "description": "📋 React Hooks for form state management and validation (Web + React Native)",
+   "stars": 44939,
+   "language": "TypeScript",
+   "archived": false,
+   "pushed": "2026-12-12T20:14:24Z",
+   "starred": "2025-07-13T08:35:40Z"
+  },
+  {
+   "repo": "jquense/yup",
+   "url": "https://github.com/jquense/yup",
+   "description": "Dead simple Object schema validation",
+   "stars": 23648,
+   "language": "TypeScript",
+   "archived": false,
+   "pushed": "2026-12-12T01:03:55Z",
+   "starred": "2025-07-13T08:35:14Z"
+  },
+  {
+   "repo": "andreasbm/web-skills",
+   "url": "https://github.com/andreasbm/web-skills",
+   "description": "A visual overview of useful skills to learn as a web developer",
+   "stars": 7691,
+   "language": "JavaScript",
+   "archived": false,
+   "pushed": "2024-04-19T03:22:28Z",
+   "starred": "2025-07-10T03:51:51Z"
+  },
+  {
+   "repo": "D4Vinci/Scrapling",
+   "url": "https://github.com/D4Vinci/Scrapling",
+   "description": "🕷️ The BEST Web Scraping framework that handles everything from a single request to a full-scale crawl! Don't be shy, join here: https://discord.gg/EMgGbDceNQ and follow here for daily tips and tricks: https://x.com/Scrapling_dev",
+   "stars": 109212,
+   "language": "Python",
+   "archived": false,
+   "pushed": "2026-12-12T19:24:15Z",
+   "starred": "2025-07-08T15:01:06Z"
+  },
+  {
+   "repo": "tailwindlabs/tailwindcss",
+   "url": "https://github.com/tailwindlabs/tailwindcss",
+   "description": "A utility-first CSS framework for rapid UI development.",
+   "stars": 99152,
+   "language": "TypeScript",
+   "archived": false,
+   "pushed": "2026-12-09T17:44:28Z",
+   "starred": "2025-07-06T12:39:42Z"
+  },
+  {
+   "repo": "shadcn-ui/ui",
+   "url": "https://github.com/shadcn-ui/ui",
+   "description": "Composable, accessible components with thoughtful defaults. Build your own component library with code you can customize, extend, and make your own.",
+   "stars": 130507,
+   "language": "TypeScript",
+   "archived": false,
+   "pushed": "2026-12-10T16:15:37Z",
+   "starred": "2025-07-06T09:26:24Z"
+  },
+  {
+   "repo": "questdb/questdb",
+   "url": "https://github.com/questdb/questdb",
+   "description": "QuestDB is a high performance, open-source, time-series database",
+   "stars": 17602,
+   "language": "Java",
+   "archived": false,
+   "pushed": "2026-12-13T01:22:20Z",
+   "starred": "2025-07-06T07:11:21Z"
+  },
+  {
+   "repo": "DavidHDev/react-bits",
+   "url": "https://github.com/DavidHDev/react-bits",
+   "description": "The largest open-source library of animated, interactive, and customizable React & Next.js components for building standout web products and experiences. Built for humans and AI agents.",
+   "stars": 54147,
+   "language": "JavaScript",
+   "archived": false,
+   "pushed": "2026-12-06T21:38:46Z",
+   "starred": "2025-07-05T14:09:36Z"
+  },
+  {
+   "repo": "rust-unofficial/awesome-rust",
+   "url": "https://github.com/rust-unofficial/awesome-rust",
+   "description": "A curated list of Rust code and resources.",
+   "stars": 61346,
+   "language": "Rust",
+   "archived": false,
+   "pushed": "2026-12-12T20:14:07Z",
+   "starred": "2025-06-25T18:13:45Z"
+  },
+  {
+   "repo": "tiimgreen/github-cheat-sheet",
+   "url": "https://github.com/tiimgreen/github-cheat-sheet",
+   "description": "A list of cool features of Git and GitHub.",
+   "stars": 60935,
+   "language": "",
+   "archived": false,
+   "pushed": "2024-04-15T20:15:56Z",
+   "starred": "2025-06-25T18:13:45Z"
+  },
+  {
+   "repo": "brillout/awesome-react-components",
+   "url": "https://github.com/brillout/awesome-react-components",
+   "description": "Curated List of React Components & Libraries.",
+   "stars": 49084,
+   "language": "",
+   "archived": false,
+   "pushed": "2026-01-26T16:36:45Z",
+   "starred": "2025-06-25T18:13:38Z"
+  },
+  {
+   "repo": "akullpp/awesome-java",
+   "url": "https://github.com/akullpp/awesome-java",
+   "description": "A curated list of awesome frameworks, libraries and software for the Java programming language.",
+   "stars": 49763,
+   "language": "",
+   "archived": false,
+   "pushed": "2026-09-23T10:50:49Z",
+   "starred": "2025-06-25T18:13:35Z"
+  },
+  {
+   "repo": "dypsilon/frontend-dev-bookmarks",
+   "url": "https://github.com/dypsilon/frontend-dev-bookmarks",
+   "description": "Manually curated collection of resources for frontend web developers.",
+   "stars": 48061,
+   "language": "",
+   "archived": false,
+   "pushed": "2024-05-21T10:56:58Z",
+   "starred": "2025-06-25T18:13:33Z"
+  },
+  {
+   "repo": "lukasz-madon/awesome-remote-job",
+   "url": "https://github.com/lukasz-madon/awesome-remote-job",
+   "description": "A curated list of awesome remote jobs and resources. Inspired by https://github.com/vinta/awesome-python",
+   "stars": 55839,
+   "language": "",
+   "archived": false,
+   "pushed": "2026-09-21T15:00:51Z",
+   "starred": "2025-06-25T18:13:29Z"
+  },
+  {
+   "repo": "goabstract/Awesome-Design-Tools",
+   "url": "https://github.com/goabstract/Awesome-Design-Tools",
+   "description": "The best design tools and plugins for everything 👉",
+   "stars": 42210,
+   "language": "JavaScript",
+   "archived": false,
+   "pushed": "2024-07-28T19:57:31Z",
+   "starred": "2025-06-25T18:13:26Z"
+  },
+  {
+   "repo": "sindresorhus/awesome-nodejs",
+   "url": "https://github.com/sindresorhus/awesome-nodejs",
+   "description": ":zap: Delightful Node.js packages and resources [BECAUSE OF TOO MUCH SPAM AND LOW-QUALITY SUBMISSIONS, SUBMISSIONS ARE PAUSED TEMPORARILY]",
+   "stars": 67803,
+   "language": "",
+   "archived": false,
+   "pushed": "2026-09-02T02:11:34Z",
+   "starred": "2025-06-25T18:13:12Z"
+  },
+  {
+   "repo": "enaqx/awesome-react",
+   "url": "https://github.com/enaqx/awesome-react",
+   "description": "A collection of awesome things regarding React ecosystem",
+   "stars": 75557,
+   "language": "",
+   "archived": false,
+   "pushed": "2026-09-04T01:13:20Z",
+   "starred": "2025-06-25T18:13:07Z"
+  },
+  {
+   "repo": "MunGell/awesome-for-beginners",
+   "url": "https://github.com/MunGell/awesome-for-beginners",
+   "description": "A list of awesome beginners-friendly projects.",
+   "stars": 92380,
+   "language": "",
+   "archived": false,
+   "pushed": "2026-12-13T00:18:44Z",
+   "starred": "2025-06-25T18:13:05Z"
+  },
+  {
+   "repo": "DopplerHQ/awesome-interview-questions",
+   "url": "https://github.com/DopplerHQ/awesome-interview-questions",
+   "description": ":octocat: A curated awesome list of lists of interview questions. Feel free to contribute! :mortar_board:",
+   "stars": 85998,
+   "language": "",
+   "archived": true,
+   "pushed": "2024-07-29T14:21:23Z",
+   "starred": "2025-06-25T18:12:56Z"
+  },
+  {
+   "repo": "jaywcjlove/awesome-mac",
+   "url": "https://github.com/jaywcjlove/awesome-mac",
+   "description": " This project is dedicated to collecting high-quality macOS software and organizing them systematically by different categories for easy search and use.",
+   "stars": 120855,
+   "language": "Swift",
+   "archived": false,
+   "pushed": "2026-12-13T05:03:32Z",
+   "starred": "2025-06-25T18:12:53Z"
+  },
+  {
+   "repo": "521xueweihan/HelloGitHub",
+   "url": "https://github.com/521xueweihan/HelloGitHub",
+   "description": ":octocat: 分享 GitHub 上有趣、入门级的开源项目。Share interesting, entry-level open source projects on GitHub.",
+   "stars": 194759,
+   "language": "Python",
+   "archived": false,
+   "pushed": "2026-11-27T12:50:49Z",
+   "starred": "2025-06-25T18:12:14Z"
+  },
+  {
+   "repo": "awesome-selfhosted/awesome-selfhosted",
+   "url": "https://github.com/awesome-selfhosted/awesome-selfhosted",
+   "description": "A list of Free Software network services and web applications which can be hosted on your own servers",
+   "stars": 345709,
+   "language": "",
+   "archived": false,
+   "pushed": "2026-12-11T14:08:06Z",
+   "starred": "2025-06-25T18:12:06Z"
+  },
+  {
+   "repo": "vinta/awesome-python",
+   "url": "https://github.com/vinta/awesome-python",
+   "description": "The definitive list that answers \"I want to do X in Python, which tool should I use?\"",
+   "stars": 339741,
+   "language": "Python",
+   "archived": false,
+   "pushed": "2026-12-10T19:51:30Z",
+   "starred": "2025-06-25T18:12:04Z"
+  },
+  {
+   "repo": "GokuMohandas/Made-With-ML",
+   "url": "https://github.com/GokuMohandas/Made-With-ML",
+   "description": "Learn how to develop, deploy and iterate on production-grade ML applications.",
+   "stars": 50418,
+   "language": "Jupyter Notebook",
+   "archived": false,
+   "pushed": "2026-03-04T23:44:21Z",
+   "starred": "2025-06-24T04:06:57Z"
+  },
+  {
+   "repo": "eriklindernoren/ML-From-Scratch",
+   "url": "https://github.com/eriklindernoren/ML-From-Scratch",
+   "description": "Machine Learning From Scratch. Bare bones NumPy implementations of machine learning models and algorithms with a focus on accessibility. Aims to cover everything from linear regression to deep learning.",
+   "stars": 33521,
+   "language": "Python",
+   "archived": false,
+   "pushed": "2023-10-15T06:05:06Z",
+   "starred": "2025-06-24T04:06:48Z"
+  },
+  {
+   "repo": "rasbt/LLMs-from-scratch",
+   "url": "https://github.com/rasbt/LLMs-from-scratch",
+   "description": "Implement a ChatGPT-like LLM in PyTorch from scratch, step by step",
+   "stars": 109907,
+   "language": "Jupyter Notebook",
+   "archived": false,
+   "pushed": "2026-12-10T20:07:49Z",
+   "starred": "2025-06-24T04:06:28Z"
+  },
+  {
+   "repo": "sdmg15/Best-websites-a-programmer-should-visit",
+   "url": "https://github.com/sdmg15/Best-websites-a-programmer-should-visit",
+   "description": ":link: Some useful websites for programmers.",
+   "stars": 76097,
+   "language": "",
+   "archived": true,
+   "pushed": "2025-09-16T18:34:24Z",
+   "starred": "2025-06-24T04:06:13Z"
+  },
+  {
+   "repo": "papers-we-love/papers-we-love",
+   "url": "https://github.com/papers-we-love/papers-we-love",
+   "description": "Papers from the computer science community to read and discuss.",
+   "stars": 112348,
+   "language": "Shell",
+   "archived": false,
+   "pushed": "2026-12-06T20:15:43Z",
+   "starred": "2025-06-24T04:05:55Z"
+  },
+  {
+   "repo": "btw-so/open-source-alternatives",
+   "url": "https://github.com/btw-so/open-source-alternatives",
+   "description": "List of open-source alternatives to everyday SaaS products.",
+   "stars": 9137,
+   "language": "",
+   "archived": false,
+   "pushed": "2024-11-08T10:26:57Z",
+   "starred": "2025-06-24T04:05:41Z"
+  },
+  {
+   "repo": "kilimchoi/engineering-blogs",
+   "url": "https://github.com/kilimchoi/engineering-blogs",
+   "description": "A curated list of engineering blogs",
+   "stars": 39135,
+   "language": "Ruby",
+   "archived": false,
+   "pushed": "2024-08-21T13:01:11Z",
+   "starred": "2025-06-24T04:03:58Z"
+  },
+  {
+   "repo": "ossu/computer-science",
+   "url": "https://github.com/ossu/computer-science",
+   "description": "🎓 Path to a free self-taught education in Computer Science!",
+   "stars": 213104,
+   "language": "HTML",
+   "archived": false,
+   "pushed": "2026-12-09T03:50:07Z",
+   "starred": "2025-06-24T04:02:24Z"
+  },
+  {
+   "repo": "ripienaar/free-for-dev",
+   "url": "https://github.com/ripienaar/free-for-dev",
+   "description": "A list of SaaS, PaaS and IaaS offerings that have free tiers of interest to devops and infradev",
+   "stars": 145424,
+   "language": "HTML",
+   "archived": false,
+   "pushed": "2026-12-13T05:32:47Z",
+   "starred": "2025-06-24T04:01:37Z"
+  },
+  {
+   "repo": "freeCodeCamp/devdocs",
+   "url": "https://github.com/freeCodeCamp/devdocs",
+   "description": "API Documentation Browser",
+   "stars": 39718,
+   "language": "Ruby",
+   "archived": false,
+   "pushed": "2026-12-12T20:46:52Z",
+   "starred": "2025-06-23T15:53:12Z"
+  },
+  {
+   "repo": "karngyan/karngyan.com",
+   "url": "https://github.com/karngyan/karngyan.com",
+   "description": "Personal site + blog template: TanStack Start, React 19, Tailwind CSS v4, shadcn/ui, MDX articles, RSS - deploys to Cloudflare Workers. Fork it and make it yours.",
+   "stars": 375,
+   "language": "TypeScript",
+   "archived": false,
+   "pushed": "2026-07-08T21:26:00Z",
+   "starred": "2025-06-22T17:29:55Z"
+  },
+  {
+   "repo": "forem/forem",
+   "url": "https://github.com/forem/forem",
+   "description": "For empowering community 🌱",
+   "stars": 22848,
+   "language": "Ruby",
+   "archived": false,
+   "pushed": "2026-12-11T20:50:22Z",
+   "starred": "2025-06-18T18:00:25Z"
+  },
+  {
+   "repo": "xizhang20181005/Leetcode_company_frequency",
+   "url": "https://github.com/xizhang20181005/Leetcode_company_frequency",
+   "description": "Collection of leetcode company tag problems. Periodically updating.",
+   "stars": 6669,
+   "language": "",
+   "archived": false,
+   "pushed": "2019-12-02T13:19:08Z",
+   "starred": "2025-06-15T15:53:18Z"
+  },
+  {
+   "repo": "apptension/developer-handbook",
+   "url": "https://github.com/apptension/developer-handbook",
+   "description": "An opinionated guide on how to become a professional Web/Mobile App Developer.",
+   "stars": 5954,
+   "language": "",
+   "archived": false,
+   "pushed": "2024-02-16T13:24:15Z",
+   "starred": "2025-06-11T04:44:38Z"
+  },
+  {
+   "repo": "h5bp/Front-end-Developer-Interview-Questions",
+   "url": "https://github.com/h5bp/Front-end-Developer-Interview-Questions",
+   "description": "A list of helpful front-end related questions you can use to interview potential candidates, test yourself or completely ignore.",
+   "stars": 60820,
+   "language": "Nunjucks",
+   "archived": false,
+   "pushed": "2026-12-04T08:50:46Z",
+   "starred": "2025-06-11T04:37:53Z"
+  },
+  {
+   "repo": "EbookFoundation/free-programming-books",
+   "url": "https://github.com/EbookFoundation/free-programming-books",
+   "description": ":books: Freely available programming books",
+   "stars": 403713,
+   "language": "Python",
+   "archived": false,
+   "pushed": "2026-12-10T03:17:26Z",
+   "starred": "2025-06-04T17:23:48Z"
+  },
+  {
+   "repo": "sindresorhus/awesome",
+   "url": "https://github.com/sindresorhus/awesome",
+   "description": "😎 Awesome lists about all kinds of interesting topics [NOTE: Pull requests are temporarily disabled until I have a chance to catch up with the existing ones]",
+   "stars": 551791,
+   "language": "",
+   "archived": false,
+   "pushed": "2026-09-02T02:10:47Z",
+   "starred": "2025-06-04T17:17:16Z"
+  },
+  {
+   "repo": "seanprashad/leetcode-patterns",
+   "url": "https://github.com/seanprashad/leetcode-patterns",
+   "description": "A pattern-based approach to learn technical interview questions",
+   "stars": 14443,
+   "language": "TypeScript",
+   "archived": false,
+   "pushed": "2026-12-06T13:08:41Z",
+   "starred": "2025-06-04T17:12:54Z"
+  },
+  {
+   "repo": "artiebits/fake-git-history",
+   "url": "https://github.com/artiebits/fake-git-history",
+   "description": "A command-line tool to generate GitHub and GitLab activity graph.",
+   "stars": 1066,
+   "language": "JavaScript",
+   "archived": false,
+   "pushed": "2026-03-25T23:01:57Z",
+   "starred": "2025-05-21T16:07:28Z"
+  },
+  {
+   "repo": "karakeep-app/karakeep",
+   "url": "https://github.com/karakeep-app/karakeep",
+   "description": "A self-hostable bookmark-everything app (links, notes and images) with AI-based automatic tagging and full text search",
+   "stars": 31213,
+   "language": "TypeScript",
+   "archived": false,
+   "pushed": "2026-12-06T11:32:09Z",
+   "starred": "2025-05-14T03:53:56Z"
+  },
+  {
+   "repo": "Xtremilicious/projectlearn-project-based-learning",
+   "url": "https://github.com/Xtremilicious/projectlearn-project-based-learning",
+   "description": "A curated list of project tutorials for project-based learning.",
+   "stars": 6427,
+   "language": "TypeScript",
+   "archived": false,
+   "pushed": "2026-05-30T07:41:54Z",
+   "starred": "2025-05-13T18:19:27Z"
+  },
+  {
+   "repo": "tandpfun/skill-icons",
+   "url": "https://github.com/tandpfun/skill-icons",
+   "description": "Showcase your skills on your Github readme or resumé with ease ✨",
+   "stars": 13524,
+   "language": "SVG",
+   "archived": false,
+   "pushed": "2026-02-27T03:42:02Z",
+   "starred": "2025-05-13T15:43:01Z"
+  },
+  {
+   "repo": "coderjojo/creative-profile-readme",
+   "url": "https://github.com/coderjojo/creative-profile-readme",
+   "description": "A Collection of GitHub Profiles with awesome readme",
+   "stars": 3074,
+   "language": "Markdown",
+   "archived": true,
+   "pushed": "2024-02-29T11:38:49Z",
+   "starred": "2025-05-13T15:42:02Z"
+  },
+  {
+   "repo": "abhisheknaiidu/awesome-github-profile-readme",
+   "url": "https://github.com/abhisheknaiidu/awesome-github-profile-readme",
+   "description": "😎 A curated list of awesome GitHub Profile which updates in real time",
+   "stars": 31781,
+   "language": "",
+   "archived": false,
+   "pushed": "2026-09-11T23:08:19Z",
+   "starred": "2025-05-13T15:34:52Z"
+  },
+  {
+   "repo": "continuedev/continue",
+   "url": "https://github.com/continuedev/continue",
+   "description": "open-source coding agent",
+   "stars": 36665,
+   "language": "TypeScript",
+   "archived": false,
+   "pushed": "2026-12-09T10:05:43Z",
+   "starred": "2025-04-27T05:10:21Z"
+  },
+  {
+   "repo": "MAZHARMIK/Interview_DS_Algo",
+   "url": "https://github.com/MAZHARMIK/Interview_DS_Algo",
+   "description": "Super Repository for Coding Interview Preperation",
+   "stars": 5408,
+   "language": "C++",
+   "archived": false,
+   "pushed": "2026-12-12T05:08:13Z",
+   "starred": "2025-04-24T05:40:43Z"
+  },
+  {
+   "repo": "kubeshop/monokle",
+   "url": "https://github.com/kubeshop/monokle",
+   "description": "Monokle is a set of OSS tools designed to help create and maintain high-quality Kubernetes configurations throughout the application lifecycle",
+   "stars": 2139,
+   "language": "TypeScript",
+   "archived": false,
+   "pushed": "2026-02-26T08:37:07Z",
+   "starred": "2025-03-14T13:20:08Z"
+  },
+  {
+   "repo": "HeyPuter/puter",
+   "url": "https://github.com/HeyPuter/puter",
+   "description": "🌐 The Internet Computer! Free, Open-Source, and Self-Hostable.",
+   "stars": 44370,
+   "language": "TypeScript",
+   "archived": false,
+   "pushed": "2026-12-13T01:24:36Z",
+   "starred": "2025-03-11T03:33:36Z"
+  },
+  {
+   "repo": "BurntSushi/ripgrep",
+   "url": "https://github.com/BurntSushi/ripgrep",
+   "description": "ripgrep recursively searches directories for a regex pattern while respecting your gitignore",
+   "stars": 71015,
+   "language": "Rust",
+   "archived": false,
+   "pushed": "2026-11-24T14:57:01Z",
+   "starred": "2025-02-25T06:09:25Z"
+  },
+  {
+   "repo": "hxu296/leetcode-company-wise-problems-2022",
+   "url": "https://github.com/hxu296/leetcode-company-wise-problems-2022",
+   "description": "Lists of company wise questions available on leetcode premium. Every csv file in the companies directory corresponds to a list of questions on leetcode for a specific company based on the leetcode company tags. Updated as of May, 2022.",
+   "stars": 11405,
+   "language": "Jupyter Notebook",
+   "archived": false,
+   "pushed": "2024-07-16T19:08:18Z",
+   "starred": "2025-02-01T04:45:16Z"
+  },
+  {
+   "repo": "matiassingers/awesome-readme",
+   "url": "https://github.com/matiassingers/awesome-readme",
+   "description": "A curated list of awesome READMEs",
+   "stars": 21838,
+   "language": "",
+   "archived": false,
+   "pushed": "2026-12-10T17:42:43Z",
+   "starred": "2025-01-27T12:57:01Z"
+  },
+  {
+   "repo": "rstacruz/cheatsheets",
+   "url": "https://github.com/rstacruz/cheatsheets",
+   "description": "Cheatsheets for web development - devhints.io",
+   "stars": 14505,
+   "language": "TypeScript",
+   "archived": false,
+   "pushed": "2026-12-13T05:48:01Z",
+   "starred": "2025-01-20T14:16:10Z"
+  },
+  {
+   "repo": "Michael0x2a/curated-programming-resources",
+   "url": "https://github.com/Michael0x2a/curated-programming-resources",
+   "description": "A curated list of resources for learning programming.",
+   "stars": 3250,
+   "language": "",
+   "archived": false,
+   "pushed": "2026-02-05T20:44:44Z",
+   "starred": "2025-01-19T17:14:46Z"
+  },
+  {
+   "repo": "practical-tutorials/project-based-learning",
+   "url": "https://github.com/practical-tutorials/project-based-learning",
+   "description": "Curated list of project-based tutorials",
+   "stars": 291456,
+   "language": "Python",
+   "archived": false,
+   "pushed": "2026-12-07T06:42:19Z",
+   "starred": "2025-01-19T17:13:52Z"
+  },
+  {
+   "repo": "bestofjs/bestofjs",
+   "url": "https://github.com/bestofjs/bestofjs",
+   "description": ":star: A place to find the best components to build amazing web applications. The best of JavaScript!",
+   "stars": 3140,
+   "language": "JavaScript",
+   "archived": false,
+   "pushed": "2026-12-06T12:55:48Z",
+   "starred": "2025-01-18T14:21:41Z"
+  },
+  {
+   "repo": "Chalarangelo/30-seconds-of-code",
+   "url": "https://github.com/Chalarangelo/30-seconds-of-code",
+   "description": "Coding articles to level up your development skills",
+   "stars": 129734,
+   "language": "JavaScript",
+   "archived": false,
+   "pushed": "2026-12-05T17:49:28Z",
+   "starred": "2025-01-18T03:15:33Z"
+  },
+  {
+   "repo": "kjj6198/build-your-own-x",
+   "url": "https://github.com/kjj6198/build-your-own-x",
+   "description": "(forked) 🤓 Build your own (insert technology here) - added issue and website. PR welcome",
+   "stars": 490,
+   "language": "Markdown",
+   "archived": false,
+   "pushed": "2026-10-08T10:12:13Z",
+   "starred": "2025-01-17T15:06:26Z"
+  },
+  {
+   "repo": "nilbuild/developer-roadmap",
+   "url": "https://github.com/nilbuild/developer-roadmap",
+   "description": "Interactive roadmaps, guides and other educational content to help developers grow in their careers.",
+   "stars": 373761,
+   "language": "TypeScript",
+   "archived": false,
+   "pushed": "2026-12-11T23:38:25Z",
+   "starred": "2025-01-12T10:30:22Z"
+  },
+  {
+   "repo": "react/react",
+   "url": "https://github.com/react/react",
+   "description": "The library for web and native user interfaces.",
+   "stars": 252564,
+   "language": "JavaScript",
+   "archived": false,
+   "pushed": "2026-12-12T02:26:32Z",
+   "starred": "2025-01-12T07:43:24Z"
+  },
+  {
+   "repo": "KushalVijay/GetHiredRoadmap2024",
+   "url": "https://github.com/KushalVijay/GetHiredRoadmap2024",
+   "description": "",
+   "stars": 1290,
+   "language": "",
+   "archived": false,
+   "pushed": "2025-05-22T13:21:39Z",
+   "starred": "2025-01-09T05:52:01Z"
+  },
+  {
+   "repo": "prakhar1989/awesome-courses",
+   "url": "https://github.com/prakhar1989/awesome-courses",
+   "description": ":books: List of awesome university courses for learning Computer Science!",
+   "stars": 73601,
+   "language": "",
+   "archived": false,
+   "pushed": "2023-05-04T12:49:34Z",
+   "starred": "2025-01-09T05:35:35Z"
+  },
+  {
+   "repo": "krishnadey30/LeetCode-Questions-CompanyWise",
+   "url": "https://github.com/krishnadey30/LeetCode-Questions-CompanyWise",
+   "description": "Contains Company Wise Questions sorted based on Frequency and all time",
+   "stars": 20330,
+   "language": "",
+   "archived": false,
+   "pushed": "2024-06-23T13:03:59Z",
+   "starred": "2025-01-09T05:14:31Z"
+  },
+  {
+   "repo": "nishant-Tiwari24/company-wise-projects",
+   "url": "https://github.com/nishant-Tiwari24/company-wise-projects",
+   "description": "Company-specific project ideas, so your resume stands out for the exact company you're applying to.",
+   "stars": 2210,
+   "language": "",
+   "archived": false,
+   "pushed": "2025-01-01T10:10:48Z",
+   "starred": "2025-01-01T14:11:14Z"
+  },
+  {
+   "repo": "posquit0/Awesome-CV",
+   "url": "https://github.com/posquit0/Awesome-CV",
+   "description": ":page_facing_up: Awesome CV is LaTeX template for your outstanding job application",
+   "stars": 29110,
+   "language": "TeX",
+   "archived": false,
+   "pushed": "2026-10-30T15:15:18Z",
+   "starred": "2025-01-01T14:10:05Z"
+  },
+  {
+   "repo": "jlevy/the-art-of-command-line",
+   "url": "https://github.com/jlevy/the-art-of-command-line",
+   "description": "Master the command line, in one page",
+   "stars": 162956,
+   "language": "",
+   "archived": false,
+   "pushed": "2024-06-25T18:13:44Z",
+   "starred": "2024-12-30T14:24:50Z"
+  },
+  {
+   "repo": "jwasham/coding-interview-university",
+   "url": "https://github.com/jwasham/coding-interview-university",
+   "description": "A complete computer science study plan to become a software engineer.",
+   "stars": 365705,
+   "language": "",
+   "archived": false,
+   "pushed": "2026-11-07T16:03:02Z",
+   "starred": "2024-12-30T14:24:13Z"
+  },
+  {
+   "repo": "nishant-Tiwari24/company-wise-dsa",
+   "url": "https://github.com/nishant-Tiwari24/company-wise-dsa",
+   "description": "Company-wise DSA questions with direct LeetCode links, plus DSA pattern tricks, HR contacts and internship calendars for placements.",
+   "stars": 5957,
+   "language": "",
+   "archived": false,
+   "pushed": "2026-11-11T05:25:39Z",
+   "starred": "2024-12-01T14:04:52Z"
+  },
+  {
+   "repo": "nishant-Tiwari24/coding-resources",
+   "url": "https://github.com/nishant-Tiwari24/coding-resources",
+   "description": "A month-by-month roadmap for CS students: programming, DSA, development and placement prep, with curated free resources.",
+   "stars": 3599,
+   "language": "",
+   "archived": false,
+   "pushed": "2025-09-27T06:18:13Z",
+   "starred": "2024-12-01T14:04:13Z"
+  },
+  {
+   "repo": "codecrafters-io/build-your-own-x",
+   "url": "https://github.com/codecrafters-io/build-your-own-x",
+   "description": "Master programming by recreating your favorite technologies from scratch.",
+   "stars": 568956,
+   "language": "Markdown",
+   "archived": false,
+   "pushed": "2026-11-19T05:32:02Z",
+   "starred": "2024-11-28T16:01:50Z"
+  },
+  {
+   "repo": "avgspacelover/Reddit-wiki-programming",
+   "url": "https://github.com/avgspacelover/Reddit-wiki-programming",
+   "description": "Resources to Learn Data Structures and Algorithms, ace competitive programming, Get a Job in Tech/CS",
+   "stars": 2224,
+   "language": "",
+   "archived": false,
+   "pushed": "2026-12-10T05:55:33Z",
+   "starred": "2024-06-29T09:23:39Z"
+  },
+  {
+   "repo": "getify/You-Dont-Know-JS",
+   "url": "https://github.com/getify/You-Dont-Know-JS",
+   "description": "A book series (2 published editions) on the JS language.",
+   "stars": 184847,
+   "language": "",
+   "archived": false,
+   "pushed": "2026-10-31T16:14:40Z",
+   "starred": "2024-03-30T07:51:41Z"
+  },
+  {
+   "repo": "rlongying/computer-networking-notes",
+   "url": "https://github.com/rlongying/computer-networking-notes",
+   "description": "notes while reviewing computer networking by taking online course \"the bits and bytes of computer network\" on Coursera from Google",
+   "stars": 28,
+   "language": "",
+   "archived": false,
+   "pushed": "2020-06-07T23:59:08Z",
+   "starred": "2024-01-29T13:00:34Z"
+  }
+ ]
+}
