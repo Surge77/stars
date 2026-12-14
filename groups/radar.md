@@ -8,20 +8,20 @@
 
 ## AI research and experiments
 
-- **[karpathy/autoresearch](https://github.com/karpathy/autoresearch)** · ★ 102.1k · Python<br>
+- **[karpathy/autoresearch](https://github.com/karpathy/autoresearch)** · ★ 102.3k · Python<br>
   AI agents running research on single-GPU nanochat training automatically
-- **[p-e-w/heretic](https://github.com/p-e-w/heretic)** · ★ 46.9k · Python · 🗄️ archived<br>
+- **[p-e-w/heretic](https://github.com/p-e-w/heretic)** · ★ 47.1k · Python · 🗄️ archived<br>
   Training-free language model modification: Remove censorship, suppress slop, reduce sycophancy, and more
-- **[666ghj/MiroFish](https://github.com/666ghj/MiroFish)** · ★ 88.1k · Python<br>
+- **[666ghj/MiroFish](https://github.com/666ghj/MiroFish)** · ★ 88.2k · Python<br>
   A Simple and Universal Swarm Intelligence Engine, Predicting Anything. 简洁通用的群体智能引擎，预测万物
 - **[OpenMined/PySyft](https://github.com/OpenMined/PySyft)** · ★ 10.1k · Python<br>
   Perform data science on data that remains in someone else's server
-- **[earthtojake/text-to-cad](https://github.com/earthtojake/text-to-cad)** · ★ 28.6k · Python<br>
+- **[earthtojake/text-to-cad](https://github.com/earthtojake/text-to-cad)** · ★ 28.8k · Python<br>
   Design physical products with AI
-- **[jundot/omlx](https://github.com/jundot/omlx)** · ★ 25.6k · Python<br>
+- **[jundot/omlx](https://github.com/jundot/omlx)** · ★ 25.7k · Python<br>
   Apple Silicon only<br>
   <sub>LLM inference server with continuous batching & SSD caching for Apple Silicon — managed from the macOS menu bar</sub>
-- **[milind-soni/OpenMausBot](https://github.com/milind-soni/OpenMausBot)** · ★ 32.1k · TypeScript<br>
+- **[milind-soni/OpenMausBot](https://github.com/milind-soni/OpenMausBot)** · ★ 32.3k · TypeScript<br>
   Open-source Grok Bot alternative with a virtual machine that bots can use
 - **[sohzm/cheating-daddy](https://github.com/sohzm/cheating-daddy)** · ★ 5.7k · JavaScript<br>
   Free, open-source AI assistant for live interviews, meetings and calls. Real-time answers from your screen and audio, hidden from screen sharing. macOS and Windows.
@@ -30,21 +30,21 @@
 
 ## Security and OSINT
 
-- **[BitterSecurity/Decepticon](https://github.com/BitterSecurity/Decepticon)** · ★ 11.3k · Python<br>
+- **[BitterSecurity/Decepticon](https://github.com/BitterSecurity/Decepticon)** · ★ 13.6k · Python<br>
   Autonomous Hacking Agent for Red Team
-- **[sherlock-project/sherlock](https://github.com/sherlock-project/sherlock)** · ★ 122.6k · Python<br>
+- **[sherlock-project/sherlock](https://github.com/sherlock-project/sherlock)** · ★ 122.9k · Python<br>
   Hunt down social media accounts by username across social networks
-- **[morluto/rea](https://github.com/morluto/rea)** · ★ 497.7k · TypeScript<br>
+- **[morluto/rea](https://github.com/morluto/rea)** · ★ 499.4k · TypeScript<br>
   Reverse engineer anything, Reimagine everything. RE anything from app behavior down to native binaries. Discord: https://discord.gg/reatools
-- **[HunxByts/GhostTrack](https://github.com/HunxByts/GhostTrack)** · ★ 21.1k · Python · 🗄️ archived<br>
+- **[HunxByts/GhostTrack](https://github.com/HunxByts/GhostTrack)** · ★ 21.2k · Python · 🗄️ archived<br>
   Useful tool to track location or mobile number
-- **[koala73/worldmonitor](https://github.com/koala73/worldmonitor)** · ★ 93.6k · TypeScript<br>
+- **[koala73/worldmonitor](https://github.com/koala73/worldmonitor)** · ★ 94.7k · TypeScript<br>
   Open-source real-time global intelligence dashboard, REST API, and MCP server — live geopolitics, conflicts, shipping chokepoints, markets, and country risk.
-- **[bilawalsidhu/gods-eye-view](https://github.com/bilawalsidhu/gods-eye-view)** · ★ 69.2k · JavaScript<br>
+- **[bilawalsidhu/gods-eye-view](https://github.com/bilawalsidhu/gods-eye-view)** · ★ 69.3k · JavaScript<br>
   God's Eye View: a spy satellite simulator in your browser, except the data is real. Live open source spatial intelligence on a photorealistic 3D globe. Official site: godseyeview.…
 - **[calesthio/Crucix](https://github.com/calesthio/Crucix)** · ★ 12.3k · JavaScript<br>
   Your personal intelligence agent. Watches the world from multiple data sources and pings you when something changes.
-- **[ruvnet/RuView](https://github.com/ruvnet/RuView)** · ★ 107.2k · Rust<br>
+- **[ruvnet/RuView](https://github.com/ruvnet/RuView)** · ★ 107.4k · Rust<br>
   π RuView turns commodity WiFi signals into real-time spatial intelligence, vital sign monitoring, and presence detection — all without a single pixel of video.
 
 ## Odds and ends
@@ -52,7 +52,7 @@
 - **[altic-dev/FluidVoice](https://github.com/altic-dev/FluidVoice)** · ★ 13.6k · Swift<br>
   macOS only; Handy covers this on Windows<br>
   <sub>Fastest and only macOS Dictation app with on-device STT and custom trained AI enhancement model. Windows, iOS testflight! Android, Linux waitlist open! A local Wispr Flow alternat…</sub>
-- **[omacom/omarchy](https://github.com/omacom/omarchy)** · ★ 48.5k · Shell<br>
+- **[omacom/omarchy](https://github.com/omacom/omarchy)** · ★ 48.6k · Shell<br>
   Beautiful, Modern & Opinionated Linux
 - **[HeyPuter/puter](https://github.com/HeyPuter/puter)** · ★ 44.4k · TypeScript<br>
   🌐 The Internet Computer! Free, Open-Source, and Self-Hostable.

@@ -2,7 +2,7 @@
 
 Every repository [@Surge77](https://github.com/Surge77?tab=stars) has starred, sorted by how each one helps: client work, own products, content and learning. Each entry says what to use it for.
 
-**504 stars** · synced 2026-12-13 · 0 waiting in the inbox
+**504 stars** · synced 2026-12-14 · 1 waiting in the inbox
 
 | | Group | For | Repos |
 |---|---|---|---:|
@@ -16,7 +16,16 @@ Every repository [@Surge77](https://github.com/Surge77?tab=stars) has starred, s
 
 ## Inbox
 
-Empty: every star is sorted.
+New stars that aren't sorted yet. Add each one to a section in `catalog/`.
+
+- **[daijro/camoucat](https://github.com/daijro/camoucat)** · ★ 14.6k · C<br>
+  🐱 Anti-detect browser based on Mozilla's Firefox
+
+## No longer starred
+
+Remove these from `catalog/`:
+
+- daijro/camoufox
 
 ## How it works
 

@@ -14,13 +14,13 @@
 
 ## Code-graph tools to benchmark against
 
-- **[Graphify-Labs/graphify](https://github.com/Graphify-Labs/graphify)** · ★ 160.3k · Python<br>
+- **[Graphify-Labs/graphify](https://github.com/Graphify-Labs/graphify)** · ★ 160.9k · Python<br>
   The market leader: code, docs and schemas into a queryable graph. Track its features and pricing<br>
   <sub>Turn any codebase, with its docs, SQL schemas, configs, and PDFs, into a queryable knowledge graph. A /graphify skill for Claude Code, Cursor, Codex, and Gemini CLI: local determi…</sub>
-- **[Egonex-AI/Understand-Anything](https://github.com/Egonex-AI/Understand-Anything)** · ★ 96.3k · TypeScript<br>
+- **[Egonex-AI/Understand-Anything](https://github.com/Egonex-AI/Understand-Anything)** · ★ 96.4k · TypeScript<br>
   Teaching-first code graphs; study its onboarding flow<br>
   <sub>Graphs that teach &gt; graphs that impress. Turn any code into an interactive knowledge graph you can explore, search, and ask questions about. Works with Claude Code, Codex, Curs…</sub>
-- **[tirth8205/code-review-graph](https://github.com/tirth8205/code-review-graph)** · ★ 33.1k · Python<br>
+- **[tirth8205/code-review-graph](https://github.com/tirth8205/code-review-graph)** · ★ 33.2k · Python<br>
   Local-first code graph over MCP and CLI, aimed at reviews<br>
   <sub>Local-first code intelligence graph for MCP and CLI. Builds a persistent map of your codebase so AI coding tools read only what matters, with benchmarked context reductions on rev…</sub>
 - **[zilliztech/claude-context](https://github.com/zilliztech/claude-context)** · ★ 12.8k · TypeScript<br>
@@ -32,7 +32,7 @@
 
 ## Backend and data
 
-- **[supabase/supabase](https://github.com/supabase/supabase)** · ★ 115.9k · TypeScript<br>
+- **[supabase/supabase](https://github.com/supabase/supabase)** · ★ 116k · TypeScript<br>
   Postgres, auth and storage: the default backend for a new product<br>
   <sub>The Postgres development platform. Supabase gives you a dedicated Postgres database to build your web, mobile, and AI applications.</sub>
 - **[appwrite/appwrite](https://github.com/appwrite/appwrite)** · ★ 58.9k · TypeScript<br>
@@ -71,7 +71,7 @@
 - **[code100x/cms](https://github.com/code100x/cms)** · ★ 1.5k · TypeScript<br>
   100xDevs course platform: video, auth and payments in one real codebase<br>
   <sub>Repo for https://app.100xdevs.com/</sub>
-- **[100xdevs-cohort-2/paytm](https://github.com/100xdevs-cohort-2/paytm)** · ★ 274 · CSS · 💤 quiet for a year<br>
+- **[100xdevs-cohort-2/paytm](https://github.com/100xdevs-cohort-2/paytm)** · ★ 273 · CSS · 💤 quiet for a year<br>
   Wallet and peer-to-peer transfer flow
 - **[EzeibekweEmma/google-drive-clone](https://github.com/EzeibekweEmma/google-drive-clone)** · ★ 68 · TypeScript<br>
   File upload, folders and sharing<br>
@@ -102,7 +102,7 @@
 
 ## UI kits and components
 
-- **[shadcn-ui/ui](https://github.com/shadcn-ui/ui)** · ★ 130.5k · TypeScript<br>
+- **[shadcn-ui/ui](https://github.com/shadcn-ui/ui)** · ★ 130.6k · TypeScript<br>
   Default component base for your products<br>
   <sub>Composable, accessible components with thoughtful defaults. Build your own component library with code you can customize, extend, and make your own.</sub>
 - **[tailwindlabs/tailwindcss](https://github.com/tailwindlabs/tailwindcss)** · ★ 99.2k · TypeScript<br>
@@ -110,7 +110,7 @@
 - **[magicuidesign/magicui](https://github.com/magicuidesign/magicui)** · ★ 24.2k · MDX<br>
   Animated sections for landing pages<br>
   <sub>UI Library for Design Engineers. Animated components and effects you can copy and paste into your apps. Free. Open Source.</sub>
-- **[DavidHDev/react-bits](https://github.com/DavidHDev/react-bits)** · ★ 54.1k · JavaScript<br>
+- **[DavidHDev/react-bits](https://github.com/DavidHDev/react-bits)** · ★ 54.2k · JavaScript<br>
   Animated, interactive React components<br>
   <sub>The largest open-source library of animated, interactive, and customizable React & Next.js components for building standout web products and experiences. Built for humans and AI a…</sub>
 - **[nolly-studio/cult-ui](https://github.com/nolly-studio/cult-ui)** · ★ 8k · TypeScript<br>
@@ -146,7 +146,7 @@
 
 ## Animation, icons and effects
 
-- **[motiondivision/motion](https://github.com/motiondivision/motion)** · ★ 36.3k · TypeScript<br>
+- **[motiondivision/motion](https://github.com/motiondivision/motion)** · ★ 36.5k · TypeScript<br>
   The animation library for React<br>
   <sub>A modern animation library for React and JavaScript</sub>
 - **[lucide-icons/lucide](https://github.com/lucide-icons/lucide)** · ★ 26.5k · TypeScript<br>
@@ -170,7 +170,7 @@
 
 ## Design and landing pages
 
-- **[penpot/penpot](https://github.com/penpot/penpot)** · ★ 63.4k · Clojure<br>
+- **[penpot/penpot](https://github.com/penpot/penpot)** · ★ 63.5k · Clojure<br>
   Open-source Figma for product mockups<br>
   <sub>Penpot: The open-source design platform for Product teams that need scalable collaboration.</sub>
 - **[bradtraversy/design-resources-for-developers](https://github.com/bradtraversy/design-resources-for-developers)** · ★ 67.6k<br>
@@ -209,31 +209,31 @@
 - **[umami-software/umami](https://github.com/umami-software/umami)** · ★ 40.8k · TypeScript<br>
   Privacy-first analytics for product sites<br>
   <sub>Umami is a privacy-first web and product analytics platform. Traffic, campaigns, behavior, conversions, and revenue in one place. No cookies, no surveillance, self-hosted or in th…</sub>
-- **[every-app/open-seo](https://github.com/every-app/open-seo)** · ★ 30.5k · TypeScript<br>
+- **[every-app/open-seo](https://github.com/every-app/open-seo)** · ★ 30.6k · TypeScript<br>
   Keyword and backlink research without paying for Ahrefs<br>
   <sub>Open source alternative to Semrush and Ahrefs</sub>
 - **[dubinc/dub.link](https://github.com/dubinc/dub.link)** · ★ 25.3k · TypeScript<br>
   Short links with attribution: see which post brought the signups<br>
   <sub>The modern link attribution platform. Loved by world-class engineering teams at Twilio, Zillow, Jobber, Vercel, Raycast, and more.</sub>
-- **[ripienaar/free-for-dev](https://github.com/ripienaar/free-for-dev)** · ★ 145.4k · HTML<br>
+- **[ripienaar/free-for-dev](https://github.com/ripienaar/free-for-dev)** · ★ 145.6k · HTML<br>
   Free tiers that keep an MVP at zero cost<br>
   <sub>A list of SaaS, PaaS and IaaS offerings that have free tiers of interest to devops and infradev</sub>
-- **[DigitalPlatDev/FreeDomain](https://github.com/DigitalPlatDev/FreeDomain)** · ★ 211k · Markdown<br>
+- **[DigitalPlatDev/FreeDomain](https://github.com/DigitalPlatDev/FreeDomain)** · ★ 211.2k · Markdown<br>
   Free domains and DNS for MVP experiments before buying a domain<br>
   <sub>Free domain registration and practical DNS learning resources for everyone.</sub>
 
 ## Ideas and market research
 
-- **[public-apis/public-apis](https://github.com/public-apis/public-apis)** · ★ 504.6k · Python<br>
+- **[public-apis/public-apis](https://github.com/public-apis/public-apis)** · ★ 504.8k · Python<br>
   Free APIs to build product ideas without a data budget<br>
   <sub>A collective list of free APIs</sub>
 - **[ZhuLinsen/daily_stock_analysis](https://github.com/ZhuLinsen/daily_stock_analysis)** · ★ 77.3k · Python<br>
   LLM stock analysis with scheduled alerts: a template for paid niche-alert products<br>
   <sub>LLM 驱动的多市场股票智能分析系统：多源行情、实时新闻、决策看板与自动推送，支持零成本定时运行。 LLM-powered multi-market stock analysis system with multi-source market data, real-time news, decision dashboard, automated notif…</sub>
-- **[HKUDS/DeepTutor](https://github.com/HKUDS/DeepTutor)** · ★ 67.1k · Python<br>
+- **[HKUDS/DeepTutor](https://github.com/HKUDS/DeepTutor)** · ★ 67.4k · Python<br>
   Personalized AI tutoring: reference for an edtech product<br>
   <sub>DeepTutor: Lifelong Personalized Tutoring. Open-Source Docs: https://deeptutor.info</sub>
-- **[THU-MAIC/OpenMAIC](https://github.com/THU-MAIC/OpenMAIC)** · ★ 47.1k · TypeScript<br>
+- **[THU-MAIC/OpenMAIC](https://github.com/THU-MAIC/OpenMAIC)** · ★ 47.3k · TypeScript<br>
   Multi-agent classroom: another edtech reference<br>
   <sub>Open Multi-Agent Interactive Classroom — Get an immersive, multi-agent learning experience in just one click</sub>
 
