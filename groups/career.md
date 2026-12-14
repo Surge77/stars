@@ -8,7 +8,7 @@
 
 ## Job search
 
-- **[career-ops-hq/career-ops](https://github.com/career-ops-hq/career-ops)** · ★ 88.2k · JavaScript<br>
+- **[career-ops-hq/career-ops](https://github.com/career-ops-hq/career-ops)** · ★ 88.5k · JavaScript<br>
   AI agent that scans job boards and scores each job against you<br>
   <sub>Open-source AI job search agent and job finder: scan job boards, score each job 1-5 against your CV before you apply, tailor an ATS-friendly resume and cover letter, get interview…</sub>
 - **[srbhr/Resume-Matcher](https://github.com/srbhr/Resume-Matcher)** · ★ 29.6k · Python<br>
@@ -18,7 +18,7 @@
   :page_facing_up: Awesome CV is LaTeX template for your outstanding job application
 - **[remoteintech/remote-jobs](https://github.com/remoteintech/remote-jobs)** · ★ 41.4k · JavaScript<br>
   Source for remoteintech.company — a community-maintained directory of remote-friendly tech companies
-- **[lukasz-madon/awesome-remote-job](https://github.com/lukasz-madon/awesome-remote-job)** · ★ 55.8k<br>
+- **[lukasz-madon/awesome-remote-job](https://github.com/lukasz-madon/awesome-remote-job)** · ★ 56k<br>
   A curated list of awesome remote jobs and resources. Inspired by https://github.com/vinta/awesome-python
 - **[poteto/hiring-without-whiteboards](https://github.com/poteto/hiring-without-whiteboards)** · ★ 54.1k · JavaScript<br>
   ⭐️ Companies that don't have a broken hiring process
@@ -39,7 +39,7 @@
 
 ## Interview prep and DSA
 
-- **[yangshun/tech-interview-handbook](https://github.com/yangshun/tech-interview-handbook)** · ★ 143.9k · TypeScript<br>
+- **[yangshun/tech-interview-handbook](https://github.com/yangshun/tech-interview-handbook)** · ★ 144k · TypeScript<br>
   Curated coding interview preparation materials for busy software engineers
 - **[jwasham/coding-interview-university](https://github.com/jwasham/coding-interview-university)** · ★ 365.7k<br>
   A complete computer science study plan to become a software engineer.
@@ -93,17 +93,17 @@
 
 ## System design
 
-- **[donnemartin/system-design-primer](https://github.com/donnemartin/system-design-primer)** · ★ 380.2k · Python<br>
+- **[donnemartin/system-design-primer](https://github.com/donnemartin/system-design-primer)** · ★ 380.4k · Python<br>
   Learn how to design large-scale systems. Prep for the system design interview. Includes Anki flashcards.
 - **[ByteByteGoHq/system-design-101](https://github.com/ByteByteGoHq/system-design-101)** · ★ 91.7k · 💤 quiet for a year<br>
   Explain complex systems using visuals and simple terms. Help you prepare for system design interviews.
 - **[karanpratapsingh/system-design](https://github.com/karanpratapsingh/system-design)** · ★ 47.4k<br>
   Learn how to design systems at scale and prepare for system design interviews
-- **[liquidslr/system-design-notes](https://github.com/liquidslr/system-design-notes)** · ★ 29.8k<br>
+- **[liquidslr/system-design-notes](https://github.com/liquidslr/system-design-notes)** · ★ 29.9k<br>
   Notes of the book System Desgin Interview - An Insider's Guide
-- **[systemdesign42/system-design-academy](https://github.com/systemdesign42/system-design-academy)** · ★ 30k<br>
+- **[systemdesign42/system-design-academy](https://github.com/systemdesign42/system-design-academy)** · ★ 30.1k<br>
   If you want to become good at AI engineering & system design, join this newsletter 👇
-- **[binhnguyennus/awesome-scalability](https://github.com/binhnguyennus/awesome-scalability)** · ★ 76.4k<br>
+- **[binhnguyennus/awesome-scalability](https://github.com/binhnguyennus/awesome-scalability)** · ★ 76.5k<br>
   The Patterns of Scalable, Reliable, and Performant Large-Scale Systems
 - **[ashishps1/awesome-low-level-design](https://github.com/ashishps1/awesome-low-level-design)** · ★ 28.5k · Java<br>
   Learn Low Level Design (LLD) and prepare for interviews using free resources.
@@ -120,17 +120,17 @@
 
 ## AI and ML
 
-- **[rasbt/LLMs-from-scratch](https://github.com/rasbt/LLMs-from-scratch)** · ★ 109.9k · Jupyter Notebook<br>
+- **[rasbt/LLMs-from-scratch](https://github.com/rasbt/LLMs-from-scratch)** · ★ 110k · Jupyter Notebook<br>
   Implement a ChatGPT-like LLM in PyTorch from scratch, step by step
 - **[karpathy/nanochat](https://github.com/karpathy/nanochat)** · ★ 61.3k · Python<br>
   The best ChatGPT that $100 can buy.
-- **[jingyaogong/minimind](https://github.com/jingyaogong/minimind)** · ★ 76.7k · Python<br>
+- **[jingyaogong/minimind](https://github.com/jingyaogong/minimind)** · ★ 76.9k · Python<br>
   🧠 两小时从 0 训出你的 64M 大模型。Train your own 64M LLM from scratch in 2 hours.
 - **[mlabonne/llm-course](https://github.com/mlabonne/llm-course)** · ★ 85.7k<br>
   Course to get into Large Language Models (LLMs) with roadmaps and Colab notebooks.
-- **[rohitg00/ai-engineering-from-scratch](https://github.com/rohitg00/ai-engineering-from-scratch)** · ★ 83.1k · Python<br>
+- **[rohitg00/ai-engineering-from-scratch](https://github.com/rohitg00/ai-engineering-from-scratch)** · ★ 83.2k · Python<br>
   Learn AI Engineering! Learn it. Build it. Ship it for others.
-- **[microsoft/generative-ai-for-beginners](https://github.com/microsoft/generative-ai-for-beginners)** · ★ 125.3k · Jupyter Notebook<br>
+- **[microsoft/generative-ai-for-beginners](https://github.com/microsoft/generative-ai-for-beginners)** · ★ 125.4k · Jupyter Notebook<br>
   21 Lessons, Get Started Building with Generative AI
 - **[aishwaryanr/awesome-generative-ai-guide](https://github.com/aishwaryanr/awesome-generative-ai-guide)** · ★ 30.6k · HTML<br>
   A one stop repository for generative AI research updates, interview resources, notebooks and much more!
@@ -161,21 +161,21 @@
 
 ## Courses, books and roadmaps
 
-- **[ossu/computer-science](https://github.com/ossu/computer-science)** · ★ 213.1k · HTML<br>
+- **[ossu/computer-science](https://github.com/ossu/computer-science)** · ★ 213.4k · HTML<br>
   🎓 Path to a free self-taught education in Computer Science!
 - **[ossu/math](https://github.com/ossu/math)** · ★ 9.4k<br>
   🧮 Path to a free self-taught education in Mathematics!
 - **[ossu/data-science](https://github.com/ossu/data-science)** · ★ 22.5k · 💤 quiet for a year<br>
   📊 Path to a free self-taught education in Data Science!
-- **[EbookFoundation/free-programming-books](https://github.com/EbookFoundation/free-programming-books)** · ★ 403.7k · Python<br>
+- **[EbookFoundation/free-programming-books](https://github.com/EbookFoundation/free-programming-books)** · ★ 403.8k · Python<br>
   :books: Freely available programming books
 - **[nilbuild/developer-roadmap](https://github.com/nilbuild/developer-roadmap)** · ★ 373.8k · TypeScript<br>
   Interactive roadmaps, guides and other educational content to help developers grow in their careers.
 - **[prakhar1989/awesome-courses](https://github.com/prakhar1989/awesome-courses)** · ★ 73.6k · 💤 quiet for a year<br>
   :books: List of awesome university courses for learning Computer Science!
-- **[codecrafters-io/build-your-own-x](https://github.com/codecrafters-io/build-your-own-x)** · ★ 569k · Markdown<br>
+- **[codecrafters-io/build-your-own-x](https://github.com/codecrafters-io/build-your-own-x)** · ★ 569.2k · Markdown<br>
   Master programming by recreating your favorite technologies from scratch.
-- **[kjj6198/build-your-own-x](https://github.com/kjj6198/build-your-own-x)** · ★ 490 · Markdown<br>
+- **[kjj6198/build-your-own-x](https://github.com/kjj6198/build-your-own-x)** · ★ 489 · Markdown<br>
   (forked) 🤓 Build your own (insert technology here) - added issue and website. PR welcome
 - **[practical-tutorials/project-based-learning](https://github.com/practical-tutorials/project-based-learning)** · ★ 291.5k · Python<br>
   Curated list of project-based tutorials
@@ -200,9 +200,9 @@
   An opinionated guide on how to become a professional Web/Mobile App Developer.
 - **[Michael0x2a/curated-programming-resources](https://github.com/Michael0x2a/curated-programming-resources)** · ★ 3.2k<br>
   A curated list of resources for learning programming.
-- **[liuchong/awesome-roadmaps](https://github.com/liuchong/awesome-roadmaps)** · ★ 7.5k<br>
+- **[liuchong/awesome-roadmaps](https://github.com/liuchong/awesome-roadmaps)** · ★ 7.6k<br>
   A curated list of roadmaps.
-- **[MohamedAdelZidane/Roadmap-to-become-a-professional-Software-Engineer](https://github.com/MohamedAdelZidane/Roadmap-to-become-a-professional-Software-Engineer)** · ★ 339 · 💤 quiet for a year
+- **[MohamedAdelZidane/Roadmap-to-become-a-professional-Software-Engineer](https://github.com/MohamedAdelZidane/Roadmap-to-become-a-professional-Software-Engineer)** · ★ 338 · 💤 quiet for a year
 - **[dypsilon/frontend-dev-bookmarks](https://github.com/dypsilon/frontend-dev-bookmarks)** · ★ 48.1k · 💤 quiet for a year<br>
   Manually curated collection of resources for frontend web developers.
 - **[hiteshchoudhary/apihub](https://github.com/hiteshchoudhary/apihub)** · ★ 9.9k · JavaScript<br>
@@ -213,11 +213,11 @@
   All projects completed at @42borntocode
 - **[tpn/pdfs](https://github.com/tpn/pdfs)** · ★ 10.3k · HTML<br>
   Technically-oriented PDF Collection (Papers, Specs, Decks, Manuals, etc) — browse & search it at tpn.github.io/pdfs
-- **[papers-we-love/papers-we-love](https://github.com/papers-we-love/papers-we-love)** · ★ 112.3k · Shell<br>
+- **[papers-we-love/papers-we-love](https://github.com/papers-we-love/papers-we-love)** · ★ 112.4k · Shell<br>
   Papers from the computer science community to read and discuss.
 - **[mtdvio/every-programmer-should-know](https://github.com/mtdvio/every-programmer-should-know)** · ★ 100.7k<br>
   A collection of (mostly) technical things every software developer should know about
-- **[kdeldycke/awesome-falsehood](https://github.com/kdeldycke/awesome-falsehood)** · ★ 27.9k<br>
+- **[kdeldycke/awesome-falsehood](https://github.com/kdeldycke/awesome-falsehood)** · ★ 28k<br>
   😱 Falsehoods Programmers Believe in
 - **[denysdovhan/wtfjs](https://github.com/denysdovhan/wtfjs)** · ★ 37.7k · JavaScript<br>
   🤪 A list of funny and tricky JavaScript examples
@@ -228,25 +228,25 @@
 
 ## Awesome lists
 
-- **[sindresorhus/awesome](https://github.com/sindresorhus/awesome)** · ★ 551.8k<br>
+- **[sindresorhus/awesome](https://github.com/sindresorhus/awesome)** · ★ 552.7k<br>
   😎 Awesome lists about all kinds of interesting topics [NOTE: Pull requests are temporarily disabled until I have a chance to catch up with the existing ones]
-- **[vinta/awesome-python](https://github.com/vinta/awesome-python)** · ★ 339.7k · Python<br>
+- **[vinta/awesome-python](https://github.com/vinta/awesome-python)** · ★ 340.1k · Python<br>
   The definitive list that answers "I want to do X in Python, which tool should I use?"
 - **[sindresorhus/awesome-nodejs](https://github.com/sindresorhus/awesome-nodejs)** · ★ 67.8k<br>
   :zap: Delightful Node.js packages and resources [BECAUSE OF TOO MUCH SPAM AND LOW-QUALITY SUBMISSIONS, SUBMISSIONS ARE PAUSED TEMPORARILY]
 - **[enaqx/awesome-react](https://github.com/enaqx/awesome-react)** · ★ 75.6k<br>
   A collection of awesome things regarding React ecosystem
-- **[avelino/awesome-go](https://github.com/avelino/awesome-go)** · ★ 199.3k · Go<br>
+- **[avelino/awesome-go](https://github.com/avelino/awesome-go)** · ★ 199.6k · Go<br>
   A curated list of awesome Go frameworks, libraries and software
-- **[rust-unofficial/awesome-rust](https://github.com/rust-unofficial/awesome-rust)** · ★ 61.3k · Rust<br>
+- **[rust-unofficial/awesome-rust](https://github.com/rust-unofficial/awesome-rust)** · ★ 61.4k · Rust<br>
   A curated list of Rust code and resources.
 - **[akullpp/awesome-java](https://github.com/akullpp/awesome-java)** · ★ 49.8k<br>
   A curated list of awesome frameworks, libraries and software for the Java programming language.
 - **[fffaraz/awesome-cpp](https://github.com/fffaraz/awesome-cpp)** · ★ 74.9k<br>
   A curated list of awesome C++ (or C) frameworks, libraries, resources, and shiny things. Inspired by awesome-... stuff.
-- **[jaywcjlove/awesome-mac](https://github.com/jaywcjlove/awesome-mac)** · ★ 120.9k · Swift<br>
+- **[jaywcjlove/awesome-mac](https://github.com/jaywcjlove/awesome-mac)** · ★ 121k · Swift<br>
    This project is dedicated to collecting high-quality macOS software and organizing them systematically by different categories for easy search and use.
-- **[521xueweihan/HelloGitHub](https://github.com/521xueweihan/HelloGitHub)** · ★ 194.8k · Python<br>
+- **[521xueweihan/HelloGitHub](https://github.com/521xueweihan/HelloGitHub)** · ★ 195.2k · Python<br>
   :octocat: 分享 GitHub 上有趣、入门级的开源项目。Share interesting, entry-level open source projects on GitHub.
 
 ## Open-source contribution
@@ -261,7 +261,7 @@
 - **[fireform-core/fireform-backend](https://github.com/fireform-core/fireform-backend)** · ★ 65 · Python<br>
   GSoC 2026 org<br>
   <sub>FireForm is a tool to streamline documentational overhead for emergency departments.</sub>
-- **[EAPD-DRB/MUIOGO](https://github.com/EAPD-DRB/MUIOGO)** · ★ 26 · Python<br>
+- **[EAPD-DRB/MUIOGO](https://github.com/EAPD-DRB/MUIOGO)** · ★ 25 · Python<br>
   GSoC 2026 org<br>
   <sub>Modelling User Interface for OG-Core & OSeMOSYS</sub>
 - **[rohitdasu/projectmate](https://github.com/rohitdasu/projectmate)** · ★ 169 · TypeScript<br>
@@ -280,9 +280,9 @@
   This repository is for HacktoberFest 2025. Contribute Telegram bot source codes.
 - **[vatsalsinghkv/portfolio-website](https://github.com/vatsalsinghkv/portfolio-website)** · ★ 216 · TypeScript<br>
   Personal portfolio website, build with NextJs, TypeScript & Tailwindcss
-- **[apu52/Travel_Website](https://github.com/apu52/Travel_Website)** · ★ 444 · HTML<br>
+- **[apu52/Travel_Website](https://github.com/apu52/Travel_Website)** · ★ 445 · HTML<br>
   🚀 Welcome🌈 , This repo is officially accepted for🌟 KWOC 2025 🌟SWOC'26🌟This repo contains my project on Travel Website ✈️ using HTML,CSS . It contains the landing page of a travel…
-- **[opensource-society/notesvault](https://github.com/opensource-society/notesvault)** · ★ 86 · CSS<br>
+- **[opensource-society/notesvault](https://github.com/opensource-society/notesvault)** · ★ 85 · CSS<br>
   Your Smart Study Locker
 - **[Chandu6702/Anime-Ecstasy](https://github.com/Chandu6702/Anime-Ecstasy)** · ★ 19 · JavaScript · 💤 quiet for a year<br>
   Anime-Ecstasy
@@ -296,7 +296,7 @@
 - **[pavitraag/Project-Vault](https://github.com/pavitraag/Project-Vault)** · ★ 44 · Jupyter Notebook · 💤 quiet for a year
 - **[Vaishnavi-Manne/LetsDoDsaTogether](https://github.com/Vaishnavi-Manne/LetsDoDsaTogether)** · ★ 15 · JavaScript · 💤 quiet for a year
 - **[Kritika75/TheCawnporeMag.github.io](https://github.com/Kritika75/TheCawnporeMag.github.io)** · ★ 26 · HTML
-- **[AnujShrivastava01/AnimateItNow](https://github.com/AnujShrivastava01/AnimateItNow)** · ★ 74 · HTML
+- **[AnujShrivastava01/AnimateItNow](https://github.com/AnujShrivastava01/AnimateItNow)** · ★ 73 · HTML
 - **[Akki-jaiswal/pong-game](https://github.com/Akki-jaiswal/pong-game)** · ★ 22 · JavaScript · 💤 quiet for a year<br>
   An simple Pong game built with HTML, CSS, and JavaScript, featuring AI, difficulty levels, and sound effects.
 - **[Jadhav124Akshada/Quiz-App-](https://github.com/Jadhav124Akshada/Quiz-App-)** · ★ 30 · JavaScript · 💤 quiet for a year
@@ -309,7 +309,7 @@
   A modern runtime for JavaScript and TypeScript.
 - **[rails/rails](https://github.com/rails/rails)** · ★ 59.1k · Ruby<br>
   Ruby on Rails
-- **[ziglang/zig](https://github.com/ziglang/zig)** · ★ 43.5k · Zig<br>
+- **[ziglang/zig](https://github.com/ziglang/zig)** · ★ 43.6k · Zig<br>
   Moved to Codeberg
 
 ## Web3
